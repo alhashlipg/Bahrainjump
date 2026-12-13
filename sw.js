@@ -2,7 +2,7 @@
    - الصفحة: من الشبكة أولاً (عشان النتائج والتحديثات تطلع على طول)، ولو ما في إنترنت تفتح آخر نسخة محفوظة.
    - الأيقونات والملفات الثابتة: من الذاكرة أولاً.
    عند أي تغيير كبير غيّر رقم VERSION. */
-var VERSION = 'jb-v2';
+var VERSION = 'jb-v3';
 var SHELL = ['./', './index.html', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 

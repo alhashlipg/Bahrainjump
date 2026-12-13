@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jump Bahrain | قفز الحواجز في البحرين</title>
+<title>Jump Bahrain | قفز الحواجز في البحرين</title><meta name="claude:search" content="Bilingual Arabic and English website for show jumping in Bahrain. Visitors browse upcoming championships, results, riders, news, photos, horse information and sponsorship packages. Red and white national palette, right-to-left Arabic layout with an English toggle.">
 <meta name="description" content="Jump Bahrain: مواعيد بطولات قفز الحواجز في مملكة البحرين، النتائج المباشرة، برنامج البطولة القادمة، الأخبار والصور.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Jump Bahrain | قفز الحواجز في البحرين">
@@ -25,7 +25,7 @@
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html{scroll-behavior:smooth}
-body{margin:0;background:#F7F3EC;font-family:'IBM Plex Sans Arabic',sans-serif;color:#1A1414}
+body{margin:0;background:#F2EBDD;font-family:'IBM Plex Sans Arabic',sans-serif;color:#1A1414}
 a{color:#B5101F;text-decoration:none}a:hover{color:#7E0B16}
 .wrap{max-width:1280px;margin:0 auto;padding-left:32px;padding-right:32px}
 .eyebrow{margin:0 0 8px;color:var(--accent);font-weight:600}
@@ -52,10 +52,10 @@ html[dir=ltr] .hero-fade{background:linear-gradient(to left,rgba(26,20,20,0) 45%
 html[dir=ltr] .hero-h1{text-align:left}
 .ctab{font:inherit;font-size:14px;padding:9px 16px;border-radius:999px;cursor:pointer;border:1px solid #1A1414;background:#fff;color:#1A1414;min-height:44px}
 .ctab.on{background:#1A1414;color:#fff}
-.rt{width:100%;border-collapse:collapse;font-size:16px;min-width:640px}
+.rt{width:100%;border-collapse:collapse;font-size:16px;min-width:640px}.rmore{display:block;margin:16px auto 0;font:inherit;font-weight:600;font-size:15px;color:#fff;background:#1A1414;border:0;border-radius:999px;padding:12px 26px;min-height:44px;cursor:pointer}.rmore:hover{background:var(--accent)}
 .rt th{padding:12px;font-weight:500;color:#6B5E55;font-size:14px}
 .rt td{padding:13px 12px;border-top:1px solid #EFE8DC}
-.rt td:first-child{font-family:Alexandria,sans-serif;font-weight:800}
+.rt td:first-child{font-family:Alexandria,sans-serif;font-weight:800}.rt td.rst{font-weight:600;font-size:13px;color:#6B5E55;white-space:nowrap}.rnt{display:inline-block;margin-inline-start:6px;padding:2px 8px;border-radius:999px;background:#F3EDE3;color:#8A1F1F;font-size:12px;font-weight:600;white-space:nowrap}
 .ev-link{font-size:14px;font-weight:600;background:none;border:none;color:#B5101F;cursor:pointer;font-family:inherit;padding:8px 4px;min-height:44px}
 .iv-grid{display:flex;flex-wrap:wrap;gap:24px}
 .iv-main{flex:2 1 520px;min-width:0}
@@ -66,8 +66,6 @@ html[dir=ltr] .hero-h1{text-align:left}
 .vid:hover .play{transform:scale(1.08)}
 .dur{position:absolute;top:12px;inset-inline-end:12px;background:rgba(0,0,0,.6);color:#fff;font-size:13px;padding:3px 8px;border-radius:6px}
 .spl{height:110px;background:#fff;border:1.5px dashed #CFC4B4}
-.nc{display:flex;flex-direction:column;color:#1A1414;position:relative}
-.nc:hover{color:#1A1414}.nc:hover .nt{color:var(--accent)}
 .nimg{aspect-ratio:16/10}
 .play{position:absolute;bottom:14px;inset-inline-start:14px;width:56px;height:56px;border-radius:50%;background:rgba(26,20,20,.8);display:flex;align-items:center;justify-content:center}
 .tag{align-self:flex-start;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:#1A1414;color:#fff}
@@ -100,17 +98,181 @@ body{padding-bottom:calc(70px + env(safe-area-inset-bottom))}
 section[id]{scroll-margin-top:70px}
 }
 section[id]{scroll-margin-top:84px}
+.jc{background:#fff;border:1px solid #E6DED1;border-radius:20px;padding:18px 20px;display:flex;align-items:center;gap:16px}
+.rc{background:#fff;border:1px solid #E6DED1;border-radius:18px;padding:16px 18px;display:flex;gap:14px;align-items:flex-start}
+.ri{width:44px;height:44px;border-radius:50%;background:#1A1414;color:#fff;display:flex;align-items:center;justify-content:center;font-family:Alexandria,sans-serif;font-weight:800;font-size:18px;flex:none}
+.rc span[dir=ltr]{text-align:start}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.reels{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;margin-bottom:36px}
+.reel{position:relative;flex:0 0 200px;aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:#2B2222;scroll-snap-align:start;color:#fff;display:block}
+.reel:hover{color:#fff}
+.reel-ph{position:absolute;inset:0;display:flex;align-items:flex-start;padding-top:44px!important;justify-content:center;color:#A89B8B;font-size:13px;text-align:center;padding:12px}
+.reel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.reel-dur{position:absolute;top:10px;inset-inline-start:10px;background:rgba(0,0,0,.6);font-size:12px;font-weight:600;padding:3px 8px;border-radius:999px;direction:ltr}
+.reel-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;background:rgba(206,17,38,.9);display:flex;align-items:center;justify-content:center}
+.reel-cap{position:absolute;inset-inline:0;bottom:0;padding:40px 12px 12px;background:linear-gradient(to top,rgba(0,0,0,.85),rgba(0,0,0,0));display:flex;flex-direction:column;gap:4px}
+.reel-name{font-weight:700;font-size:14px}
+.reel-t{font-size:13px;line-height:1.5;color:#E9E2D6}
+.wish-wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}
+.wish-wrap>*{flex:1 1 360px;min-width:0}
+.wish-form{position:relative;background:#fff;border:1px solid #E6DED1;border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:14px}
+.wl{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;color:#3D3330}
+.wl input,.wl select,.wl textarea{font:inherit;font-weight:400;font-size:16px;border:1px solid #D9CFC0;border-radius:12px;padding:10px 12px;background:#FBF9F5;min-height:44px}
+.wl textarea{resize:vertical}
+.wish-btn{font:inherit;font-weight:600;font-size:16px;border:0;border-radius:999px;background:var(--accent);color:#fff;padding:12px 24px;min-height:48px;cursor:pointer;align-self:flex-start}
+.wish-list{display:flex;flex-direction:column;gap:12px}
+.wish{background:#fff;border:1px solid #E6DED1;border-radius:18px;padding:16px 18px}
+.wish b{font-family:Alexandria,sans-serif}
+.txtimg{display:flex;align-items:center;justify-content:center;border-radius:22px;background:#1A1414;color:#fff;font-family:Alexandria,sans-serif;font-weight:800;font-size:28px}
+.ngrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:24px;align-items:start}
+.nc{display:flex;flex-direction:column;background:#fff;border:1px solid #E6DED1;border-radius:24px;overflow:hidden;color:#1A1414;transition:box-shadow .2s,transform .2s}
+.nc:hover{box-shadow:0 14px 34px rgba(26,20,20,.09);transform:translateY(-2px)}
+.nmedia{position:relative;aspect-ratio:4/3;flex:none;overflow:hidden;background:radial-gradient(120% 90% at 50% 0%,#3A2A2A 0%,#1A1414 60%);border-bottom:4px solid var(--accent)}
+.nmedia::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(255,255,255,.035) 0 2px,transparent 2px 14px);pointer-events:none}
+.nf-in{position:absolute;inset:18px 18px 40px;display:flex;align-items:center;justify-content:center}
+.nf-in img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;border-radius:12px;box-shadow:0 10px 28px rgba(0,0,0,.45);outline:1px solid rgba(255,255,255,.12)}
+.nf-mark{position:absolute;bottom:11px;inset-inline-end:18px;font-family:Alexandria,sans-serif;font-weight:800;font-size:12px;letter-spacing:.12em;color:#fff;direction:ltr}
+.nf-mark b{color:var(--accent);font-weight:800}
+.art-frame{aspect-ratio:auto;height:min(68vh,620px);border-radius:24px}
+.art-frame .nf-in{inset:24px 24px 52px}
+.art-frame .nf-mark{font-size:14px;bottom:16px;inset-inline-end:24px}
+.nf-ph{position:absolute;inset:18px 18px 40px;display:flex;align-items:center;justify-content:center;font-family:Alexandria,sans-serif;font-weight:900;font-size:clamp(28px,4vw,44px);color:#fff;direction:ltr;letter-spacing:.02em;text-align:center;line-height:1}
+.nf-ph b{color:var(--accent)}
+.nmedia.noimg .nf-mark{display:none}
+.ntag{position:absolute;top:14px;inset-inline-start:14px;background:var(--accent);color:#fff;font-size:13px;font-weight:600;padding:5px 12px;border-radius:999px}
+.nc[data-type=statement] .ntag{background:#fff;color:#1A1414}
+.nbody{display:flex;flex-direction:column;gap:10px;padding:20px 22px 18px}
+.ndate{color:#6B5E55;font-size:14px}
+.nbody .nt{margin:0;font-size:19px}
+.ntext{color:#3D3330;font-size:15.5px;line-height:1.85;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.ntext p{margin:0 0 10px}.ntext p:last-child{margin:0}
+.nc.open .ntext{display:block}
+.nmore{align-self:flex-start;font:inherit;font-weight:600;font-size:14px;color:var(--accent);background:none;border:0;padding:6px 0;min-height:36px;cursor:pointer}
+.nsrc{display:flex;gap:6px;align-items:baseline;border-top:1px solid #EFE8DD;padding-top:12px;margin-top:2px;font-size:13.5px;color:#6B5E55}
+.nsrc b{color:#1A1414;font-weight:600}
+.nc{cursor:pointer}
+.nc:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.nread{align-self:flex-start;font-weight:600;font-size:14px;color:var(--accent);padding:4px 0}
+#art{position:fixed;inset:0;z-index:200;background:#F2EBDD;overflow-y:auto;-webkit-overflow-scrolling:touch}
+.art-bar{position:sticky;top:0;z-index:2;background:#1A1414;color:#fff;padding:calc(10px + env(safe-area-inset-top)) 20px 10px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.art-back{font:inherit;font-weight:600;font-size:15px;color:#fff;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:10px 18px;min-height:44px;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.art-back:hover{background:rgba(255,255,255,.16)}
+.art-in{max-width:760px;margin:0 auto;padding:28px 20px 72px}
+.art-img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:24px;display:block;background:#E9E2D6}
+.art-meta{display:flex;gap:12px;align-items:center;margin:24px 0 12px;color:#6B5E55;font-size:15px}
+.art-meta .ntag{position:static}
+#art h1{font-family:Alexandria,sans-serif;font-weight:700;font-size:clamp(26px,4vw,38px);line-height:1.4;margin:0 0 22px;color:#1A1414}
+.art-body{font-size:18px;line-height:2;color:#2B2321}
+.art-body p{margin:0 0 18px}
+.art-src{margin-top:28px;padding-top:16px;border-top:1px solid #E6DED1;color:#6B5E55;font-size:15px}
+.art-src b{color:#1A1414}
+[dir=ltr] .art-back span[aria-hidden]{transform:scaleX(-1)}
+.art-foot{margin-top:36px}
+.art-foot .art-back{color:#1A1414;background:#fff;border-color:#D9CFC0}
+html.art-open,html.art-open body{overflow:hidden}
+.ntext{-webkit-line-clamp:3}
+.cd{display:flex;gap:10px;margin-top:6px;direction:ltr;justify-content:flex-end}
+html[dir=ltr] .cd{justify-content:flex-start}
+.cd-u{min-width:74px;flex:0 1 84px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:12px 8px 10px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.cd-u b{font-family:Alexandria,sans-serif;font-weight:800;font-size:clamp(26px,3vw,34px);line-height:1;color:#fff;font-variant-numeric:tabular-nums}
+.cd-u span{font-size:13px;color:#CFC6B8}
+.cd-live{margin:6px 0 0;display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:17px;color:#fff}
+.cd-dot{width:10px;height:10px;border-radius:50%;background:var(--accent);animation:cdp 1.2s infinite}
+@keyframes cdp{50%{opacity:.3}}
+@media (max-width:520px){.cd{gap:8px}.cd-u{min-width:0;flex:1}}
+#rp{position:fixed;inset:0;z-index:200;background:#F2EBDD;overflow-y:auto;-webkit-overflow-scrolling:touch}
+.rc{cursor:pointer;transition:box-shadow .2s,transform .2s}
+.rc:hover{box-shadow:0 10px 26px rgba(26,20,20,.08);transform:translateY(-2px)}
+.rc:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.rp-head{display:flex;gap:22px;align-items:center;flex-wrap:wrap;background:#1A1414;color:#fff;border-radius:24px;padding:26px;border-bottom:4px solid var(--accent);position:relative;overflow:hidden}
+.rp-head::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(255,255,255,.035) 0 2px,transparent 2px 14px);pointer-events:none}
+.rp-av{width:120px;height:120px;border-radius:50%;flex:none;object-fit:cover;border:3px solid var(--accent);background:#2A2020;display:flex;align-items:center;justify-content:center;font-family:Alexandria,sans-serif;font-weight:800;font-size:46px;color:#fff;position:relative}
+.rp-name{font-family:Alexandria,sans-serif;font-weight:700;font-size:clamp(24px,3.4vw,34px);line-height:1.3;margin:0}
+.rp-team{color:#F2B8C0;font-weight:600;font-size:15px;margin-top:6px}
+.rp-sec{margin-top:30px}
+.rp-sec h2{font-family:Alexandria,sans-serif;font-weight:700;font-size:20px;margin:0 0 12px;display:flex;align-items:center;gap:10px}
+.rp-sec h2 small{font-family:inherit;font-weight:500;font-size:14px;color:#6B5E55}
+.rp-chips{display:flex;flex-wrap:wrap;gap:8px}
+.rp-chip{background:#fff;border:1px solid #E6DED1;border-radius:999px;padding:8px 14px;font-size:14px;direction:ltr}
+.rp-tbl{width:100%;border-collapse:collapse;background:#fff;border:1px solid #E6DED1;border-radius:16px;overflow:hidden;font-size:14.5px}
+.rp-tbl th{background:#F1EBE1;text-align:start;padding:10px 12px;font-weight:600;color:#3D3330}
+.rp-tbl td{padding:10px 12px;border-top:1px solid #EFE8DD;vertical-align:top}
+.rp-pos{display:inline-flex;min-width:28px;height:28px;border-radius:50%;align-items:center;justify-content:center;font-weight:700;background:#F1EBE1}
+.rp-pos.p1{background:#C9A227;color:#fff}.rp-pos.p2{background:#A7A9AC;color:#fff}.rp-pos.p3{background:#B87333;color:#fff}
+.rp-wins{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.rp-win{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid #E6DED1;border-inline-start:4px solid #C9A227;border-radius:14px;padding:12px 14px}
+.rp-cup{font-size:22px;line-height:1}
+.rp-win b{font-family:Alexandria,sans-serif;font-weight:600;font-size:15px}
+.rp-sub{color:#6B5E55;font-size:13px;margin-top:3px}
+.rp-empty{color:#6B5E55;background:#fff;border:1px dashed #D9CFC0;border-radius:16px;padding:16px}
+@media (max-width:560px){.rp-head{justify-content:center;text-align:center}}
+.hz-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:32px}
+.hz-stat{border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);border-radius:20px;padding:22px}
+.hz-stat b{display:block;font-family:Alexandria,sans-serif;font-weight:800;font-size:54px;line-height:1;color:#fff;direction:ltr;text-align:start}
+html[dir=rtl] .hz-stat b{text-align:right}
+.hz-stat b small{font-size:22px;color:var(--accent);margin-inline-start:6px}
+.hz-stat span{display:block;margin-top:12px;color:#CFC6B8;line-height:1.8;font-size:15px}
+.hz-ar{display:grid;grid-template-columns:minmax(220px,1fr) 2fr;gap:24px;margin-top:28px;padding:26px;border-radius:20px;background:linear-gradient(135deg,rgba(200,16,46,.22),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.12)}
+.hz-ar h3{margin:0;font-family:Alexandria,sans-serif;font-weight:700;font-size:26px}
+.hz-ar p:last-child{margin:0;color:#E9E2D6;line-height:1.95;font-size:16px}
+@media (max-width:720px){.hz-ar{grid-template-columns:1fr}}
+.hz-h3{font-family:Alexandria,sans-serif;font-weight:700;font-size:24px;margin:0 0 16px}
+.hz-h3:not(:first-child){margin-top:40px}
+.hz-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.hz-card{background:#fff;border:1px solid #E6DED1;border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.hz-card b{font-family:Alexandria,sans-serif;font-weight:600;font-size:17px}
+.hz-tag{align-self:flex-start;font-size:12.5px;font-weight:600;color:var(--accent);background:#FBE9EC;border-radius:999px;padding:3px 10px}
+.hz-card p,.hz-fact p{margin:0;color:#3D3330;line-height:1.8;font-size:15px}
+.hz-fact{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid #E6DED1;border-radius:18px;padding:16px 18px}
+.hz-fact span{font-size:24px;line-height:1.2}
+.soon{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:40px 20px;border-radius:24px;border:1.5px dashed #D9CFC0;background:repeating-linear-gradient(135deg,#FBF8F3 0 12px,#F4EEE5 12px 24px);color:#3D3330}
+.soon b{font-family:Alexandria,sans-serif;font-weight:700;font-size:20px}
+.soon-sub{color:#6B5E55;font-size:15px;max-width:460px;line-height:1.8}
+.soon-ic{width:52px;height:52px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center}
+.soon.dark{background:repeating-linear-gradient(135deg,#2B2222 0 12px,#251D1D 12px 24px);border-color:#5A4B4B;color:#fff}
+.soon.dark .soon-sub{color:#CFC6B8}
+.upd{display:inline-flex;align-items:center;gap:8px;background:#FBE9EC;color:var(--accent);font-weight:600;font-size:14px;padding:8px 14px;border-radius:999px}
+.upd-dot{width:8px;height:8px;border-radius:50%;background:var(--accent);animation:cdp 1.2s infinite}
+#horses .eyebrow,#visit .eyebrow,#visit p[data-en="Venue"],.hz-stat b small{color:#F05A6C}
+#results tbody tr:first-child td:first-child{color:#8A6D12;font-weight:800}
+#results tbody tr:first-child td:first-child::after{content:" \1F3C6";font-size:14px}
+.lk{position:relative;border-radius:24px;overflow:hidden}
+.lk-body{filter:blur(9px);opacity:.75;pointer-events:none;user-select:none;-webkit-user-select:none}
+.lk-ov{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(242,235,221,.25)}
+.lk-pill{display:inline-flex;align-items:center;gap:10px;background:#1A1414;color:#fff;font-family:Alexandria,sans-serif;font-weight:700;font-size:20px;padding:14px 28px;border-radius:999px;box-shadow:0 10px 30px rgba(26,20,20,.25)}
+.lk-pill svg{color:#F05A6C}
+.lk.dark .lk-ov{background:rgba(26,20,20,.2)}
+.sk{background:#E3D9C8;border-radius:16px}
+.sk-dark{background:#3A2E2E;border-radius:16px}
+.tr-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;align-items:stretch}
+.tr{display:flex;flex-direction:column;gap:16px;background:#fff;border:1px solid #E6DED1;border-top:6px solid var(--tc);border-radius:22px;padding:22px}
+.tr-top{display:flex;align-items:center;gap:10px}
+.tr-top b{font-family:Alexandria,sans-serif;font-weight:700;font-size:20px}
+.tr-medal{width:26px;height:26px;border-radius:50%;background:var(--tc);box-shadow:inset 0 0 0 4px rgba(255,255,255,.35)}
+.tr-badge{margin-inline-start:auto;font-size:12.5px;font-weight:700;background:#F05A6C;color:#fff;border-radius:999px;padding:4px 10px}
+.tr-price{display:flex;align-items:baseline;gap:8px}
+.tr-num{font-family:Alexandria,sans-serif;font-weight:800;font-size:46px;line-height:1}
+.tr-cur{color:#6B5E55;font-size:14px}
+.tr-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;flex:1;font-size:15px;line-height:1.6;color:#3D3330}
+.tr-list li{display:flex;gap:8px}
+.tr-btn{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:999px;border:1.5px solid #1A1414;color:#1A1414;font-weight:700;font-size:15px;text-decoration:none}
+.tr-btn:hover{background:#1A1414;color:#fff}
+.tr-dark{background:#1A1414;border-color:#1A1414;border-top-color:var(--tc);color:#fff}
+.tr-dark .tr-cur,.tr-dark .tr-list{color:#E9E2D6}
+.tr-dark .tr-btn{background:var(--tc);border-color:var(--tc);color:#fff}
+.tr-dark .tr-btn:hover{background:#A50E1F;border-color:#A50E1F}
+#sp{position:fixed;inset:0;z-index:200;background:#F2EBDD;overflow-y:auto;-webkit-overflow-scrolling:touch}
 .pt{width:100%;border-collapse:collapse;font-size:15px;min-width:900px}
 .pt th{padding:12px 10px;font-weight:500;color:#6B5E55;font-size:13px;white-space:nowrap}
 .pt td{padding:13px 10px;border-top:1px solid #EFE8DC;vertical-align:middle}
 .pt td.n{font-family:Alexandria,sans-serif;font-weight:800;white-space:nowrap}
 .pt td.st{font-weight:700}
 .pt .art{font-size:12px;color:#8A7D72}
-.pt tr.brk td{background:#F7F3EC;color:#6B5E55;font-size:14px}
+.pt tr.brk td{background:#F2EBDD;color:#6B5E55;font-size:14px}
 .pt tr.gp td.n{color:var(--accent)}
 @media (max-width:640px){.h2{font-size:32px}.wrap{padding-left:20px;padding-right:20px}}
 </style>
-</head>
+<style id="lock-switch">.lk.open .lk-body{filter:none!important;opacity:1!important;pointer-events:auto!important;user-select:auto!important;-webkit-user-select:auto!important}.lk.open .lk-ov{display:none!important}</style></head>
 <body>
 
 <header class="top" style="background: #1A1414; color: #fff">
@@ -122,11 +284,13 @@ JUMP <span style="color: var(--accent)">BAHRAIN</span></a>
 <a href="#events" style="color: #E9E2D6" data-en="Calendar">البطولات</a>
 <a href="#results" style="color: #E9E2D6" data-en="Results">النتائج</a>
 <a href="#program" style="color: #E9E2D6" data-en="Schedule">البرنامج</a>
+<a href="#officials" style="color: #E9E2D6" data-en="Officials">اللجنة والحكام</a>
+<a href="#riders" style="color: #E9E2D6" data-en="Riders">الفرسان</a>
 <a href="#news" style="color: #E9E2D6" data-en="News">الأخبار</a>
 <a href="#gallery" style="color: #E9E2D6" data-en="Gallery">الصور</a>
-<a href="#riders" style="color: #E9E2D6" data-en="Riders">الفرسان</a>
-<a href="#interviews" style="color: #E9E2D6" data-en="Interviews">المقابلات</a>
+<a href="#horses" style="color: #E9E2D6" data-en="Horses">عالم الخيل</a>
 <a href="#sponsors" style="color: #E9E2D6" data-en="Sponsors">الرعاة</a>
+<a href="#wishes" style="color: #E9E2D6" data-en="Opinions">آراء</a>
 <a href="#visit" style="color: #E9E2D6" data-en="Venue">الموقع</a>
 <button type="button" id="lang" style="font: inherit; font-size: 15px; font-weight: 600; background: none; color: #fff; border: 1.5px solid #5A4B4B; border-radius: 999px; padding: 8px 16px; cursor: pointer; min-height: 44px">EN</button>
 <a href="#events" style="display: inline-flex; align-items: center; gap: 8px; border: 1.5px solid var(--accent); color: #fff; padding: 10px 20px; border-radius: 999px; font-weight: 600"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg><span data-en="Season 2026/2027">موسم 2026/2027</span></a>
@@ -152,27 +316,32 @@ JUMP <span style="color: var(--accent)">BAHRAIN</span></a>
 <span id="next-date" style="color: #CFC6B8; font-size: 14px"></span>
 </div>
 </div>
+<div id="cd" class="cd" hidden aria-live="off">
+<div class="cd-u"><b id="cd-d">0</b><span data-en="Days">يوم</span></div>
+<div class="cd-u"><b id="cd-h">00</b><span data-en="Hours">ساعة</span></div>
+<div class="cd-u"><b id="cd-m">00</b><span data-en="Minutes">دقيقة</span></div>
+<div class="cd-u"><b id="cd-s">00</b><span data-en="Seconds">ثانية</span></div>
+</div>
+<p id="cd-live" class="cd-live" hidden><span class="cd-dot"></span><span data-en="The championship is under way now">البطولة جارية الآن</span></p>
 </div>
 </div>
-<svg viewBox="0 0 1440 40" preserveAspectRatio="none" style="position: relative; z-index: 2; display: block; width: 100%; height: 40px; margin-top: -40px" aria-hidden="true"><path d="M0 40 L60 0 L120 40 L180 0 L240 40 L300 0 L360 40 L420 0 L480 40 L540 0 L600 40 L660 0 L720 40 L780 0 L840 40 L900 0 L960 40 L1020 0 L1080 40 L1140 0 L1200 40 L1260 0 L1320 40 L1380 0 L1440 40 Z" fill="#F7F3EC"></path></svg>
+<svg viewBox="0 0 1440 40" preserveAspectRatio="none" style="position: relative; z-index: 2; display: block; width: 100%; height: 40px; margin-top: -40px" aria-hidden="true"><path d="M0 40 L60 0 L120 40 L180 0 L240 40 L300 0 L360 40 L420 0 L480 40 L540 0 L600 40 L660 0 L720 40 L780 0 L840 40 L900 0 L960 40 L1020 0 L1080 40 L1140 0 L1200 40 L1260 0 L1320 40 L1380 0 L1440 40 Z" fill="#F2EBDD"></path></svg>
 </section>
-
 <section id="events" class="wrap" style="padding-top: 88px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px; margin-bottom: 24px">
 <div><p class="eyebrow" data-en="Calendar">البطولات</p><h2 class="h2" data-en="Season 2026/2027">موسم 2026/2027</h2></div>
 <p style="margin: 0; color: #6B5E55; font-size: 14px" data-en="* Dates are subject to change.">* التواريخ عرضة للتغيير.</p>
 </div>
 <div id="ev-list" style="display: flex; flex-direction: column; gap: 12px">
-<div class="ev" data-end="2026-11-06"><span style="font-family: Alexandria, sans-serif; font-weight: 600; font-size: 19px" data-en="Season Opening Show Jumping Championship">بطولة افتتاح موسم قفز الحواجز</span><span style="display: inline-flex; align-items: center; gap: 12px; color: #6B5E55"><span class="badge"></span><button type="button" class="ev-link" hidden></button><span data-en="6 Nov 2026">6 نوفمبر 2026</span></span></div>
-<div class="ev" data-end="2026-11-20" data-cancelled="1"><span style="font-family: Alexandria, sans-serif; font-weight: 600; font-size: 19px" data-en="Royal Equestrian Federation Show Jumping Championship">بطولة الاتحاد الملكي للفروسية لقفز الحواجز</span><span style="display: inline-flex; align-items: center; gap: 12px; color: #6B5E55"><span class="badge"></span><button type="button" class="ev-link" hidden></button><span data-en="20 Nov 2026">20 نوفمبر 2026</span></span></div>
-<div class="ev" data-end="2026-12-04"><span style="font-family: Alexandria, sans-serif; font-weight: 600; font-size: 19px" data-en="Royal Equestrian Federation Show Jumping Championship">بطولة الاتحاد الملكي للفروسية لقفز الحواجز</span><span style="display: inline-flex; align-items: center; gap: 12px; color: #6B5E55"><span class="badge"></span><button type="button" class="ev-link" hidden></button><span data-en="4 Dec 2026">4 ديسمبر 2026</span></span></div>
-<div class="ev" data-start="2026-12-18" data-end="2026-12-19"><span style="font-family: Alexandria, sans-serif; font-weight: 600; font-size: 19px" data-en="National Day Show Jumping Championship – International CSI1*">بطولة العيد الوطني لقفز الحواجز – بطولة دولية CSI1*</span><span style="display: inline-flex; align-items: center; gap: 12px; color: #6B5E55"><span class="badge"></span><button type="button" class="ev-link" hidden></button><span data-en="18–19 Dec 2026">18–19 ديسمبر 2026</span></span></div>
-<div class="ev" data-end="2027-01-01"><span style="font-family: Alexandria, sans-serif; font-weight: 600; font-size: 19px" data-en="Alba Show Jumping Championship">بطولة ألبا لقفز الحواجز</span><span style="display: inline-flex; align-items: center; gap: 12px; color: #6B5E55"><span class="badge"></span><button type="button" class="ev-link" hidden></button><span data-en="1 Jan 2027">1 يناير 2027</span></span></div>
-<div class="ev" data-start="2027-01-08" data-end="2027-01-09"><span style="font-family: Alexandria, sans-serif; font-weight: 600; font-size: 19px" data-en="HH Shaikh Khalid bin Hamad Al Khalifa International Show Jumping Championship · CSI1* – CSIY-B – CSIJ – CSN">بطولة سمو الشيخ خالد بن حمد آل خليفة الدولية لقفز الحواجز · CSI1* – CSIY-B – CSIJ – CSN</span><span style="display: inline-flex; align-items: center; gap: 12px; color: #6B5E55"><span class="badge"></span><button type="button" class="ev-link" hidden></button><span data-en="8–9 Jan 2027">8–9 يناير 2027</span></span></div>
-<div class="ev" data-start="2027-01-28" data-end="2027-01-30"><span style="font-family: Alexandria, sans-serif; font-weight: 600; font-size: 19px" data-en="HH Shaikh Nasser bin Hamad Al Khalifa International Show Jumping Championship · CSI1* – CSIY-B – CSIJ – CSN">بطولة سمو الشيخ ناصر بن حمد آل خليفة الدولية لقفز الحواجز · CSI1* – CSIY-B – CSIJ – CSN</span><span style="display: inline-flex; align-items: center; gap: 12px; color: #6B5E55"><span class="badge"></span><button type="button" class="ev-link" hidden></button><span data-en="28–30 Jan 2027">28–30 يناير 2027</span></span></div>
+<div class="ev" data-end="2026-11-06"><span style="font-family: Alexandria, sans-serif; font-weight: 600; font-size: 19px" data-en="Season Opening Show Jumping Championship">بطولة افتتاح موسم قفز الحواجز</span><span style="display: inline-flex; align-items: center; gap: 12px; color: #6B5E55"><span class="badge"></span><button type="button" class="ev-link" hidden></button><button type="button" class="ev-link ev-ph" hidden></button><span data-en="6 Nov 2026">6 نوفمبر 2026</span></span></div>
+<div class="ev" data-end="2026-11-20" data-cancelled="1"><span style="font-family: Alexandria, sans-serif; font-weight: 600; font-size: 19px" data-en="Royal Equestrian Federation Show Jumping Championship">بطولة الاتحاد الملكي للفروسية لقفز الحواجز</span><span style="display: inline-flex; align-items: center; gap: 12px; color: #6B5E55"><span class="badge"></span><button type="button" class="ev-link" hidden></button><button type="button" class="ev-link ev-ph" hidden></button><span data-en="20 Nov 2026">20 نوفمبر 2026</span></span></div>
+<div class="ev" data-end="2026-12-04"><span style="font-family: Alexandria, sans-serif; font-weight: 600; font-size: 19px" data-en="Royal Equestrian Federation Show Jumping Championship">بطولة الاتحاد الملكي للفروسية لقفز الحواجز</span><span style="display: inline-flex; align-items: center; gap: 12px; color: #6B5E55"><span class="badge"></span><button type="button" class="ev-link" hidden></button><button type="button" class="ev-link ev-ph" hidden></button><span data-en="4 Dec 2026">4 ديسمبر 2026</span></span></div>
+<div class="ev" data-start="2026-12-18" data-end="2026-12-19"><span style="font-family: Alexandria, sans-serif; font-weight: 600; font-size: 19px" data-en="National Day Show Jumping Championship – International CSI1*">بطولة العيد الوطني لقفز الحواجز – بطولة دولية CSI1*</span><span style="display: inline-flex; align-items: center; gap: 12px; color: #6B5E55"><span class="badge"></span><button type="button" class="ev-link" hidden></button><button type="button" class="ev-link ev-ph" hidden></button><span data-en="18–19 Dec 2026">18–19 ديسمبر 2026</span></span></div>
+<div class="ev" data-end="2027-01-01"><span style="font-family: Alexandria, sans-serif; font-weight: 600; font-size: 19px" data-en="Alba Show Jumping Championship">بطولة ألبا لقفز الحواجز</span><span style="display: inline-flex; align-items: center; gap: 12px; color: #6B5E55"><span class="badge"></span><button type="button" class="ev-link" hidden></button><button type="button" class="ev-link ev-ph" hidden></button><span data-en="1 Jan 2027">1 يناير 2027</span></span></div>
+<div class="ev" data-start="2027-01-08" data-end="2027-01-09"><span style="font-family: Alexandria, sans-serif; font-weight: 600; font-size: 19px" data-en="HH Shaikh Khalid bin Hamad Al Khalifa International Show Jumping Championship · CSI1* – CSIY-B – CSIJ – CSN">بطولة سمو الشيخ خالد بن حمد آل خليفة الدولية لقفز الحواجز · CSI1* – CSIY-B – CSIJ – CSN</span><span style="display: inline-flex; align-items: center; gap: 12px; color: #6B5E55"><span class="badge"></span><button type="button" class="ev-link" hidden></button><button type="button" class="ev-link ev-ph" hidden></button><span data-en="8–9 Jan 2027">8–9 يناير 2027</span></span></div>
+<div class="ev" data-start="2027-01-28" data-end="2027-01-30"><span style="font-family: Alexandria, sans-serif; font-weight: 600; font-size: 19px" data-en="HH Shaikh Nasser bin Hamad Al Khalifa International Show Jumping Championship · CSI1* – CSIY-B – CSIJ – CSN">بطولة سمو الشيخ ناصر بن حمد آل خليفة الدولية لقفز الحواجز · CSI1* – CSIY-B – CSIJ – CSN</span><span style="display: inline-flex; align-items: center; gap: 12px; color: #6B5E55"><span class="badge"></span><button type="button" class="ev-link" hidden></button><button type="button" class="ev-link ev-ph" hidden></button><span data-en="28–30 Jan 2027">28–30 يناير 2027</span></span></div>
 </div>
 </section>
-
 <section id="results" class="wrap" style="padding-top: 56px; padding-bottom: 40px">
 <div style="background: #fff; border: 1px solid #E6DED1; border-radius: 28px; padding: 32px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 20px">
@@ -190,15 +359,14 @@ JUMP <span style="color: var(--accent)">BAHRAIN</span></a>
 <p id="res-note" style="margin: 16px 0 0; color: #6B5E55; font-size: 14px"></p>
 </div>
 </section>
-
 <section id="program" class="wrap" style="padding-top: 56px; padding-bottom: 56px">
 <div style="margin-bottom: 24px"><p class="eyebrow" data-en="Schedule">البرنامج</p><h2 class="h2" data-en="Next championship schedule">أوقات البطولة القادمة</h2></div>
 <div style="background: #fff; border: 1px solid #E6DED1; border-radius: 28px; padding: 16px 24px; overflow-x: auto">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px; padding: 12px 12px 18px; border-bottom: 2px solid #1A1414; min-width: 900px">
-<span style="font-family: Alexandria, sans-serif; font-weight: 800; font-size: 22px" data-en="Royal Equestrian Federation Show Jumping Championship">بطولة الاتحاد الملكي للفروسية لقفز الحواجز</span>
-<span style="display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; color: #6B5E55"><span style="display: inline-flex; align-items: center; gap: 8px"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg><span data-en="Friday 4 Dec 2026">الجمعة 4 ديسمبر 2026</span></span><span style="display: inline-flex; align-items: center; gap: 8px"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg><span data-en="Bahrain Defence Force Arena">ميدان قوة الدفاع</span></span></span>
+<span style="font-family: Alexandria, sans-serif; font-weight: 800; font-size: 22px" data-en="National Day Show Jumping Championship CSI1*">بطولة العيد الوطني لقفز الحواجز <span dir="ltr">CSI1*</span></span>
+<span style="display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; color: #6B5E55"><span style="display: inline-flex; align-items: center; gap: 8px"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg><span data-en="18–19 Dec 2026"><span dir="ltr">18–19</span> ديسمبر 2026</span></span><span style="display: inline-flex; align-items: center; gap: 8px"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg><span data-en="Military Sports Union (Riffa)">اتحاد الرياضي العسكري (الرفة)</span></span></span>
 </div>
-<table class="pt">
+<div class="lk" style="border-radius:0"><div class="lk-body" aria-hidden="true" inert><table class="pt">
 <thead><tr><th data-en="Class">المسابقة</th><th data-en="Category">الفئة</th><th data-en="Height">الارتفاع</th><th data-en="Format">نوع المسابقة</th><th data-en="Riders">عدد الفرسان</th><th data-en="Course walk">تفقد المسلك</th><th data-en="Course closed">إغلاق المسلك</th><th data-en="Start">البداية</th><th data-en="Finish">النهاية</th></tr></thead>
 <tbody>
 <tr><td class="n">1</td><td><span style="font-weight:600" data-en="Green">المبتدئين</span></td><td><span data-en="70/80 cm">70/80 سم</span></td><td><span data-en="Clear Round">جولة بدون أخطاء</span><br><span class="art">FEI 220.1.1.1</span></td><td><span data-en="15">15</span></td><td>7:20</td><td>7:35</td><td class="st">7:45</td><td>8:20</td></tr>
@@ -206,185 +374,429 @@ JUMP <span style="color: var(--accent)">BAHRAIN</span></a>
 <tr><td class="n">3 + 4</td><td><span style="font-weight:600" data-en="Junior 2 + Open 1">الناشئين – المستوى الثاني + المتقدمين – المستوى الأول</span></td><td><span data-en="105/115 cm">105/115 سم</span></td><td><span data-en="Two Phase">على مرحلتين</span><br><span class="art">FEI 222.1.4.3</span></td><td><span data-en="15 J + 37 Open 1">15 ناشئين + 37 متقدمين</span></td><td>10:00</td><td>10:20</td><td class="st">10:30</td><td>12:15</td></tr>
 <tr class="brk"><td colspan="5"><span data-en="Prize giving for Juniors and Open 1, break">توزيع جوائز الناشئين والمتقدمين – المستوى الأول، واستراحة</span></td><td colspan="4" style="text-align:center"><span dir="ltr" style="unicode-bidi:isolate">12:15 – 13:10</span></td></tr>
 <tr><td class="n">5</td><td><span style="font-weight:600" data-en="Open 2">المتقدمين – المستوى الثاني</span></td><td><span data-en="120/125 cm">120/125 سم</span></td><td><span data-en="Speed">ضد الزمن</span><br><span class="art">FEI 220.2.1.1</span></td><td><span data-en="22">22</span></td><td>12:45</td><td>13:15</td><td class="st">13:30</td><td>14:15</td></tr>
-<tr><td class="n">6</td><td><span style="font-weight:600" data-en="Open 3">المتقدمين – المستوى الثالث</span></td><td><span data-en="130/135 cm">130/135 سم</span></td><td><span data-en="Accumulator">جمع النقاط</span><br><span class="art">FEI 229</span></td><td><span data-en="11">11</span></td><td>14:25</td><td>14:40</td><td class="st">14:50</td><td>15:15</td></tr>
+<tr><td class="n">6</td><td><span style="font-weight:600" data-en="Open 3">المتقدمين – المستوى الثالث</span></td><td><span data-en="130/135 cm">130/135 سم</span></td><td><span data-en="Accumulator (Joker)">جمع النقاط مع حاجز الجوكر</span><br><span class="art">FEI 229</span></td><td><span data-en="11">11</span></td><td>14:25</td><td>14:40</td><td class="st">14:50</td><td>15:15</td></tr>
 <tr class="gp"><td class="n">7</td><td><span style="font-weight:600" data-en="Open 4 (Grand Prix)">المتقدمين – المستوى الرابع (المسابقة الكبرى)</span></td><td><span data-en="140 cm">140 سم</span></td><td><span data-en="Over two rounds – Round 1">جولتان – الجولة الأولى</span><br><span class="art">FEI 221.3.3.1</span></td><td><span data-en="7">7</span></td><td>15:25</td><td>15:40</td><td class="st">15:50</td><td>16:10</td></tr>
 <tr class="gp"><td class="n">7</td><td><span style="font-weight:600" data-en="Open 4 (Grand Prix)">المتقدمين – المستوى الرابع (المسابقة الكبرى)</span></td><td><span data-en="145 cm">145 سم</span></td><td><span data-en="Over two rounds – Round 2">جولتان – الجولة الثانية</span><br><span class="art">FEI 221.3.3.1</span></td><td><span data-en="7">7</span></td><td>16:20</td><td>16:35</td><td class="st">16:45</td><td>17:00</td></tr>
 <tr class="brk"><td colspan="5"><span data-en="Prize giving for Open 2, 3 and 4">توزيع جوائز المتقدمين – المستويات الثاني والثالث والرابع</span></td><td colspan="4" style="text-align:center"><span dir="ltr" style="unicode-bidi:isolate">17:05 – 17:30</span></td></tr>
 </tbody>
-</table>
+</table></div><div class="lk-ov"><span class="lk-pill"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-en="Schedule coming soon">الأوقات قريباً</span></span></div></div>
 </div>
 </section>
+<section id="officials" class="wrap" style="padding-top: 56px; padding-bottom: 56px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px; margin-bottom: 28px">
+<div><p class="eyebrow" data-en="Officials">اللجنة والحكام</p><h2 class="h2" data-en="Committee and officials">اللجنة المنظمة والحكام</h2></div>
+</div>
+<div class="lk"><div class="lk-body" aria-hidden="true" inert><h3 style="margin: 0 0 14px; font-family: Alexandria, sans-serif; font-weight: 700; font-size: 22px" data-en="Show Jumping Committee">لجنة قفز الحواجز</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px">
+<article class="jc">
+<img src="images/abdulla.jpg" alt="الشيخ عبدالله بن محمد آل خليفة" style="width: 72px; height: 72px; border-radius: 50%; flex: none; object-fit: cover; object-position: 50% 40%; border: 2px solid var(--accent); background: #fff">
+<div style="display: flex; flex-direction: column; gap: 4px; min-width: 0">
+<span style="color: var(--accent); font-size: 13px; font-weight: 600" data-en="Chairman, Show Jumping Committee">رئيس لجنة قفز الحواجز</span>
+<span style="font-family: Alexandria, sans-serif; font-weight: 600; font-size: 18px" data-en="Shaikh Abdulla bin Mohammed Al Khalifa">الشيخ عبدالله بن محمد آل خليفة</span>
+<span style="color: #6B5E55; font-size: 14px" data-en="Bahrain Royal Equestrian & Endurance Federation">الاتحاد الملكي البحريني للفروسية وسباقات القدرة</span>
+</div>
+</article>
+<article class="jc">
+<div style="width: 72px; height: 72px; border-radius: 50%; flex: none; background: #1A1414; color: #fff; display: flex; align-items: center; justify-content: center; font-family: Alexandria, sans-serif; font-weight: 700; font-size: 26px; border: 2px solid var(--accent)" aria-hidden="true">ع</div>
+<div style="display: flex; flex-direction: column; gap: 4px; min-width: 0">
+<span style="font-family: Alexandria, sans-serif; font-weight: 600; font-size: 18px" data-en="Abdulaziz Al Rumaihi">عبدالعزيز الرميحي</span>
+<span style="color: var(--accent); font-size: 14px; font-weight: 600" data-en="Committee Member">عضو لجنة قفز الحواجز</span>
+</div>
+</article>
+<article class="jc">
+<div style="width: 72px; height: 72px; border-radius: 50%; flex: none; background: #1A1414; color: #fff; display: flex; align-items: center; justify-content: center; font-family: Alexandria, sans-serif; font-weight: 700; font-size: 26px; border: 2px solid var(--accent)" aria-hidden="true">ه</div>
+<div style="display: flex; flex-direction: column; gap: 4px; min-width: 0">
+<span style="font-family: Alexandria, sans-serif; font-weight: 600; font-size: 18px" data-en="Ms. Huda Janahi">السيدة هدى جناحي</span>
+<span style="color: var(--accent); font-size: 14px; font-weight: 600" data-en="Committee Member">عضو لجنة قفز الحواجز</span>
+</div>
+</article>
+<article class="jc">
+<div style="width: 72px; height: 72px; border-radius: 50%; flex: none; background: #1A1414; color: #fff; display: flex; align-items: center; justify-content: center; font-family: Alexandria, sans-serif; font-weight: 700; font-size: 26px; border: 2px solid var(--accent)" aria-hidden="true">د</div>
+<div style="display: flex; flex-direction: column; gap: 4px; min-width: 0">
+<span style="font-family: Alexandria, sans-serif; font-weight: 600; font-size: 18px" data-en="Dana Al Wardi">دانة الوردي</span>
+<span style="color: var(--accent); font-size: 14px; font-weight: 600" data-en="Committee Member">عضو لجنة قفز الحواجز</span>
+</div>
+</article>
+</div>
+<h3 style="margin: 36px 0 14px; font-family: Alexandria, sans-serif; font-weight: 700; font-size: 22px" data-en="Judges">الحكام</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px">
+<article class="jc">
+<img src="images/dadallah-m.jpg" alt="محمد دادالله" style="width: 72px; height: 72px; border-radius: 50%; flex: none; object-fit: cover; object-position: 50% 30%; border: 2px solid var(--accent); background: #fff">
+<div style="display: flex; flex-direction: column; gap: 4px; min-width: 0">
+<span style="font-family: Alexandria, sans-serif; font-weight: 600; font-size: 18px" data-en="Mohammed Dadallah">محمد دادالله</span>
+<span style="color: var(--accent); font-size: 14px; font-weight: 600" data-en="International judge">حكم دولي</span>
+</div>
+</article>
+<article class="jc">
+<div style="width: 72px; height: 72px; border-radius: 50%; flex: none; background: #1A1414; color: #fff; display: flex; align-items: center; justify-content: center; font-family: Alexandria, sans-serif; font-weight: 700; font-size: 26px; border: 2px solid var(--accent)" aria-hidden="true">ع</div>
+<div style="display: flex; flex-direction: column; gap: 4px; min-width: 0">
+<span style="font-family: Alexandria, sans-serif; font-weight: 600; font-size: 18px" data-en="Abdulsamad Al Busta">عبدالصمد البوسطة</span>
+<span style="color: var(--accent); font-size: 14px; font-weight: 600" data-en="International judge">حكم دولي</span>
+</div>
+</article>
+<article class="jc">
+<div style="width: 72px; height: 72px; border-radius: 50%; flex: none; background: #1A1414; color: #fff; display: flex; align-items: center; justify-content: center; font-family: Alexandria, sans-serif; font-weight: 700; font-size: 26px; border: 2px solid var(--accent)" aria-hidden="true">ح</div>
+<div style="display: flex; flex-direction: column; gap: 4px; min-width: 0">
+<span style="font-family: Alexandria, sans-serif; font-weight: 600; font-size: 18px" data-en="Haider Al Zoubi">حيدر الزعبي</span>
+<span style="color: var(--accent); font-size: 14px; font-weight: 600" data-en="International judge">حكم دولي</span>
+</div>
+</article>
+<article class="jc">
+<img src="images/ayedh.jpg" alt="عايض الغيلان" style="width: 72px; height: 72px; border-radius: 50%; flex: none; object-fit: cover; object-position: 50% 35%; border: 2px solid var(--accent); background: #fff">
+<div style="display: flex; flex-direction: column; gap: 4px; min-width: 0">
+<span style="font-family: Alexandria, sans-serif; font-weight: 600; font-size: 18px" data-en="Ayedh Al Ghailan">عايض الغيلان</span>
+<span style="color: var(--accent); font-size: 14px; font-weight: 600" data-en="International judge">حكم دولي</span>
+</div>
+</article>
+<article class="jc">
+<img src="images/muneer.jpg" alt="منير ضيف" style="width: 72px; height: 72px; border-radius: 50%; flex: none; object-fit: cover; object-position: 50% 35%; border: 2px solid var(--accent); background: #fff">
+<div style="display: flex; flex-direction: column; gap: 4px; min-width: 0">
+<span style="font-family: Alexandria, sans-serif; font-weight: 600; font-size: 18px" data-en="Muneer Dhaif">منير ضيف</span>
+<span style="color: var(--accent); font-size: 14px; font-weight: 600" data-en="National judge">حكم محلي</span>
+</div>
+</article>
+<article class="jc">
+<img src="images/fatima.jpg" alt="فاطمة الهاشلي" style="width: 72px; height: 72px; border-radius: 50%; flex: none; object-fit: cover; object-position: 50% 30%; border: 2px solid var(--accent); background: #fff">
+<div style="display: flex; flex-direction: column; gap: 4px; min-width: 0">
+<span style="font-family: Alexandria, sans-serif; font-weight: 600; font-size: 18px" data-en="Fatima Al Hashli">فاطمة الهاشلي</span>
+<span style="color: var(--accent); font-size: 14px; font-weight: 600" data-en="National judge">حكم محلي</span>
+</div>
+</article>
+<article class="jc">
+<img src="images/taif.jpg" alt="طيف علي" style="width: 72px; height: 72px; border-radius: 50%; flex: none; object-fit: cover; object-position: 50% 35%; border: 2px solid var(--accent); background: #fff">
+<div style="display: flex; flex-direction: column; gap: 4px; min-width: 0">
+<span style="font-family: Alexandria, sans-serif; font-weight: 600; font-size: 18px" data-en="Taif Ali">طيف علي</span>
+<span style="color: var(--accent); font-size: 14px; font-weight: 600" data-en="National judge">حكم محلي</span>
+</div>
+</article>
+</div>
+<h3 style="margin: 36px 0 14px; font-family: Alexandria, sans-serif; font-weight: 700; font-size: 22px" data-en="Course Designers">مصممو المسالك</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px">
+<article class="jc">
+<div style="width: 72px; height: 72px; border-radius: 50%; flex: none; background: #1A1414; color: #fff; display: flex; align-items: center; justify-content: center; font-family: Alexandria, sans-serif; font-weight: 700; font-size: 26px; border: 2px solid var(--accent)" aria-hidden="true">ح</div>
+<div style="display: flex; flex-direction: column; gap: 4px; min-width: 0">
+<span style="font-family: Alexandria, sans-serif; font-weight: 600; font-size: 18px" data-en="Hasan Ghuloom">حسن غلوم</span>
+</div>
+</article>
+<article class="jc">
+<div style="width: 72px; height: 72px; border-radius: 50%; flex: none; background: #1A1414; color: #fff; display: flex; align-items: center; justify-content: center; font-family: Alexandria, sans-serif; font-weight: 700; font-size: 26px; border: 2px solid var(--accent)" aria-hidden="true">ح</div>
+<div style="display: flex; flex-direction: column; gap: 4px; min-width: 0">
+<span style="font-family: Alexandria, sans-serif; font-weight: 600; font-size: 18px" data-en="Hussain Al Mousawi">حسين الموسوي</span>
+</div>
+</article>
+<article class="jc">
+<div style="width: 72px; height: 72px; border-radius: 50%; flex: none; background: #1A1414; color: #fff; display: flex; align-items: center; justify-content: center; font-family: Alexandria, sans-serif; font-weight: 700; font-size: 26px; border: 2px solid var(--accent)" aria-hidden="true">ط</div>
+<div style="display: flex; flex-direction: column; gap: 4px; min-width: 0">
+<span style="font-family: Alexandria, sans-serif; font-weight: 600; font-size: 18px" data-en="Talib Al Alawi">طالب العلوي</span>
+</div>
+</article>
+</div>
+</div><div class="lk-ov"><span class="lk-pill"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-en="Coming soon">قريباً</span></span></div></div>
+</section>
+<section id="riders" class="wrap" style="padding-top: 56px; padding-bottom: 56px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px; margin-bottom: 20px">
+<div><p class="eyebrow" data-en="Riders">الفرسان</p><h2 class="h2" data-en="Meet the riders">تعرّف على الفرسان</h2></div>
+<p id="rd-count" style="margin: 0; color: #6B5E55; font-size: 15px"></p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 16px">
+<label style="flex: 1 1 260px; display: flex; align-items: center; gap: 10px; background: #fff; border: 1px solid #E6DED1; border-radius: 999px; padding: 0 16px; min-height: 48px">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6B5E55" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>
+<span class="sr" data-en="Search riders or horses">ابحث عن فارس أو جواد</span>
+<input id="rd-q" type="search" style="flex: 1; border: 0; outline: 0; font: inherit; font-size: 15px; background: transparent; min-height: 44px" placeholder="ابحث عن فارس أو جواد" data-ph-en="Search riders or horses">
+</label>
+</div>
+<div id="rd-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; margin-top: 8px"></div>
+<div id="rd-more-wrap" style="display: flex; justify-content: center; margin-top: 16px"><button type="button" id="rd-more" class="ctab"></button></div>
+<p style="margin: 20px 0 0; color: #6B5E55; font-size: 13px" data-en="Source: BREEF start lists. Horse names as officially registered.">المصدر: قوائم الانطلاق الرسمية للاتحاد. أسماء الجياد كما هي مسجلة رسمياً.</p>
+</section>
+
+<div id="rp" hidden role="dialog" aria-modal="true" aria-labelledby="rp-name">
+<div class="art-bar"><button type="button" class="art-back" data-rback><span aria-hidden="true">→</span><span data-en="Back to riders">العودة إلى الفرسان</span></button><span style="font-family:Alexandria,sans-serif;font-weight:800;letter-spacing:.04em">JUMP <span style="color:var(--accent)">BAHRAIN</span></span></div>
+<div class="art-in" id="rp-body"></div>
+</div>
+
 
 <section id="news" class="wrap" style="padding-top: 56px; padding-bottom: 56px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px; margin-bottom: 24px">
-<div><p class="eyebrow" data-en="Media">الإعلام</p><h2 class="h2" data-en="Latest news">آخر الأخبار</h2></div>
+<div><p class="eyebrow" data-en="Media">الإعلام</p><h2 class="h2" data-en="News">الأخبار</h2></div>
 <div id="nf" style="display: flex; flex-wrap: wrap; gap: 8px">
 <button type="button" class="ctab on" data-f="all" data-en="All">الكل</button>
-<button type="button" class="ctab" data-f="news" data-en="News">أخبار</button>
-<button type="button" class="ctab" data-f="interview" data-en="Interviews">مقابلات</button>
 <button type="button" class="ctab" data-f="statement" data-en="Statements">تصريحات</button>
+<button type="button" class="ctab" data-f="news" data-en="News">أخبار</button>
+<button type="button" class="ctab" data-f="interview" data-en="From the riders">بلسان الفرسان</button>
 </div>
 </div>
-<div id="nlist" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 24px">
-<a class="nc" data-type="news" href="https://akhbar-alkhaleej.com/news/article/1457100" target="_blank" rel="noopener">
-<div class="ph nimg" data-en="[News photo]">[صورة الخبر]</div>
-<div style="display: flex; flex-direction: column; gap: 8px; padding: 18px 4px 4px">
-<span class="tag" data-en="News">خبر</span>
-<span class="nt" data-en="Hussain Dadallah wins the Grand Prix at the season opener">حسين دادالله يحرز لقب المسابقة الكبرى في افتتاح الموسم</span>
-<span style="color: #6B5E55; font-size: 14px" data-en="9 Nov 2026 · Akhbar Al Khaleej">9 نوفمبر 2026 · أخبار الخليج</span>
+<div id="reels-wrap">
+<h3 style="margin: 0 0 14px; font-family: Alexandria, sans-serif; font-weight: 700; font-size: 22px" data-en="From the riders">بلسان الفرسان</h3>
+<div style="margin-bottom:28px"><div class="lk"><div class="lk-body" aria-hidden="true" inert><div style="display:flex;gap:14px;padding:4px"><div class="sk-dark" style="flex:0 0 200px;aspect-ratio:9/16;background:#2B2222"></div><div class="sk-dark" style="flex:0 0 200px;aspect-ratio:9/16;background:#2B2222"></div><div class="sk-dark" style="flex:0 0 200px;aspect-ratio:9/16;background:#2B2222"></div><div class="sk-dark" style="flex:0 0 200px;aspect-ratio:9/16;background:#2B2222"></div><div class="sk-dark" style="flex:0 0 200px;aspect-ratio:9/16;background:#2B2222"></div></div></div><div class="lk-ov"><span class="lk-pill"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-en="Coming soon">قريباً</span></span></div></div></div>
 </div>
-</a>
-<a class="nc" data-type="interview" href="#">
-<div style="position: relative"><div class="ph nimg" data-en="[Interview photo or video]">[صورة أو فيديو المقابلة]</div><span class="play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"></path></svg></span></div>
-<div style="display: flex; flex-direction: column; gap: 8px; padding: 18px 4px 4px">
-<span class="tag" data-en="Interview">مقابلة</span>
-<span class="nt" data-en="[Interview title]">[عنوان المقابلة]</span>
-<span style="color: #6B5E55; font-size: 14px" data-en="[Rider name] · [Date]">[اسم الفارس] · [التاريخ]</span>
+<div id="nlist" class="ngrid">
+<article class="nc" data-type="statement">
+<div class="nmedia"><div class="nf-in"><img src="images/abdulla.jpg" alt="" loading="lazy"></div><span class="nf-mark" aria-hidden="true">JUMP <b>BAHRAIN</b></span><span class="ntag" data-en="Statement">تصريح</span></div>
+<div class="nbody">
+<span class="ndate" data-en="3 Dec 2026">3 ديسمبر 2026</span>
+<h3 class="nt" data-en="Abdulla bin Mohammed: we expect highly competitive classes as riders and local stables come well prepared">عبدالله بن محمد: سنشهد مسابقات تنافسية عالية المستوى في ظل استعدادات الفرسان والإسطبلات المحلية</h3>
+<div class="ntext"><p data-en="Shaikh Abdulla bin Mohammed Al Khalifa, chairman of the Show Jumping Committee at the Bahrain Royal Equestrian and Endurance Federation, confirmed the organising committee is ready for the Royal Federation Show Jumping Championship on Friday 4 December 2026.">أكد سعادة الشيخ عبدالله بن محمد آل خليفة، رئيس لجنة قفز الحواجز بالاتحاد الملكي البحريني للفروسية وسباقات القدرة، اكتمال استعدادات اللجنة المنظمة لانطلاق منافسات بطولة الاتحاد الملكي لقفز الحواجز يوم الجمعة 4 ديسمبر 2026.</p><p data-en="He expects a high level of competition, given the serious preparation by riders and local stables since the start of the season.">وتوقّع سعادته أن تشهد البطولة مسابقات تنافسية عالية المستوى، في ظل الاستعدادات الجادة التي أجراها الفرسان والإسطبلات المحلية منذ انطلاق الموسم.</p></div>
+<span class="nread" data-en="Read the full story →">اقرأ الخبر ←</span>
+<div class="nsrc"><span data-en="Source">المصدر</span><b data-en="Bahrain Royal Equestrian & Endurance Federation">الاتحاد الملكي البحريني للفروسية وسباقات القدرة</b></div>
 </div>
-</a>
-<a class="nc" data-type="statement" href="#">
-<div class="ph nimg" data-en="[Speaker photo]">[صورة صاحب التصريح]</div>
-<div style="display: flex; flex-direction: column; gap: 8px; padding: 18px 4px 4px">
-<span class="tag" data-en="Statement">تصريح</span>
-<span class="nt" data-en="[Short quote from the statement]">[نص مختصر من التصريح]</span>
-<span style="color: #6B5E55; font-size: 14px" data-en="[Name and title] · [Date]">[اسم صاحب التصريح وصفته] · [التاريخ]</span>
+</article>
+<article class="nc" data-type="statement">
+<div class="nmedia"><div class="nf-in"><img src="images/abdulla.jpg" alt="" loading="lazy"></div><span class="nf-mark" aria-hidden="true">JUMP <b>BAHRAIN</b></span><span class="ntag" data-en="Statement">تصريح</span></div>
+<div class="nbody">
+<span class="ndate" data-en="9 Nov 2026">9 نوفمبر 2026</span>
+<h3 class="nt" data-en="Abdulla bin Mohammed: a successful season opener reflects the growth of equestrian sport in Bahrain">عبدالله بن محمد: نجاح افتتاحية موسم قفز الحواجز يعكس تطور رياضة الفروسية في مملكة البحرين</h3>
+<div class="ntext"><p data-en="Shaikh Abdulla bin Mohammed Al Khalifa, chairman of the Show Jumping Committee, expressed his pride in the success of the season opener, praising the high technical level and broad participation.">أعرب سعادة الشيخ عبدالله بن محمد آل خليفة، رئيس لجنة قفز الحواجز، عن اعتزازه بما حققته بطولة افتتاح الموسم من نجاح، مشيداً بالمستوى الفني الرفيع والمشاركة الواسعة التي دلّت على جاهزية الفرسان والإسطبلات لموسم حافل بالتحديات.</p><p data-en="He credited the support of the wise leadership and the follow-up of HH Shaikh Nasser bin Hamad Al Khalifa and HH Shaikh Isa bin Abdulla Al Khalifa, and congratulated the Ministry of Interior team on winning the Grand Prix.">ونسب سعادته هذا النجاح إلى دعم القيادة الرشيدة، ومتابعة سمو الشيخ ناصر بن حمد آل خليفة وسمو الشيخ عيسى بن عبدالله آل خليفة، إلى جانب جهود اللجنة في الإعداد والتنظيم. كما هنّأ فريق وزارة الداخلية بتتويجه بلقب المسابقة الكبرى.</p></div>
+<span class="nread" data-en="Read the full story →">اقرأ الخبر ←</span>
+<div class="nsrc"><span data-en="Source">المصدر</span><b data-en="Al Ayam">صحيفة الأيام</b></div>
 </div>
-</a>
-<a class="nc" data-type="interview" href="#">
-<div style="position: relative"><div class="ph nimg" data-en="[Interview photo or video]">[صورة أو فيديو المقابلة]</div><span class="play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"></path></svg></span></div>
-<div style="display: flex; flex-direction: column; gap: 8px; padding: 18px 4px 4px">
-<span class="tag" data-en="Interview">مقابلة</span>
-<span class="nt" data-en="[Interview title]">[عنوان المقابلة]</span>
-<span style="color: #6B5E55; font-size: 14px" data-en="[Rider name] · [Date]">[اسم الفارس] · [التاريخ]</span>
+</article>
+<article class="nc" data-type="news">
+<div class="nmedia noimg"><div class="nf-ph" aria-hidden="true"><span>JUMP<br><b>BAHRAIN</b></span></div><span class="nf-mark" aria-hidden="true">JUMP <b>BAHRAIN</b></span><span class="ntag" data-en="News">خبر</span></div>
+<div class="nbody">
+<span class="ndate" data-en="6 Dec 2026">6 ديسمبر 2026</span>
+<h3 class="nt" data-en="Bahrain's Sami Ghazwan wins the 120cm class at the Sahara International Show Jumping Championship in Kuwait">البحريني سامي غزوان يحرز المركز الأول في مسابقة 120 سم ببطولة الصحارى الدولية لقفز الحواجز في الكويت</h3>
+<div class="ntext"><p data-en="Bahraini rider Sami Ghazwan took first place in the 120cm class on the opening day of the Sahara International Show Jumping Championship, a two-star (CSI2*) event held at the Sahara Equestrian Resort in Kuwait.">حقق الفارس البحريني سامي غزوان المركز الأول في مسابقة الحواجز بارتفاع 120 سم، في اليوم الأول من بطولة الصحارى الدولية لقفز الحواجز من فئة النجمتين (CSI2*)، التي أقيمت في منتجع الصحارى للفروسية بدولة الكويت.</p><p data-en="The three-day championship brought together riders from 12 countries, including Bahrain, Kuwait, Saudi Arabia and Qatar.">وشهدت البطولة، التي امتدت ثلاثة أيام، مشاركة فرسان من 12 دولة، من بينها مملكة البحرين والكويت والسعودية وقطر.</p></div>
+<span class="nread" data-en="Read the full story →">اقرأ الخبر ←</span>
+<div class="nsrc"><span data-en="Source">المصدر</span><b data-en="Kuwait Times">صحيفة كويت تايمز</b></div>
 </div>
-</a>
-<a class="nc" data-type="news" href="#">
-<div class="ph nimg" data-en="[News photo]">[صورة الخبر]</div>
-<div style="display: flex; flex-direction: column; gap: 8px; padding: 18px 4px 4px">
-<span class="tag" data-en="News">خبر</span>
-<span class="nt" data-en="[News headline]">[عنوان الخبر]</span>
-<span style="color: #6B5E55; font-size: 14px" data-en="[Date] · [Source]">[التاريخ] · [المصدر]</span>
+</article>
+<article class="nc" data-type="news">
+<div class="nmedia"><div class="nf-in"><img src="images/n-1206b.jpg" alt="" loading="lazy"></div><span class="nf-mark" aria-hidden="true">JUMP <b>BAHRAIN</b></span><span class="ntag" data-en="News">خبر</span></div>
+<div class="nbody">
+<span class="ndate" data-en="6 Dec 2026">6 ديسمبر 2026</span>
+<h3 class="nt" data-en="Mayoof Al Romaihi wins the Grand Prix at the Royal Federation Show Jumping Championship">الفارس معيوف الرميحي بطلاً للمسابقة الكبرى في بطولة الاتحاد الملكي لقفز الحواجز</h3>
+<div class="ntext"><p data-en="Ministry of Interior rider Mayoof Al Romaihi won the Grand Prix at the Royal Federation Show Jumping Championship, the second event of the season, held on Friday 4 December at the BDF Arena.">توّج فارس فريق وزارة الداخلية معيوف الرميحي بلقب المسابقة الكبرى في بطولة الاتحاد الملكي لقفز الحواجز، ثاني بطولات الموسم، التي أقيمت يوم الجمعة 4 ديسمبر على ميدان قوة الدفاع وسط مستويات فنية عالية.</p><p data-en="Ministry of Interior riders took the top places in the Grand Prix, and Show Jumping Committee member Ms. Huda Janahi presented the awards.">وتمكّن فرسان فريق وزارة الداخلية من احتكار المراكز الأولى في المسابقة الكبرى، فيما توّجت السيدة هدى جناحي، عضو لجنة قفز الحواجز، الفائزين في ختام المنافسات.</p></div>
+<span class="nread" data-en="Read the full story →">اقرأ الخبر ←</span>
+<div class="nsrc"><span data-en="Source">المصدر</span><b data-en="Bahrain Royal Equestrian & Endurance Federation">الاتحاد الملكي البحريني للفروسية وسباقات القدرة</b></div>
 </div>
-</a>
-<a class="nc" data-type="statement" href="#">
-<div class="ph nimg" data-en="[Speaker photo]">[صورة صاحب التصريح]</div>
-<div style="display: flex; flex-direction: column; gap: 8px; padding: 18px 4px 4px">
-<span class="tag" data-en="Statement">تصريح</span>
-<span class="nt" data-en="[Short quote from the statement]">[نص مختصر من التصريح]</span>
-<span style="color: #6B5E55; font-size: 14px" data-en="[Name and title] · [Date]">[اسم صاحب التصريح وصفته] · [التاريخ]</span>
+</article>
+<article class="nc" data-type="news">
+<div class="nmedia"><div class="nf-in"><img src="images/dadallah.jpg" alt="" loading="lazy"></div><span class="nf-mark" aria-hidden="true">JUMP <b>BAHRAIN</b></span><span class="ntag" data-en="News">خبر</span></div>
+<div class="nbody">
+<span class="ndate" data-en="9 Nov 2026">9 نوفمبر 2026</span>
+<h3 class="nt" data-en="Hussain Dadallah wins the Grand Prix at the season opener">حسين دادالله يحرز لقب المسابقة الكبرى في بطولة افتتاح الموسم</h3>
+<div class="ntext"><p data-en="Ministry of Interior rider Hussain Mohammed Dadallah won the Grand Prix at the Season Opening Championship, the sixth class for advanced riders over 140–145 cm fences.">أحرز فارس فريق وزارة الداخلية حسين محمد دادالله لقب المسابقة الكبرى في بطولة افتتاح موسم قفز الحواجز، وهي المسابقة السادسة لفئة المتقدمين على حواجز يتراوح ارتفاعها بين 140 و145 سم.</p><p data-en="Dadallah finished on Al Haddar in 50.61 seconds, with teammate Mayoof Al Romaihi taking second and third places.">وأنهى دادالله المسلك على صهوة جواده الهدّار بزمن 50.61 ثانية، فيما ذهب المركزان الثاني والثالث إلى زميله في الفريق معيوف الرميحي.</p></div>
+<span class="nread" data-en="Read the full story →">اقرأ الخبر ←</span>
+<div class="nsrc"><span data-en="Source">المصدر</span><b data-en="Akhbar Al Khaleej">صحيفة أخبار الخليج</b></div>
 </div>
-</a>
+</article>
+<article class="nc" data-type="news">
+<div class="nmedia noimg"><div class="nf-ph" aria-hidden="true"><span>JUMP<br><b>BAHRAIN</b></span></div><span class="nf-mark" aria-hidden="true">JUMP <b>BAHRAIN</b></span><span class="ntag" data-en="News">خبر</span></div>
+<div class="nbody">
+<span class="ndate" data-en="7 Nov 2026">7 نوفمبر 2026</span>
+<h3 class="nt" data-en="Ministry of Interior team takes first place in the season-opener Grand Prix">فريق وزارة الداخلية لقفز الحواجز يحقق المركز الأول في المسابقة الكبرى لبطولة افتتاح الموسم</h3>
+<div class="ntext"><p data-en="The Ministry of Interior show jumping team topped the Grand Prix at the Season Opening Championship, organised by the Royal Equestrian and Endurance Federation at the Military Sports Union arena in Riffa.">تصدّر فريق وزارة الداخلية لقفز الحواجز المسابقة الكبرى في بطولة افتتاح الموسم، التي نظّمها الاتحاد الملكي للفروسية وسباقات القدرة على ميدان الاتحاد الرياضي العسكري بالرفاع.</p><p data-en="Team supervisor Maj. Gen. Abdulaziz Mayouf Al Romaihi congratulated the Minister of Interior, Lt. Gen. Shaikh Rashid bin Abdulla Al Khalifa, praised the follow-up of the Chief of Police, Lt. Gen. Tariq bin Hassan Al Hassan, and thanked HH Shaikh Isa bin Abdulla Al Khalifa, President of the Federation.">وبهذه المناسبة، رفع اللواء عبدالعزيز معيوف الرميحي، المشرف على الفريق، التهاني إلى الفريق أول معالي الشيخ راشد بن عبدالله آل خليفة وزير الداخلية، مثمّناً متابعة سعادة الفريق طارق بن حسن الحسن رئيس الشرطة للفرق الرياضية، وشاكراً سمو الشيخ عيسى بن عبدالله آل خليفة رئيس الاتحاد الملكي للفروسية وسباقات القدرة.</p></div>
+<span class="nread" data-en="Read the full story →">اقرأ الخبر ←</span>
+<div class="nsrc"><span data-en="Source">المصدر</span><b data-en="Al Bilad">صحيفة البلاد</b></div>
+</div>
+</article>
 </div>
 </section>
-
 <section id="gallery" class="wrap" style="padding-top: 56px; padding-bottom: 56px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px; margin-bottom: 32px">
 <div><p class="eyebrow" data-en="Gallery">الصور</p><h2 class="h2" data-en="From the arena">من الميدان</h2></div>
 </div>
+<div id="gf" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px"></div>
 <div class="gal">
-<button type="button" class="gi" aria-label="تكبير الصورة 1"><img src="images/g01.jpg" alt="" width="820" height="544" loading="lazy"></button>
-<button type="button" class="gi" aria-label="تكبير الصورة 2"><img src="images/g02.jpg" alt="" width="544" height="820" loading="lazy"></button>
-<button type="button" class="gi" aria-label="تكبير الصورة 3"><img src="images/g03.jpg" alt="" width="820" height="543" loading="lazy"></button>
-<button type="button" class="gi" aria-label="تكبير الصورة 4"><img src="images/g04.jpg" alt="" width="544" height="820" loading="lazy"></button>
-<button type="button" class="gi" aria-label="تكبير الصورة 5"><img src="images/g05.jpg" alt="" width="546" height="820" loading="lazy"></button>
-<button type="button" class="gi" aria-label="تكبير الصورة 6"><img src="images/g06.jpg" alt="" width="820" height="544" loading="lazy"></button>
-<button type="button" class="gi" aria-label="تكبير الصورة 7"><img src="images/g07.jpg" alt="" width="544" height="820" loading="lazy"></button>
-<button type="button" class="gi" aria-label="تكبير الصورة 8"><img src="images/g08.jpg" alt="" width="820" height="543" loading="lazy"></button>
-<button type="button" class="gi" aria-label="تكبير الصورة 9" hidden data-more="1"><img src="images/g09.jpg" alt="" width="544" height="820" loading="lazy"></button>
-<button type="button" class="gi" aria-label="تكبير الصورة 10" hidden data-more="1"><img src="images/g10.jpg" alt="" width="820" height="543" loading="lazy"></button>
-<button type="button" class="gi" aria-label="تكبير الصورة 11" hidden data-more="1"><img src="images/g11.jpg" alt="" width="820" height="544" loading="lazy"></button>
-<button type="button" class="gi" aria-label="تكبير الصورة 12" hidden data-more="1"><img src="images/g12.jpg" alt="" width="820" height="543" loading="lazy"></button>
-<button type="button" class="gi" aria-label="تكبير الصورة 13" hidden data-more="1"><img src="images/g13.jpg" alt="" width="820" height="544" loading="lazy"></button>
-<button type="button" class="gi" aria-label="تكبير الصورة 14" hidden data-more="1"><img src="images/g14.jpg" alt="" width="820" height="543" loading="lazy"></button>
-<button type="button" class="gi" aria-label="تكبير الصورة 15" hidden data-more="1"><img src="images/g15.jpg" alt="" width="544" height="820" loading="lazy"></button>
-<button type="button" class="gi" aria-label="تكبير الصورة 16" hidden data-more="1"><img src="images/g16.jpg" alt="" width="820" height="543" loading="lazy"></button>
-<button type="button" class="gi" aria-label="تكبير الصورة 17" hidden data-more="1"><img src="images/g17.jpg" alt="" width="820" height="544" loading="lazy"></button>
-<button type="button" class="gi" aria-label="تكبير الصورة 18" hidden data-more="1"><img src="images/g18.jpg" alt="" width="820" height="544" loading="lazy"></button>
-<button type="button" class="gi" aria-label="تكبير الصورة 19" hidden data-more="1"><img src="images/g19.jpg" alt="" width="544" height="820" loading="lazy"></button>
-<button type="button" class="gi" aria-label="تكبير الصورة 20" hidden data-more="1"><img src="images/g20.jpg" alt="" width="820" height="544" loading="lazy"></button>
-<button type="button" class="gi" aria-label="تكبير الصورة 21" hidden data-more="1"><img src="images/g21.jpg" alt="" width="820" height="543" loading="lazy"></button>
-<button type="button" class="gi" aria-label="تكبير الصورة 22" hidden data-more="1"><img src="images/g22.jpg" alt="" width="820" height="544" loading="lazy"></button>
-<button type="button" class="gi" aria-label="تكبير الصورة 23" hidden data-more="1"><img src="images/g23.jpg" alt="" width="545" height="820" loading="lazy"></button>
-<button type="button" class="gi" aria-label="تكبير الصورة 24" hidden data-more="1"><img src="images/g24.jpg" alt="" width="820" height="543" loading="lazy"></button>
-<button type="button" class="gi" aria-label="تكبير الصورة 25" hidden data-more="1"><img src="images/g25.jpg" alt="" width="820" height="543" loading="lazy"></button>
-<button type="button" class="gi" aria-label="تكبير الصورة 26" hidden data-more="1"><img src="images/g26.jpg" alt="" width="820" height="544" loading="lazy"></button>
-<button type="button" class="gi" aria-label="تكبير الصورة 27" hidden data-more="1"><img src="images/g27.jpg" alt="" width="820" height="544" loading="lazy"></button>
-<button type="button" class="gi" aria-label="تكبير الصورة 28" hidden data-more="1"><img src="images/g28.jpg" alt="" width="544" height="820" loading="lazy"></button>
-<button type="button" class="gi" aria-label="تكبير الصورة 29" hidden data-more="1"><img src="images/g29.jpg" alt="" width="820" height="544" loading="lazy"></button>
-<button type="button" class="gi" aria-label="تكبير الصورة 30" hidden data-more="1"><img src="images/g30.jpg" alt="" width="544" height="820" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-01.jpg" alt="" width="1000" height="668" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-02.jpg" alt="" width="1000" height="669" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-03.jpg" alt="" width="1000" height="620" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-04.jpg" alt="" width="1000" height="656" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-05.jpg" alt="" width="1000" height="658" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-06.jpg" alt="" width="1000" height="628" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-07.jpg" alt="" width="1000" height="624" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-08.jpg" alt="" width="1000" height="630" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-09.jpg" alt="" width="1000" height="628" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-10.jpg" alt="" width="1000" height="622" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-11.jpg" alt="" width="1000" height="624" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-12.jpg" alt="" width="1000" height="668" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-13.jpg" alt="" width="1000" height="648" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-14.jpg" alt="" width="1000" height="668" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-15.jpg" alt="" width="1000" height="659" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-16.jpg" alt="" width="1000" height="675" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-17.jpg" alt="" width="1000" height="609" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-18.jpg" alt="" width="1000" height="622" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-19.jpg" alt="" width="1000" height="638" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-20.jpg" alt="" width="1000" height="640" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-21.jpg" alt="" width="1000" height="656" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-22.jpg" alt="" width="1000" height="620" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-23.jpg" alt="" width="1000" height="687" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-24.jpg" alt="" width="1000" height="656" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-25.jpg" alt="" width="1000" height="626" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-26.jpg" alt="" width="1000" height="645" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-27.jpg" alt="" width="1000" height="643" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-28.jpg" alt="" width="1000" height="651" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-29.jpg" alt="" width="1000" height="625" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-30.jpg" alt="" width="1000" height="606" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-31.jpg" alt="" width="1000" height="679" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-32.jpg" alt="" width="1000" height="627" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-33.jpg" alt="" width="1000" height="667" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-34.jpg" alt="" width="1000" height="633" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-35.jpg" alt="" width="1000" height="616" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-37.jpg" alt="" width="1000" height="607" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-38.jpg" alt="" width="1000" height="638" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-39.jpg" alt="" width="1000" height="615" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-40.jpg" alt="" width="1000" height="650" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-41.jpg" alt="" width="1000" height="597" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-42.jpg" alt="" width="1000" height="641" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-43.jpg" alt="" width="1000" height="691" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-44.jpg" alt="" width="1000" height="654" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-45.jpg" alt="" width="1000" height="643" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-46.jpg" alt="" width="1000" height="570" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-47.jpg" alt="" width="1000" height="596" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-48.jpg" alt="" width="1000" height="635" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-49.jpg" alt="" width="1000" height="617" loading="lazy"></button>
+<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-50.jpg" alt="" width="1000" height="593" loading="lazy"></button>
+<button type="button" class="gi" data-ev="archive" aria-label="تكبير الصورة 1"><img src="images/g01.jpg" alt="" width="820" height="544" loading="lazy"></button>
+<button type="button" class="gi" data-ev="archive" aria-label="تكبير الصورة 2"><img src="images/g02.jpg" alt="" width="544" height="820" loading="lazy"></button>
+<button type="button" class="gi" data-ev="archive" aria-label="تكبير الصورة 3"><img src="images/g03.jpg" alt="" width="820" height="543" loading="lazy"></button>
+<button type="button" class="gi" data-ev="archive" aria-label="تكبير الصورة 4"><img src="images/g04.jpg" alt="" width="544" height="820" loading="lazy"></button>
+<button type="button" class="gi" data-ev="archive" aria-label="تكبير الصورة 5"><img src="images/g05.jpg" alt="" width="546" height="820" loading="lazy"></button>
+<button type="button" class="gi" data-ev="archive" aria-label="تكبير الصورة 6"><img src="images/g06.jpg" alt="" width="820" height="544" loading="lazy"></button>
+<button type="button" class="gi" data-ev="archive" aria-label="تكبير الصورة 7"><img src="images/g07.jpg" alt="" width="544" height="820" loading="lazy"></button>
+<button type="button" class="gi" data-ev="archive" aria-label="تكبير الصورة 8"><img src="images/g08.jpg" alt="" width="820" height="543" loading="lazy"></button>
+<button type="button" class="gi" data-ev="archive" aria-label="تكبير الصورة 9" hidden data-more="1"><img src="images/g09.jpg" alt="" width="544" height="820" loading="lazy"></button>
+<button type="button" class="gi" data-ev="archive" aria-label="تكبير الصورة 10" hidden data-more="1"><img src="images/g10.jpg" alt="" width="820" height="543" loading="lazy"></button>
+<button type="button" class="gi" data-ev="archive" aria-label="تكبير الصورة 11" hidden data-more="1"><img src="images/g11.jpg" alt="" width="820" height="544" loading="lazy"></button>
+<button type="button" class="gi" data-ev="archive" aria-label="تكبير الصورة 13" hidden data-more="1"><img src="images/g13.jpg" alt="" width="820" height="544" loading="lazy"></button>
+<button type="button" class="gi" data-ev="archive" aria-label="تكبير الصورة 15" hidden data-more="1"><img src="images/g15.jpg" alt="" width="544" height="820" loading="lazy"></button>
+<button type="button" class="gi" data-ev="archive" aria-label="تكبير الصورة 16" hidden data-more="1"><img src="images/g16.jpg" alt="" width="820" height="543" loading="lazy"></button>
+<button type="button" class="gi" data-ev="archive" aria-label="تكبير الصورة 17" hidden data-more="1"><img src="images/g17.jpg" alt="" width="820" height="544" loading="lazy"></button>
+<button type="button" class="gi" data-ev="archive" aria-label="تكبير الصورة 18" hidden data-more="1"><img src="images/g18.jpg" alt="" width="820" height="544" loading="lazy"></button>
+<button type="button" class="gi" data-ev="archive" aria-label="تكبير الصورة 19" hidden data-more="1"><img src="images/g19.jpg" alt="" width="544" height="820" loading="lazy"></button>
+<button type="button" class="gi" data-ev="archive" aria-label="تكبير الصورة 20" hidden data-more="1"><img src="images/g20.jpg" alt="" width="820" height="544" loading="lazy"></button>
+<button type="button" class="gi" data-ev="archive" aria-label="تكبير الصورة 21" hidden data-more="1"><img src="images/g21.jpg" alt="" width="820" height="543" loading="lazy"></button>
+<button type="button" class="gi" data-ev="archive" aria-label="تكبير الصورة 22" hidden data-more="1"><img src="images/g22.jpg" alt="" width="820" height="544" loading="lazy"></button>
+<button type="button" class="gi" data-ev="archive" aria-label="تكبير الصورة 23" hidden data-more="1"><img src="images/g23.jpg" alt="" width="545" height="820" loading="lazy"></button>
+<button type="button" class="gi" data-ev="archive" aria-label="تكبير الصورة 24" hidden data-more="1"><img src="images/g24.jpg" alt="" width="820" height="543" loading="lazy"></button>
+<button type="button" class="gi" data-ev="archive" aria-label="تكبير الصورة 25" hidden data-more="1"><img src="images/g25.jpg" alt="" width="820" height="543" loading="lazy"></button>
+<button type="button" class="gi" data-ev="archive" aria-label="تكبير الصورة 26" hidden data-more="1"><img src="images/g26.jpg" alt="" width="820" height="544" loading="lazy"></button>
+<button type="button" class="gi" data-ev="archive" aria-label="تكبير الصورة 27" hidden data-more="1"><img src="images/g27.jpg" alt="" width="820" height="544" loading="lazy"></button>
+<button type="button" class="gi" data-ev="archive" aria-label="تكبير الصورة 28" hidden data-more="1"><img src="images/g28.jpg" alt="" width="544" height="820" loading="lazy"></button>
+<button type="button" class="gi" data-ev="archive" aria-label="تكبير الصورة 29" hidden data-more="1"><img src="images/g29.jpg" alt="" width="820" height="544" loading="lazy"></button>
+
 </div>
-<div style="display: flex; justify-content: center; margin-top: 12px"><button type="button" id="gmore" class="ctab" data-en="Show all photos (30)">عرض كل الصور (30)</button></div>
+<div style="display: flex; justify-content: center; margin-top: 12px"><button type="button" id="gmore" class="ctab" data-en="Show all photos (76)">عرض كل الصور (76)</button></div>
+<p style="margin: 16px 0 0; text-align: center; font-size: 15px"><a href="https://photos.app.goo.gl/k3HRtnefHc9D9mzt9" target="_blank" rel="noopener" data-en="Federation album: Season Opening Championship, 6 Nov 2026 →">ألبوم الاتحاد: بطولة افتتاح الموسم 6 نوفمبر 2026 ←</a></p>
 <dialog id="lb" aria-label="عرض الصورة"><button type="button" id="lb-x" aria-label="إغلاق"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button><img id="lb-img" alt=""></dialog>
 </section>
+<section id="horses" style="background: #1A1414; color: #fff; padding: 64px 0; position: relative; overflow: hidden">
+<div class="wrap" style="position: relative">
+<p class="eyebrow" data-en="The horse">الخيل</p><h2 class="h2" data-en="World of the horse">عالم الخيل</h2>
+<p style="margin: 12px 0 0; color: #CFC6B8; max-width: 680px; line-height: 1.9" data-en="The horse is half of every round. A few facts about the athlete that makes show jumping possible.">الجواد نصف كل جولة. معلومات عن الرياضي الذي يجعل قفز الحواجز ممكناً.</p>
 
-<section id="riders" class="wrap" style="padding-top: 56px; padding-bottom: 56px">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px; margin-bottom: 32px">
-<div><p class="eyebrow" data-en="Riders">الفرسان</p><h2 class="h2" data-en="Meet the riders">تعرّف على المشاركين</h2></div>
-<a href="#" style="font-weight: 600" data-en="All riders and horses →">كل الفرسان والخيل ←</a>
+<div class="hz-stats">
+<div class="hz-stat"><b>2.47<small data-en="m">م</small></b><span data-en="Highest jump ever recorded by a horse: Huaso, Chile, 1949 — an official FEI record that still stands.">أعلى قفزة مسجّلة لجواد: الجواد «هواسو»، تشيلي، عام 1949، وهو رقم رسمي معتمد من الاتحاد الدولي للفروسية لم يُكسر حتى اليوم.</span></div>
+<div class="hz-stat"><b>8.40<small data-en="m">م</small></b><span data-en="Longest jump over water: Something, South Africa, 1975 — also an official FEI record.">أطول قفزة فوق الماء: الجواد «سَمثينغ»، جنوب أفريقيا، عام 1975، وهو رقم رسمي معتمد أيضاً.</span></div>
+<div class="hz-stat"><b>1.60<small data-en="m">م</small></b><span data-en="Typical fence height in top-level Grand Prix classes worldwide.">الارتفاع المعتاد للحواجز في المسابقات الكبرى على المستوى الدولي الأعلى.</span></div>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px">
-<article style="display: flex; flex-direction: column; gap: 12px"><div class="ph" style="aspect-ratio: 1 / 1" data-en="[Rider photo]">[صورة الفارس]</div><div style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: Alexandria, sans-serif; font-weight: 600; font-size: 18px" data-en="[Rider name]">[اسم الفارس]</span><span style="color: #6B5E55; font-size: 15px" data-en="Horse: [Horse name] · [Stable]">الخيل: [اسم الخيل] · [الإسطبل]</span></div></article>
-<article style="display: flex; flex-direction: column; gap: 12px"><div class="ph" style="aspect-ratio: 1 / 1" data-en="[Rider photo]">[صورة الفارس]</div><div style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: Alexandria, sans-serif; font-weight: 600; font-size: 18px" data-en="[Rider name]">[اسم الفارس]</span><span style="color: #6B5E55; font-size: 15px" data-en="Horse: [Horse name] · [Stable]">الخيل: [اسم الخيل] · [الإسطبل]</span></div></article>
-<article style="display: flex; flex-direction: column; gap: 12px"><div class="ph" style="aspect-ratio: 1 / 1" data-en="[Rider photo]">[صورة الفارس]</div><div style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: Alexandria, sans-serif; font-weight: 600; font-size: 18px" data-en="[Rider name]">[اسم الفارس]</span><span style="color: #6B5E55; font-size: 15px" data-en="Horse: [Horse name] · [Stable]">الخيل: [اسم الخيل] · [الإسطبل]</span></div></article>
-<article style="display: flex; flex-direction: column; gap: 12px"><div class="ph" style="aspect-ratio: 1 / 1" data-en="[Rider photo]">[صورة الفارس]</div><div style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: Alexandria, sans-serif; font-weight: 600; font-size: 18px" data-en="[Rider name]">[اسم الفارس]</span><span style="color: #6B5E55; font-size: 15px" data-en="Horse: [Horse name] · [Stable]">الخيل: [اسم الخيل] · [الإسطبل]</span></div></article>
+
+<div class="hz-ar">
+<div><p class="eyebrow" style="color:#F2B8C0" data-en="Heritage">إرث</p><h3 data-en="The Arabian horse in Bahrain">الخيل العربية في البحرين</h3></div>
+<p data-en="Bahrain's royal studs are known for preserving the authentic desert-bred Arabian horse. Their horses trace back to those of the Al Khalifa family, who came to Bahrain in 1783, and each strain is carried through the dam line: the foal takes its mother's strain, whatever the sire.">تُعرف الإسطبلات الملكية في مملكة البحرين بحفاظها على الخيل العربية الأصيلة. وتعود أصول خيولها إلى خيول عائلة آل خليفة التي قدمت إلى البحرين عام 1783، وتُتوارث «الرَّسَن» أو السلالة عن طريق الأم، فيحمل المهر سلالة أمه أياً كان أبوه.</p>
+</div>
 </div>
 </section>
+<section id="horses-more" class="wrap" style="padding-top: 48px; padding-bottom: 56px">
+<h3 class="hz-h3" data-en="Popular show jumping breeds">أشهر سلالات قفز الحواجز</h3>
+<div class="hz-grid">
+<div class="hz-card"><b data-en="KWPN (Dutch Warmblood)">كي دبليو بي إن (دتش وورمبلود)</b><span class="hz-tag" data-en="Netherlands">هولندا</span><p data-en="One of the most successful jumping breeds in the world, known for power and a careful technique.">من أنجح سلالات قفز الحواجز في العالم، وتُعرف بالقوة والحرص على عدم لمس الحواجز.</p></div>
+<div class="hz-card"><b data-en="Holsteiner">الهولشتاينر</b><span class="hz-tag" data-en="Germany">ألمانيا</span><p data-en="A long-established German breed prized for scope, strong hindquarters and a big jump.">سلالة ألمانية عريقة، تتميز بقوة الأرجل الخلفية والقدرة على القفزات العالية.</p></div>
+<div class="hz-card"><b data-en="Selle Français">السيلا فرانسيه</b><span class="hz-tag" data-en="France">فرنسا</span><p data-en="France's sport horse, bred largely for jumping and known for agility and courage.">حصان الرياضة الفرنسي، يُربّى أساساً لقفز الحواجز، ويشتهر بالرشاقة والجرأة.</p></div>
+<div class="hz-card"><b data-en="Hanoverian">الهانوفريان</b><span class="hz-tag" data-en="Germany">ألمانيا</span><p data-en="A versatile warmblood seen at the top level in both jumping and dressage.">سلالة متعددة المواهب، تنافس في أعلى المستويات في قفز الحواجز والترويض.</p></div>
+<div class="hz-card"><b data-en="Irish Sport Horse">الحصان الرياضي الأيرلندي</b><span class="hz-tag" data-en="Ireland">أيرلندا</span><p data-en="Known for a bold, sensible temperament and soundness over many seasons.">يُعرف بالشجاعة والهدوء والقدرة على المنافسة لمواسم طويلة.</p></div>
+</div>
 
-<section id="interviews" class="wrap" style="padding-top: 56px; padding-bottom: 56px">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px; margin-bottom: 32px">
-<div><p class="eyebrow" data-en="Interviews">المقابلات</p><h2 class="h2" data-en="From the riders">بلسان الفرسان</h2></div>
-<a href="#" style="font-weight: 600" data-en="All interviews →">كل المقابلات ←</a>
-</div>
-<div class="iv-grid">
-<div class="iv-main"><article style="display: flex; flex-direction: column; gap: 12px">
-<a href="#" class="vid" style="aspect-ratio: 16 / 9" aria-label="تشغيل المقابلة"><span class="play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"></path></svg></span><span class="vid-ph" data-en="[Video thumbnail]">[صورة المقابلة]</span><span class="dur">[00:00]</span></a>
-<div style="display: flex; flex-direction: column; gap: 4px">
-<span style="color: var(--accent); font-size: 14px; font-weight: 600" data-en="[Rider name]">[اسم الفارس]</span>
-<span style="font-family: Alexandria, sans-serif; font-weight: 600; font-size: 24px; line-height: 1.4; color: #1A1414" data-en="[Interview title]">[عنوان المقابلة]</span>
-</div>
-</article></div>
-<div class="iv-side"><article style="display: flex; flex-direction: column; gap: 12px">
-<a href="#" class="vid" style="aspect-ratio: 16 / 9" aria-label="تشغيل المقابلة"><span class="play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"></path></svg></span><span class="vid-ph" data-en="[Video thumbnail]">[صورة المقابلة]</span><span class="dur">[00:00]</span></a>
-<div style="display: flex; flex-direction: column; gap: 4px">
-<span style="color: var(--accent); font-size: 14px; font-weight: 600" data-en="[Rider name]">[اسم الفارس]</span>
-<span style="font-family: Alexandria, sans-serif; font-weight: 600; font-size: 17px; line-height: 1.4; color: #1A1414" data-en="[Interview title]">[عنوان المقابلة]</span>
-</div>
-</article><article style="display: flex; flex-direction: column; gap: 12px">
-<a href="#" class="vid" style="aspect-ratio: 16 / 9" aria-label="تشغيل المقابلة"><span class="play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"></path></svg></span><span class="vid-ph" data-en="[Video thumbnail]">[صورة المقابلة]</span><span class="dur">[00:00]</span></a>
-<div style="display: flex; flex-direction: column; gap: 4px">
-<span style="color: var(--accent); font-size: 14px; font-weight: 600" data-en="[Rider name]">[اسم الفارس]</span>
-<span style="font-family: Alexandria, sans-serif; font-weight: 600; font-size: 17px; line-height: 1.4; color: #1A1414" data-en="[Interview title]">[عنوان المقابلة]</span>
-</div>
-</article></div>
+<h3 class="hz-h3" data-en="Did you know?">هل تعلم؟</h3>
+<div class="hz-grid">
+<div class="hz-fact"><span aria-hidden="true">👁️</span><p data-en="Horses have the largest eyes of any land mammal, and can see almost all the way around them.">عيون الخيل هي الأكبر بين الثدييات البرية، وتستطيع رؤية ما حولها تقريباً من كل الجهات.</p></div>
+<div class="hz-fact"><span aria-hidden="true">👃</span><p data-en="A horse breathes only through its nose, never through its mouth.">يتنفس الجواد من أنفه فقط، ولا يستطيع التنفس من فمه.</p></div>
+<div class="hz-fact"><span aria-hidden="true">💤</span><p data-en="Horses can doze standing up thanks to a locking system in their legs, but they must lie down for deep sleep.">يستطيع الجواد أن يغفو واقفاً بفضل آلية تثبّت مفاصل أرجله، لكنه يحتاج إلى الاستلقاء لينام نوماً عميقاً.</p></div>
+<div class="hz-fact"><span aria-hidden="true">🦷</span><p data-en="A horse's age can be estimated by looking at its teeth.">يمكن تقدير عمر الجواد من خلال فحص أسنانه.</p></div>
+<div class="hz-fact"><span aria-hidden="true">🚫</span><p data-en="Horses cannot vomit, which is why their diet and feeding times need such care.">لا تستطيع الخيل التقيؤ، ولذلك يحتاج غذاؤها ومواعيد إطعامها إلى عناية خاصة.</p></div>
+<div class="hz-fact"><span aria-hidden="true">🩺</span><p data-en="At international shows, every horse passes a veterinary inspection before it is allowed to compete.">في البطولات الدولية، يخضع كل جواد لفحص بيطري قبل السماح له بالمشاركة.</p></div>
 </div>
 </section>
-
 <section id="sponsors" class="wrap" style="padding-top: 56px; padding-bottom: 56px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px; margin-bottom: 28px">
 <div><p class="eyebrow" data-en="Sponsors">الرعاة</p><h2 class="h2" data-en="Our partners">شركاؤنا</h2></div>
-<a href="#" style="font-weight: 600" data-en="Become a sponsor →">كن راعياً ←</a>
+<a href="#sponsor-packages" class="sp-open" style="font-weight: 600" data-en="Become a sponsor →">كن راعياً ←</a>
 </div>
-<div class="ph" style="aspect-ratio: 1280 / 300; border-radius: 24px; border: 1.5px dashed #CFC4B4; margin-bottom: 28px" data-en="[Sponsor banner · 1280 × 300]">[إعلان الراعي الرسمي · 1280 × 300]</div>
-<p style="margin: 0 0 14px; font-weight: 600; color: #6B5E55; font-size: 15px" data-en="Main sponsor">الراعي الرسمي</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 380px)); gap: 16px; margin-bottom: 28px">
-<div class="ph spl" style="height: 140px" data-en="[Main sponsor logo]">[شعار الراعي الرسمي]</div>
+<style>.spt{margin-top:8px}.spt+.spt{margin-top:28px}.spt-h{display:flex;align-items:center;gap:10px;margin:0 0 14px;font-family:Alexandria,sans-serif;font-weight:700;font-size:20px}.spt-d{width:14px;height:14px;border-radius:50%;flex:none}.spg{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}.spc{display:flex;flex-direction:column;align-items:center;gap:12px;padding:22px 16px;background:#fff;border:1px solid #EFE8DC;border-radius:18px;text-align:center}.spc img{width:120px;height:120px;object-fit:contain}.spc span{font-weight:600;font-size:16px}.spo{border:2px dashed #D9CDBB;background:transparent;justify-content:center;color:#6B5E55;min-height:206px}.spo-i{width:56px;height:56px;border-radius:50%;background:#F3EDE3;color:var(--accent);display:flex;align-items:center;justify-content:center;font:700 30px Alexandria,sans-serif}a.spo:hover{color:var(--accent)}a.spc{color:inherit;text-decoration:none;transition:border-color .2s,transform .2s}a.spc:hover{border-color:var(--accent);transform:translateY(-2px)}.spc small{font-size:13px;color:#8A7F74;margin-top:-6px}</style>
+<div class="spt"><h3 class="spt-h"><span class="spt-d" style="background:#CE1126" aria-hidden="true"></span><span data-en="Official Sponsor">الراعي الرسمي</span></h3>
+<div class="spg"><a class="spc spo" href="#sponsor-packages" style="grid-column:1/-1;min-height:150px"><span class="spo-i" aria-hidden="true">+</span><span data-en="The official sponsor spot is open – book it now">مكان الراعي الرسمي متاح – احجزه الآن</span></a></div></div>
+<div class="spt"><h3 class="spt-h"><span class="spt-d" style="background:#D4AF37" aria-hidden="true"></span><span data-en="Gold Sponsor">الراعي الذهبي</span></h3>
+<div class="spg"><a class="spc spo" href="#sponsor-packages"><span class="spo-i" aria-hidden="true">+</span><span data-en="Book your sponsorship spot now">احجز موقعك للرعاية الآن</span></a><a class="spc spo" href="#sponsor-packages"><span class="spo-i" aria-hidden="true">+</span><span data-en="Book your sponsorship spot now">احجز موقعك للرعاية الآن</span></a></div></div>
+<div class="spt"><h3 class="spt-h"><span class="spt-d" style="background:#A8ADB3" aria-hidden="true"></span><span data-en="Silver Sponsor">الراعي الفضي</span></h3>
+<div class="spg"><a class="spc" href="https://www.instagram.com/wood.arts.wonder" target="_blank" rel="noopener" aria-label="عجائب الفنون الخشبية – إنستغرام"><img src="images/sp-woodarts.png" alt="Wood Arts Wonder" width="120" height="120" loading="lazy"><span data-en="Wood Arts Wonder">عجائب الفنون الخشبية</span><small dir="ltr">@wood.arts.wonder</small></a><a class="spc" href="https://www.instagram.com/alhashliphone/" target="_blank" rel="noopener" aria-label="الهاشلي للهواتف – إنستغرام"><img src="images/sp-alhashli.png" alt="Alhashli Phone" width="120" height="120" loading="lazy" style="border-radius:24px"><span data-en="Alhashli Phone">الهاشلي للهواتف</span><small dir="ltr">@alhashliphone</small></a><a class="spc spo" href="#sponsor-packages"><span class="spo-i" aria-hidden="true">+</span><span data-en="Book your sponsorship spot now">احجز موقعك للرعاية الآن</span></a></div></div>
+<div class="spt"><h3 class="spt-h"><span class="spt-d" style="background:#B87333" aria-hidden="true"></span><span data-en="Bronze Sponsor">الراعي البرونزي</span></h3>
+<div class="spg"><a class="spc spo" href="#sponsor-packages"><span class="spo-i" aria-hidden="true">+</span><span data-en="Book your sponsorship spot now">احجز موقعك للرعاية الآن</span></a><a class="spc spo" href="#sponsor-packages"><span class="spo-i" aria-hidden="true">+</span><span data-en="Book your sponsorship spot now">احجز موقعك للرعاية الآن</span></a></div></div>
+
+</section>
+<div id="sp" hidden role="dialog" aria-modal="true" aria-labelledby="sp-t">
+<div class="art-bar"><button type="button" class="art-back" data-spback><span aria-hidden="true">→</span><span data-en="Back">رجوع</span></button><span style="font-family:Alexandria,sans-serif;font-weight:800;letter-spacing:.04em">JUMP <span style="color:var(--accent)">BAHRAIN</span></span></div>
+<div class="art-in" style="max-width:1180px">
+<p class="eyebrow" data-en="Sponsorship">الرعاية</p><h1 id="sp-t" class="h2" style="margin:0 0 18px" data-en="Become a sponsor">كن راعياً</h1>
+<p style="margin: -8px 0 22px; color: #6B5E55; line-height: 1.8" data-en="Become one of our founding sponsors for the 2026/2027 season. All packages are monthly.">كن من الرعاة المؤسسين لموسم 2026/2027. جميع الباقات شهرية.</p>
+<div class="tr-grid">
+<article class="tr" style="--tc:#A0652B">
+<div class="tr-top"><span class="tr-medal" aria-hidden="true"></span><b data-en="Bronze">برونزي</b></div>
+<div class="tr-price"><span class="tr-num">10</span><span class="tr-cur" data-en="BHD / month">د.ب / شهرياً</span></div>
+<ul class="tr-list"><li><span style="color:#A0652B"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:3px"><path d="M5 12l5 5L20 7"/></svg></span><span data-en="Logo in the sponsors section">شعار في قسم الرعاة</span></li></ul>
+<a class="tr-btn" href="mailto:jumpbahrain@gmail.com?subject=%D8%A8%D8%A7%D9%82%D8%A9%20%D8%A8%D8%B1%D9%88%D9%86%D8%B2%D9%8A%20%E2%80%93%20Jump%20Bahrain" data-en="Book this package">احجز الباقة</a>
+</article>
+<article class="tr" style="--tc:#7D8288">
+<div class="tr-top"><span class="tr-medal" aria-hidden="true"></span><b data-en="Silver">فضي</b></div>
+<div class="tr-price"><span class="tr-num">15</span><span class="tr-cur" data-en="BHD / month">د.ب / شهرياً</span></div>
+<ul class="tr-list"><li><span style="color:#7D8288"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:3px"><path d="M5 12l5 5L20 7"/></svg></span><span data-en="Logo in the sponsors section">شعار في قسم الرعاة</span></li><li><span style="color:#7D8288"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:3px"><path d="M5 12l5 5L20 7"/></svg></span><span data-en="One Instagram story">ستوري واحدة في إنستغرام</span></li></ul>
+<a class="tr-btn" href="mailto:jumpbahrain@gmail.com?subject=%D8%A8%D8%A7%D9%82%D8%A9%20%D9%81%D8%B6%D9%8A%20%E2%80%93%20Jump%20Bahrain" data-en="Book this package">احجز الباقة</a>
+</article>
+<article class="tr" style="--tc:#B8901A">
+<div class="tr-top"><span class="tr-medal" aria-hidden="true"></span><b data-en="Gold">ذهبي</b></div>
+<div class="tr-price"><span class="tr-num">20</span><span class="tr-cur" data-en="BHD / month">د.ب / شهرياً</span></div>
+<ul class="tr-list"><li><span style="color:#B8901A"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:3px"><path d="M5 12l5 5L20 7"/></svg></span><span data-en="Banner on the website">بانر في الموقع</span></li><li><span style="color:#B8901A"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:3px"><path d="M5 12l5 5L20 7"/></svg></span><span data-en="One Instagram post and story">بوست وستوري في إنستغرام</span></li><li><span style="color:#B8901A"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:3px"><path d="M5 12l5 5L20 7"/></svg></span><span data-en="Mention in the month's championship posts">ذكر في بوستات بطولات الشهر</span></li></ul>
+<a class="tr-btn" href="mailto:jumpbahrain@gmail.com?subject=%D8%A8%D8%A7%D9%82%D8%A9%20%D8%B0%D9%87%D8%A8%D9%8A%20%E2%80%93%20Jump%20Bahrain" data-en="Book this package">احجز الباقة</a>
+</article>
+<article class="tr tr-dark" style="--tc:#CE1126">
+<div class="tr-top"><span class="tr-medal" aria-hidden="true"></span><b data-en="Official sponsor">الراعي الرسمي</b><span class="tr-badge" data-en="Exclusive">حصري</span></div>
+<div class="tr-price"><span class="tr-num">80</span><span class="tr-cur" data-en="BHD / month">د.ب / شهرياً</span></div>
+<ul class="tr-list"><li><span style="color:#F05A6C"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:3px"><path d="M5 12l5 5L20 7"/></svg></span><span data-en="Main banner on the website">البانر الرئيسي في الموقع</span></li><li><span style="color:#F05A6C"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:3px"><path d="M5 12l5 5L20 7"/></svg></span><span data-en="Logo on every post">الشعار على جميع البوستات</span></li><li><span style="color:#F05A6C"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:3px"><path d="M5 12l5 5L20 7"/></svg></span><span data-en="“Presented by” on the next championship">«برعاية» في البطولة القادمة</span></li><li><span style="color:#F05A6C"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:3px"><path d="M5 12l5 5L20 7"/></svg></span><span data-en="Only one official sponsor per month">راعٍ رسمي واحد فقط شهرياً</span></li></ul>
+<a class="tr-btn" href="mailto:jumpbahrain@gmail.com?subject=%D8%A8%D8%A7%D9%82%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A7%D8%B9%D9%8A%20%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%20%E2%80%93%20Jump%20Bahrain" data-en="Book this package">احجز الباقة</a>
+</article>
 </div>
-<p style="margin: 0 0 14px; font-weight: 600; color: #6B5E55; font-size: 15px" data-en="Partners">الشركاء</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 16px">
-<div class="ph spl" data-en="[Sponsor logo]">[شعار الراعي]</div><div class="ph spl" data-en="[Sponsor logo]">[شعار الراعي]</div><div class="ph spl" data-en="[Sponsor logo]">[شعار الراعي]</div><div class="ph spl" data-en="[Sponsor logo]">[شعار الراعي]</div><div class="ph spl" data-en="[Sponsor logo]">[شعار الراعي]</div><div class="ph spl" data-en="[Sponsor logo]">[شعار الراعي]</div>
+<p style="margin: 18px 0 0; font-size: 14px; color: #6B5E55" data-en="Founding prices for the 2026/2027 season · Enquiries: jumpbahrain@gmail.com">أسعار تأسيسية لموسم 2026/2027 · للاستفسار: <span dir="ltr">jumpbahrain@gmail.com</span></p>
+</div>
+</div>
+
+<section id="wishes" class="wrap" style="padding-top: 56px; padding-bottom: 56px">
+<div style="margin-bottom: 24px"><p class="eyebrow" data-en="Your messages">رسائلكم</p><h2 class="h2" data-en="Opinions">آراء</h2>
+<p style="margin: 10px 0 0; color: #6B5E55; max-width: 640px; line-height: 1.8" data-en="Send a congratulation to a rider or share your view of the championship.">أرسل تهنئة لفارس أو شاركنا رأيك في البطولة.</p></div>
+<div class="wish-wrap">
+<form id="wf" class="wish-form" novalidate>
+<label class="wl"><span data-en="Your name">الاسم</span><input name="name" required maxlength="60" autocomplete="name"></label>
+<label class="wl"><span data-en="Message type">نوع الرسالة</span>
+<select name="type"><option value="تهنئة" data-en="Congratulation">تهنئة</option><option value="رأي" data-en="Opinion">رأي في البطولة</option></select></label>
+<label class="wl"><span data-en="Rider (optional)">الفارس (اختياري)</span><input name="rider" list="wf-riders" maxlength="60"></label>
+<datalist id="wf-riders"></datalist>
+<label class="wl"><span data-en="Your message">رسالتك</span><textarea name="msg" required maxlength="300" rows="4"></textarea><small id="wf-count" style="color:#6B5E55">0 / 300</small></label>
+<input name="website" tabindex="-1" autocomplete="off" style="position:absolute;width:1px;height:1px;opacity:0;overflow:hidden;pointer-events:none" aria-hidden="true">
+<button type="submit" class="wish-btn" data-en="Send">إرسال</button>
+<p id="wf-msg" role="status" style="margin:0;font-size:15px"></p>
+</form>
+<div><div id="wl-list" class="wish-list"></div></div>
 </div>
 </section>
-
 <section id="visit" class="wrap" style="padding-top: 56px; padding-bottom: 88px">
 <div style="background: #1A1414; color: #fff; border-radius: 28px; padding: 40px; display: flex; flex-wrap: wrap; gap: 32px; align-items: stretch">
 <div style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 16px">
 <p style="margin: 0; color: var(--accent); font-weight: 600" data-en="Venue">الموقع</p>
-<h2 style="margin: 0; font-family: Alexandria, sans-serif; font-weight: 800; font-size: 34px; line-height: 1.3" data-en="Bahrain Defence Force Arena">ميدان قوة الدفاع</h2>
+<h2 style="margin: 0; font-family: Alexandria, sans-serif; font-weight: 800; font-size: 34px; line-height: 1.3" data-en="Military Sports Union (Riffa)">اتحاد الرياضي العسكري (الرفة)</h2>
 <p style="margin: 0; color: #CFC6B8; font-size: 18px" data-en="Kingdom of Bahrain">مملكة البحرين</p>
 <p style="margin: 0; color: #CFC6B8; line-height: 1.8" data-en="Open to the public.<br>Competition starts: 7:40 AM">الحضور مفتوح للجمهور.<br>تبدأ المنافسات: 7:40 صباحاً</p>
-<a href="https://www.google.com/maps/search/?api=1&amp;query=Bahrain+Defence+Force+Equestrian" target="_blank" rel="noopener" style="align-self: flex-start; background: var(--accent); color: #fff; padding: 14px 28px; border-radius: 999px; font-weight: 600; margin-top: 8px" data-en="Get directions">الاتجاهات على الخريطة</a>
+<a href="https://maps.app.goo.gl/9MidKG3SLtkvqYv98" target="_blank" rel="noopener" style="align-self: flex-start; background: var(--accent); color: #fff; padding: 14px 28px; border-radius: 999px; font-weight: 600; margin-top: 8px" data-en="Get directions">الاتجاهات على الخريطة</a>
 </div>
-<div style="flex: 1 1 380px; min-height: 240px; border-radius: 18px; background: #2B2222; border: 1.5px dashed #5A4B4B; display: flex; align-items: center; justify-content: center; color: #A89B8B" data-en="[Map or venue photo]">[خريطة أو صورة للميدان]</div>
+<div style="flex: 1 1 380px; min-height: 240px; display: flex"><div id="vmap" style="flex:1;border-radius:18px;overflow:hidden;position:relative;min-height:240px;display:flex"><a href="https://maps.app.goo.gl/9MidKG3SLtkvqYv98" target="_blank" rel="noopener" style="flex:1;min-height:240px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:#fff;text-decoration:none;background:#3A2E2E;background-image:linear-gradient(90deg,#4A3C3C 2px,transparent 2px),linear-gradient(#4A3C3C 2px,transparent 2px);background-size:46px 46px"><svg width="44" height="44" viewBox="0 0 24 24" fill="var(--accent)" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg><span style="font-weight:600;background:rgba(26,20,20,.75);padding:8px 16px;border-radius:999px" data-en="Open the location on the map">افتح الموقع على الخريطة</span></a></div><script>(function(){var h=location.hostname;if(location.protocol==='file:'||!h||/claude|anthropic|usercontent/i.test(h))return;var f=document.createElement('iframe');f.src='https://www.google.com/maps?q=26.0922330,50.5255698&z=15&output=embed';f.title='خريطة الموقع';f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';f.style.cssText='position:absolute;inset:0;width:100%;height:100%;border:0';document.getElementById('vmap').appendChild(f);})();</script></div>
 </div>
 </section>
 
@@ -392,10 +804,11 @@ JUMP <span style="color: var(--accent)">BAHRAIN</span></a>
 <div class="wrap" style="padding-top: 48px; padding-bottom: 48px; display: flex; flex-wrap: wrap; gap: 24px 48px; justify-content: space-between; align-items: center">
 <span dir="ltr" style="font-family: Alexandria, sans-serif; font-weight: 900; font-size: 22px; color: #fff">JUMP <span style="color: var(--accent)">BAHRAIN</span></span>
 <div style="display: flex; flex-wrap: wrap; gap: 12px 28px; font-size: 15px">
-<a href="#" style="color: #CFC6B8" data-en="Instagram">إنستقرام</a>
-<a href="#" style="color: #CFC6B8" data-en="Contact us">تواصل معنا</a>
+<a href="https://www.instagram.com/jump.bahrain/" target="_blank" rel="noopener" style="color: #CFC6B8; display: inline-flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span dir="ltr">@jump.bahrain</span></a>
+<a href="mailto:jumpbahrain@gmail.com" style="color: #CFC6B8; display: inline-flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span dir="ltr">jumpbahrain@gmail.com</span></a>
 </div>
 </div>
+<div class="wrap" style="border-top: 1px solid rgba(255,255,255,.1); padding-top: 18px; padding-bottom: 22px; font-size: 14px; color: #A89B8B; text-align: center" data-en="© 2026 Jump Bahrain. All rights reserved.">جميع الحقوق محفوظة لـ <span dir="ltr">Jump Bahrain</span> © 2026</div>
 </footer>
 
 <nav class="tabbar" aria-label="التنقل السريع">
@@ -419,69 +832,15 @@ JUMP <span style="color: var(--accent)">BAHRAIN</span></a>
    الفريق: "moi" وزارة الداخلية، "bdf" قوة الدفاع، أو اكتب الاسم، أو "" إذا غير معروف.
    ============================================================ */
 var TEAMS={moi:{ar:'فريق وزارة الداخلية',en:'Ministry of Interior'},bdf:{ar:'فريق قوة دفاع البحرين',en:'Bahrain Defence Force'}};
-var RESULTS={
-  '2026-11-06':{classes:[
-    {ar:'المسابقة الأولى – ناشئين',en:'Class 1 – Juniors',h:'95/105',fa:'جولة على مرحلتين',fe:'Two phases',score:'f',rows:[
-      [1,'عبدالله خنجي','كانسي','','','31.14'],
-      [2,'علي حسين','لونا','','','33.59'],
-      [3,'محمد العصفور','امتياز','','','36.79'],
-      [4,'علي حسين','تريمف','','','37.84'],
-      [5,'سيد محمد الوداعي','بريز','','','42.69'],
-      [6,'عبدالله خنجي','بوري','','','45.97']]},
-    {ar:'المسابقة الثانية – ناشئين',en:'Class 2 – Juniors',h:'105/115',fa:'جولة على مرحلتين',fe:'Two phases',score:'f',rows:[
-      [1,'حنان المحميد','كونتين','','4','27.85'],
-      [2,'علي حسين','تريمف','','4','31.10'],
-      [3,'محمد العصفور','امتياز','','8','25.66'],
-      [4,'عبدالله خنجي','كانسي','','','29.68'],
-      [5,'آدم بن جلال','رومانس زي','','','29.75'],
-      [6,'سيمان الجهرمي','هيلفيتيا','','9','49.33']]},
-    {ar:'المسابقة الثالثة',en:'Class 3',h:'105/115',fa:'جولة على مرحلتين',fe:'Two phases',score:'f',rows:[
-      [1,'حسين دادالله','ملتون','moi','','23.11'],
-      [2,'معيوف الرميحي','آيرش','moi','','24.04'],
-      [3,'معيوف الرميحي','كريسيندو','moi','','25.49'],
-      [4,'حسين دادالله','قولدن آي','moi','','27.02'],
-      [5,'أحمد الهاشلي','نورالين','moi','','29.96'],
-      [6,'سلطان الرميحي','ميثاق','moi','','30.53']]},
-    {ar:'المسابقة الرابعة',en:'Class 4',h:'120/125',fa:'جولة على مرحلتين',fe:'Two phases',score:'f',rows:[
-      [1,'حسين دادالله','قولدن آي','moi','','20.95'],
-      [2,'صابر سلمان','أوداس','bdf','','21.52'],
-      [3,'محمد سيف','كونسيلا','bdf','','22.76'],
-      [4,'بدر جناحي','كاتاليا','','','23.04'],
-      [5,'باسل الدوسري','الكترا','moi','4','24.38'],
-      [6,'','كويك ستيب','','6','35.49']]},
-    {ar:'المسابقة الخامسة',en:'Class 5',h:'130/135',fa:'جمع النقاط مع حاجز الجوكر',fe:'Accumulator with joker',score:'p',rows:[
-      [1,'حسين دادالله','كاش','moi','44','46.11'],
-      [2,'سلطان الرميحي','مقدام','moi','44','52.39'],
-      [3,'معيوف الرميحي','كالفدوس','moi','44','56.15'],
-      [4,'معيوف الرميحي','غياث','moi','43','64.11'],
-      [5,'سلطان الرميحي','استوريل','moi','40','50.69'],
-      [6,'حسين دادالله','سمارا','moi','38','47.22']]},
-    {ar:'المسابقة الكبرى',en:'Grand Prix',h:'140/145',fa:'مسابقة التأهل لمرحلة التمايز',fe:'Two phases with jump-off qualifier',score:'f',big:true,rows:[
-      [1,'حسين دادالله','الهدار','moi','4','50.61'],
-      [2,'معيوف الرميحي','غياث','moi','5','55.68'],
-      [3,'معيوف الرميحي','كالفدوس','moi','6','56.18'],
-      [4,'حسين دادالله','جاكاديلو','moi','12','52.44']]}
-  ]}
-  ,'2026-12-04':{classes:[
-    {ar:'المسابقة 1 – المبتدئين',en:'Class 1 – Green',h:'70/80',fa:'جولة بدون أخطاء',fe:'Clear Round',score:'f',rows:[]},
-    {ar:'المسابقة 2 – ناشئين 1',en:'Class 2 – Junior 1',h:'95/105',fa:'مرحلتين خاصة',fe:'Special Two Phase',score:'f',rows:[]},
-    {ar:'المسابقة 3 – ناشئين 2',en:'Class 3 – Junior 2',h:'105/115',fa:'على مرحلتين',fe:'Two Phase',score:'f',rows:[]},
-    {ar:'المسابقة 4 – متقدمين 1',en:'Class 4 – Open 1',h:'105/115',fa:'على مرحلتين',fe:'Two Phase',score:'f',rows:[]},
-    {ar:'المسابقة 5 – متقدمين 2',en:'Class 5 – Open 2',h:'120/125',fa:'ضد الزمن',fe:'Speed',score:'f',rows:[]},
-    {ar:'المسابقة 6 – متقدمين 3',en:'Class 6 – Open 3',h:'130/135',fa:'جمع النقاط',fe:'Accumulator',score:'p',rows:[]},
-    {ar:'المسابقة الكبرى',en:'Grand Prix',h:'140/145',fa:'جولتان',fe:'Over two rounds',score:'f',rows:[]}
-  ]}
-  /* أضف بطولة جديدة هكذا:
-  ,'2026-11-20':{classes:[ {ar:'...',en:'...',h:'...',fa:'...',fe:'...',score:'f',rows:[ [1,'الفارس','الجواد','moi','0','00.00'] ]} ]}
-  */
-};
+var RESULTS={"2026-11-06":{"classes":[{"ar":"المسابقة الأولى – ناشئين","en":"Class 1 – Juniors","h":"95/105","fa":"جولة على مرحلتين","fe":"Two phases","score":"f","rows":[[1,"عبدالله خنجي","كانسي","","","31.14"],[2,"علي حسين","لونا","","","33.59"],[3,"محمد العصفور","امتياز","","","36.79"],[4,"علي حسين","تريمف","","","37.84"],[5,"سيد محمد الوداعي","بريز","","","42.69"],[6,"عبدالله خنجي","بوري","","","45.97"]]},{"ar":"المسابقة الثانية – ناشئين","en":"Class 2 – Juniors","h":"105/115","fa":"جولة على مرحلتين","fe":"Two phases","score":"f","rows":[[1,"حنان المحميد","كونتين","","4","27.85"],[2,"علي حسين","تريمف","","4","31.10"],[3,"محمد العصفور","امتياز","","8","25.66"],[4,"عبدالله خنجي","كانسي","","","29.68"],[5,"آدم بن جلال","رومانس زي","","","29.75"],[6,"سيمان الجهرمي","هيلفيتيا","","9","49.33"]]},{"ar":"المسابقة الثالثة","en":"Class 3","h":"105/115","fa":"جولة على مرحلتين","fe":"Two phases","score":"f","rows":[[1,"حسين دادالله","ملتون","moi","","23.11"],[2,"معيوف الرميحي","آيرش","moi","","24.04"],[3,"معيوف الرميحي","كريسيندو","moi","","25.49"],[4,"حسين دادالله","قولدن آي","moi","","27.02"],[5,"أحمد الهاشلي","نورالين","moi","","29.96"],[6,"سلطان الرميحي","ميثاق","moi","","30.53"]]},{"ar":"المسابقة الرابعة","en":"Class 4","h":"120/125","fa":"جولة على مرحلتين","fe":"Two phases","score":"f","rows":[[1,"حسين دادالله","قولدن آي","moi","","20.95"],[2,"صابر سلمان","أوداس","bdf","","21.52"],[3,"محمد سيف","كونسيلا","bdf","","22.76"],[4,"بدر جناحي","كاتاليا","","","23.04"],[5,"باسل الدوسري","الكترا","moi","4","24.38"],[6,"","كويك ستيب","","6","35.49"]]},{"ar":"المسابقة الخامسة","en":"Class 5","h":"130/135","fa":"جمع النقاط مع حاجز الجوكر","fe":"Accumulator with joker","score":"p","rows":[[1,"حسين دادالله","كاش","moi","44","46.11"],[2,"سلطان الرميحي","مقدام","moi","44","52.39"],[3,"معيوف الرميحي","كالفدوس","moi","44","56.15"],[4,"معيوف الرميحي","غياث","moi","43","64.11"],[5,"سلطان الرميحي","استوريل","moi","40","50.69"],[6,"حسين دادالله","سمارا","moi","38","47.22"]]},{"ar":"المسابقة الكبرى","en":"Grand Prix","h":"140/145","fa":"مسابقة التأهل لمرحلة التمايز","fe":"Two phases with jump-off qualifier","score":"f","big":true,"rows":[[1,"حسين دادالله","الهدار","moi","4","50.61"],[2,"معيوف الرميحي","غياث","moi","5","55.68"],[3,"معيوف الرميحي","كالفدوس","moi","6","56.18"],[4,"حسين دادالله","جاكاديلو","moi","12","52.44"]]}]},"2026-12-04":{"classes":[{"ar":"المسابقة 1 – ناشئين 1","en":"Class 1 – Junior 1","h":"95/105","fa":"مرحلتين خاصة","fe":"Special Two Phase","score":"f","rows":[[1,"أحمد حسن جعفر|Ahmed Hassan Jaffar","Haryken (Brans Combe)","نادي عوالي للفروسية|Awali Riding Club","0","36.45"],[2,"حنان باسل المحميد|Hanan Basel Al Mahmeed","Quinten NS","إسطبلات هوب|Hope Stables","0","36.77"],[3,"سيمان إبراهيم الجهرمي|Seeman Ebrahim Al Jahromi","Helvetia De Ponthual","إسطبلات MK / فريق AJ|MK Stables / AJ Team","0","39.44"],[4,"آدم بن جمال|Adam Bin Jamal","A Love Romance Z","إسطبلات هوب|Hope Stables","0","41.57"],[5,"محمد علي الملا|Mohammed Ali Al Mula","Nahema MS","إسطبلات هوب|Hope Stables","0","43.12"],[6,"عبدالمحسن محمد الكوهجي|Abdul Mohsen Mohammed Al Kooheji","Mars","إسطبلات MK / فريق AJ|MK Stables / AJ Team","0","49.20"],[7,"سيد محمد الوداعي|Sayed Mohammed Al Weadaei","Heros","إسطبلات هوب|Hope Stables","5","48.41"],[8,"علي محمد جناحي|Ali Mohammed Janahi","Indiana","إسطبلات MK / فريق AJ|MK Stables / AJ Team","5","48.48"],[9,"محمد سامي العصفور|Mohammed Sami Al Asfoor","Imtiaz","إسطبلات ASF|ASF Stables","12","37.53"],[10,"علي حسين علي راضي|Ali Hussain Ali Radhi","Gesina SR Equipark Clinic","إسطبلات الجزيرة|Al Jazeera Stables","12","39.05"],[11,"محمد أحمد عبدالرزاق|Mohammed Ahmed Abdul Razaq","Kristal Dell'aurea","أكاديمية المحرق للفروسية|Muharraq Equestrian Academy","12","46.23"],[12,"محمد سامي العصفور|Mohammed Sami Al Asfoor","Shujaa","إسطبلات ASF|ASF Stables","24","42.96"],[13,"نورة عبدالرحيم القعود|Noora Abdul Raim Al Gaoud","Raya","إسطبلات ASF|ASF Stables","35","59.27"],[14,"علي حسين علي راضي|Ali Hussain Ali Radhi","Luna PKX Equipark Clinic","إسطبلات الجزيرة|Al Jazeera Stables","0","","ELI"],[14,"سيد محمد الوداعي|Sayed Mohammed Al Weadaei","Breeza","إسطبلات هوب|Hope Stables","8","","ELI"],[14,"ريما الجهرمي|Reema Al Jahromi","Maverick","إسطبلات MK / فريق AJ|MK Stables / AJ Team","23","","ELI"],[17,"حنان باسل المحميد|Hanan Basel Al Mahmeed","Karain Nite (Lulu)","فريق إيليت|Elite Team","8","","RET"],["HC","سيينا كروسيلا|Sienna Crucilla","Beautiful Breeze","إسطبلات الجزيرة|Al Jazeera Stables","8","43.09"],["HC","ندى يعقوب يوسف|Nada Yaqoob Yousif","Ascouna De Muz…","إسطبلات هوب|Hope Stables","12","50.32"],["HC","حسين سامي العصفور|Hussain Sami Al Asfoor","Gold Cost","إسطبلات ASF|ASF Stables","42","55.10"],["HC","علي عيسى علي جواد|Ali Essa Ali Jawad","August","إسطبلات هوب|Hope Stables","9","57.66"],["HC","د. أحمد ناجا|Dr. Ahmed Naga","Golden Girl","إسطبلات الجزيرة|Al Jazeera Stables","25","","ELI"],["HC","بدر محمد جناحي|Bader Mohammed Janahi","Bori","إسطبلات MK / فريق AJ|MK Stables / AJ Team","7","55.37"],["HC","ماريا محمد عسكر قائد|Maria Mohammed Askar Qaed","Ariana NQ","إسطبلات هوب|Hope Stables","16","60.95"]]},{"ar":"المسابقة 2 – ناشئين 2","en":"Class 2 – Junior 2","h":"105/115","fa":"على مرحلتين","fe":"Two Phase","score":"f","rows":[[1,"سيمان إبراهيم الجهرمي|Seeman Ebrahim Al Jahromi","Helvetia De Ponthual","إسطبلات MK / فريق AJ|MK Stables / AJ Team","0","31.14"],[2,"علي حسين علي راضي|Ali Hussain Ali Radhi","Luna PKX Equipark Clinic","إسطبلات الجزيرة|Al Jazeera Stables","0","34.12"],[3,"حنان باسل المحميد|Hanan Basel Al Mahmeed","Quinten NS","إسطبلات هوب|Hope Stables","4","","ELI 2"],[4,"محمد سامي العصفور|Mohammed Sami Al Asfoor","Imtiaz","إسطبلات ASF|ASF Stables","4","36.88"],[5,"علي حسين علي راضي|Ali Hussain Ali Radhi","Gesina SR Equipark Clinic","إسطبلات الجزيرة|Al Jazeera Stables","4","37.86"],[6,"أحمد حسن جعفر|Ahmed Hassan Jaffar","Haryken (Brans Combe)","نادي عوالي للفروسية|Awali Riding Club","4","40.26"],[7,"آدم بن جمال|Adam Bin Jamal","A Love Romance Z","إسطبلات هوب|Hope Stables","4","41.82"],[8,"علي محمد جناحي|Ali Mohammed Janahi","Indiana","إسطبلات MK / فريق AJ|MK Stables / AJ Team","4","43.14"],[9,"محمد سامي العصفور|Mohammed Sami Al Asfoor","Raya","إسطبلات ASF|ASF Stables","12","40.90"],[10,"حنان باسل المحميد|Hanan Basel Al Mahmeed","Karain Nite (Lulu)","فريق إيليت|Elite Team","8","","ELI"],[11,"سيد محمد الوداعي|Sayed Mohammed Al Weadaei","Breeza","إسطبلات هوب|Hope Stables","0","","RET"],["HC","علي عيسى علي جواد|Ali Essa Ali Jawad","August","إسطبلات هوب|Hope Stables","19","64.99"]]},{"ar":"المسابقة 3 – متقدمين 1","en":"Class 3 – Open 1","h":"105/115","fa":"على مرحلتين","fe":"Two Phase","score":"f","rows":[[1,"معيوف عبدالعزيز الرميحي|Mayoof Abdul Aziz Al Romaihi","Aqqab","moi","0","27.95"],[2,"حسين محمد دادالله|Hussain Mohammed Dadalla","Aw Sir Milton","moi","0","28.83"],[3,"حسين محمد دادالله|Hussain Mohammed Dadalla","Golden Eyes Du Bavrou","moi","0","29.37"],[4,"سيد محمد خلف|Sayed Mohammed Khalaf","Can't Buy Me Love (Candy)","إسطبلات هوب|Hope Stables","0","31.31"],[5,"علي عيسى علي جواد|Ali Essa Ali Jawad","Ticenta","إسطبلات هوب|Hope Stables","0","31.49"],[6,"بيرل كارتر|Pearl Carter","RA'AD","نادي عوالي للفروسية|Awali Riding Club","0","35.68"],[7,"عباس يوسف غلوم|Abbas Yousif Gholoom","Jaloubet Des Peupliers","برايم ستد|Prime Stud","0","39.21"],[8,"سلطان عبدالعزيز الرميحي|Sultan Abdul Aziz Al Romaihi","Olissimo Van T Merelsen","moi","0","41.30"],[9,"سلطان عبدالعزيز الرميحي|Sultan Abdul Aziz Al Romaihi","Mythaq","moi","0","42.32"],[10,"بدر محمد جناحي|Bader Mohammed Janahi","Belair","إسطبلات MK / فريق AJ|MK Stables / AJ Team","4","31.81"],[11,"بدر محمد جناحي|Bader Mohammed Janahi","MAX","إسطبلات MK / فريق AJ|MK Stables / AJ Team","4","33.22"],[12,"باسل محمد الدوسري|Basel Mohamed Al Dosari","Cruiff","moi","4","34.42"],[13,"يوسف أحمد عبدالرزاق|Yousif Ahmed Abdul Razaq","Diamond Z","أكاديمية المحرق للفروسية|Muharraq Equestrian Academy","4","36.50"],[14,"أنمار علي منصور|Anmar Ali Mansoor","Jade De La Salm","إسطبلات هوب|Hope Stables","4","39.54"],[15,"علي عبدالرسول عاشور|Ali Abdul Rasool Ashoor","Calydor","إسطبل المها|Al Maha Stud","4","41.16"],[16,"علي عبدالرسول عاشور|Ali Abdul Rasool Ashoor","Invictus DXB","إسطبل المها|Al Maha Stud","4","47.45"],[17,"عبدالله العوضي|Abdulla Al Awadhi","Cataleya","إسطبلات MK / فريق AJ|MK Stables / AJ Team","8","33.76"],[18,"محمد سيف|Mohammed Saif","Al Kasser","bdf","8","41.36"],[19,"علي عيسى علي جواد|Ali Essa Ali Jawad","Just Special A","إسطبلات هوب|Hope Stables","8","","ELI 2"],[19,"ناصر محمد يوسف|Nasser Mohammed Yousif","Heavenly Star","bdf","8","","ELI 2"],[21,"علي حسين علي راضي|Ali Hussain Ali Radhi","Adhar De Preuilly Equipark Clinic","إسطبلات الجزيرة|Al Jazeera Stables","4","36.19"],[22,"ناصر عبدالرحيم الكوهجي|Nasser Abdul Rahim Al Kooheji","HBR Yala","إسطبلات MK / فريق AJ|MK Stables / AJ Team","4","36.69"],[23,"معصومة فاضل يحيى|Masooma Fadhel Yahya","Helmie (Hope)","إسطبلات هوب|Hope Stables","4","40.34"],[24,"أحمد محمد الهاشلي|Ahmed Mohammed Al Hashili","Eclipse Action","moi","4","43.69"],[25,"يوسف أحمد عبدالرزاق|Yousif Ahmed Abdul Razaq","Night Fire","أكاديمية المحرق للفروسية|Muharraq Equestrian Academy","4","44.16"],[26,"أحمد محمد الهاشلي|Ahmed Mohammed Al Hashili","Noraline V","moi","14","58.09"],[27,"صادق عباس|Sadiq Abbas","Blue Diamond Equipark Clinic","إسطبلات الجزيرة|Al Jazeera Stables","16","42.54"],[28,"معيوف عبدالعزيز الرميحي|Mayoof Abdul Aziz Al Romaihi","Crescendo De Paroti","moi","0","","ELI"]]},{"ar":"المسابقة 4 – متقدمين 2","en":"Class 4 – Open 2","h":"120/125","fa":"ضد الزمن","fe":"Speed","score":"f","rows":[[1,"صابر سلمان فرج|Saber Salman Faraj","Audace BDF","bdf","0","47.43"],[2,"محمد سيف|Mohammed Saif","Consuela Van Verst","bdf","0","52.21"],[3,"معيوف عبدالعزيز الرميحي|Mayoof Abdul Aziz Al Romaihi","Athkaralla","moi","0","53.09"],[4,"باسل محمد الدوسري|Basel Mohamed Al Dosari","Electra B","moi","0","54.41"],[5,"باسل محمد الدوسري|Basel Mohamed Al Dosari","Quick Step","moi","1","68.74"],[6,"حسين محمد دادالله|Hussain Mohammed Dadalla","Golden Eyes Du Bavrou","moi","4","53.69"],[7,"سلطان عبدالعزيز الرميحي|Sultan Abdul Aziz Al Romaihi","Estoril Un Prince","moi","4","57.16"],[8,"بيرل كارتر|Pearl Carter","RA'AD","نادي عوالي للفروسية|Awali Riding Club","4","57.88"],[9,"بدر محمد جناحي|Bader Mohammed Janahi","Max","إسطبلات MK / فريق AJ|MK Stables / AJ Team","4","58.35"],[10,"سلطان عبدالعزيز الرميحي|Sultan Abdul Aziz Al Romaihi","Awali","moi","4","61.30"],[11,"عبدالله العوضي|Abdulla Al Awadhi","Cataleya","إسطبلات MK / فريق AJ|MK Stables / AJ Team","4","67.45"],[12,"حسين محمد دادالله|Hussain Mohammed Dadalla","Samara","moi","8","49.86"],[13,"بدر محمد جناحي|Bader Mohammed Janahi","Belair","إسطبلات MK / فريق AJ|MK Stables / AJ Team","8","67.31"],[14,"علي عبدالرسول عاشور|Ali Abdul Rasool Ashoor","Invictus DXB","إسطبل المها|Al Maha Stud","10","69.58"],[15,"علي حسين علي راضي|Ali Hussain Ali Radhi","Adhar De Preuilly Equipark Clinic","إسطبلات الجزيرة|Al Jazeera Stables","16","50.37"],[16,"معيوف عبدالعزيز الرميحي|Mayoof Abdul Aziz Al Romaihi","Lamtra","moi","8","","ELI"],["HC","حسين محمد دادالله|Hussain Mohammed Dadalla","Buenos Aires","moi","0","66.23"],["HC","حسين محمد دادالله|Hussain Mohammed Dadalla","Condor Du Tyl","moi","8","56.80"],["HC","حسين محمد دادالله|Hussain Mohammed Dadalla","HBR Zorro D'ACS","moi","4","","ELI"],["HC","باسل محمد الدوسري|Basel Mohamed Al Dosari","Hollywood","moi","12","58.45"]]},{"ar":"المسابقة 5 – متقدمين 3","en":"Class 5 – Open 3","h":"130/135","fa":"جمع النقاط مع حاجز الجوكر","fe":"Accumulator (Joker)","score":"p","rows":[[1,"حسين محمد دادالله|Hussain Mohammed Dadalla","Cash Des Aubiers","moi","44","44.71"],[2,"باسل محمد الدوسري|Basel Mohamed Al Dosari","Electra B","moi","44","47.25"],[3,"سلطان عبدالعزيز الرميحي|Sultan Abdul Aziz Al Romaihi","Estoril Un Prince","moi","44","48.34"],[4,"معيوف عبدالعزيز الرميحي|Mayoof Abdul Aziz Al Romaihi","Mckingley","moi","44","55.01"],[5,"معيوف عبدالعزيز الرميحي|Mayoof Abdul Aziz Al Romaihi","Kornets Darlo BH","moi","44","55.80"],[6,"محمد سيف|Mohammed Saif","Consuela Van Verst","bdf","43","51.62"],[7,"حسين محمد دادالله|Hussain Mohammed Dadalla","Samara","moi","40","50.68"],[8,"سلطان عبدالعزيز الرميحي|Sultan Abdul Aziz Al Romaihi","Lackamore Zirocco","moi","18","","ELI"],["HC","حسين محمد دادالله|Hussain Mohammed Dadalla","Condor Du Tyl","moi","36","56.20"]]},{"ar":"المسابقة 6 – متقدمين 4","en":"Class 6 – Open 4","h":"140","fa":"جولة فاصلة (Jump-off)","fe":"Jump-off","score":"f","rows":[[1,"معيوف عبدالعزيز الرميحي|Mayoof Abdul Aziz Al Romaihi","Kornets Darlo BH","moi","0","82.95"],[2,"باسل محمد الدوسري|Basel Mohamed Al Dosari","Elena 167","moi","4","82.49"],[3,"معيوف عبدالعزيز الرميحي|Mayoof Abdul Aziz Al Romaihi","Calvados Des Vergers Z","moi","4","84.62"],[4,"حسين محمد دادالله|Hussain Mohammed Dadalla","Elite","moi","8","72.57"],[5,"سلطان عبدالعزيز الرميحي|Sultan Abdul Aziz Al Romaihi","Grappa","moi","24","83.41"],[6,"حسين محمد دادالله|Hussain Mohammed Dadalla","Jacadilou Gp Du Bis Madome","moi","24","84.50"],[7,"سلطان عبدالعزيز الرميحي|Sultan Abdul Aziz Al Romaihi","Big Dan Du Rouet","moi","49","107.09"]]}]}};
 
 (function(){
-  var lang='ar', champ=null, cls=0;
+  var lang='ar', champ=null, cls=0, resAll=false;
   var T={
-    ar:{wait:'بانتظار نتائج هذه المسابقة.',cancel:'أُلغيت',past:'انتهت',next:'القادمة',soon:'قريباً',live:'جارية الآن',see:'النتائج ←',pos:'المركز',rider:'الفارس',horse:'الجواد',team:'الفريق',f:'الأخطاء',p:'النقاط',time:'الزمن',height:'ارتفاع الحواجز',cm:'سم',none:'لم تُنشر نتائج هذه البطولة بعد.',soonR:'تظهر النتائج هنا عند انطلاق البطولة.',liveN:'تتحدّث النتائج مباشرة خلال المنافسات.',doneN:'النتائج النهائية.',seasonDone:'انتهى الموسم',up:' (قادمة)'},
-    en:{wait:'Waiting for results of this class.',cancel:'Cancelled',past:'Finished',next:'Next',soon:'Upcoming',live:'Live now',see:'Results →',pos:'Pos.',rider:'Rider',horse:'Horse',team:'Team',f:'Faults',p:'Points',time:'Time',height:'Fence height',cm:'cm',none:'Results for this championship have not been published yet.',soonR:'Results will appear here once the championship starts.',liveN:'Results update live during competition.',doneN:'Final results.',seasonDone:'Season complete',up:' (upcoming)'}
+    ar:{more:'عرض الترتيب الكامل',less:'عرض أقل',wait:'بانتظار نتائج هذه المسابقة.',cancel:'أُلغيت',past:'انتهت',next:'القادمة',soon:'قريباً',live:'جارية الآن',see:'النتائج ←',pos:'المركز',rider:'الفارس',horse:'الجواد',team:'الفريق',f:'الأخطاء',p:'النقاط',time:'الزمن',height:'ارتفاع الحواجز',cm:'سم',none:'لم تُنشر نتائج هذه البطولة بعد.',soonR:'تظهر النتائج هنا عند انطلاق البطولة.',liveN:'تتحدّث النتائج مباشرة خلال المنافسات.',doneN:'النتائج النهائية.',seasonDone:'انتهى الموسم',up:' (قادمة)'},
+    en:{more:'Show full ranking',less:'Show less',wait:'Waiting for results of this class.',cancel:'Cancelled',past:'Finished',next:'Next',soon:'Upcoming',live:'Live now',see:'Results →',pos:'Pos.',rider:'Rider',horse:'Horse',team:'Team',f:'Faults',p:'Points',time:'Time',height:'Fence height',cm:'cm',none:'Results for this championship have not been published yet.',soonR:'Results will appear here once the championship starts.',liveN:'Results update live during competition.',doneN:'Final results.',seasonDone:'Season complete',up:' (upcoming)'}
   };
+  function nm(x){x=String(x||'');var p=x.split('|');return p.length>1?(lang==='ar'?p[0]:p[1]):x;}
   var els=document.querySelectorAll('[data-en]');
   els.forEach(function(e){e.setAttribute('data-ar',e.innerHTML);});
   var evs=[].slice.call(document.querySelectorAll('.ev'));
@@ -538,18 +897,19 @@ var RESULTS={
     }
     if(cls>=data.classes.length) cls=data.classes.length-1;
     tabs.innerHTML=data.classes.map(function(c,i){return '<button type="button" class="ctab'+(i===cls?' on':'')+'" data-i="'+i+'">'+esc(c[lang])+'</button>';}).join('');
-    tabs.querySelectorAll('button').forEach(function(b){b.onclick=function(){cls=+b.dataset.i;renderResults();};});
+    tabs.querySelectorAll('button').forEach(function(b){b.onclick=function(){cls=+b.dataset.i;resAll=false;renderResults();};});
     var c=data.classes[cls];
     info.textContent=L.height+': '+c.h+' '+L.cm+' · '+(lang==='ar'?c.fa:c.fe);
-    if(!c.rows.length){body.innerHTML='<p style="margin:24px 0;color:#6B5E55">'+L.wait+'</p>';note.textContent=st==='live'?L.liveN:'';return;}
+    if(!c.rows.length){body.innerHTML='<p style="margin:24px 0;color:#6B5E55">'+(c.msg?nm(c.msg):L.wait)+'</p>';note.textContent=st==='live'?L.liveN:'';return;}
     body.innerHTML='<table class="rt"><thead><tr><th>'+L.pos+'</th><th>'+L.rider+'</th><th>'+L.horse+'</th><th>'+L.team+'</th><th>'+L[c.score]+'</th><th>'+L.time+'</th></tr></thead><tbody>'+
-      c.rows.map(function(r){
-        var team=TEAMS[r[3]]?TEAMS[r[3]][lang]:(r[3]||'—');
-        return '<tr><td>'+r[0]+'</td><td>'+esc(r[1]||'—')+'</td><td>'+esc(r[2]||'—')+'</td><td>'+esc(team)+'</td><td>'+esc(r[4]===''?'—':r[4])+'</td><td>'+esc(r[5]||'—')+'</td></tr>';
+      c.rows.map(function(r,ri){
+        var team=TEAMS[r[3]]?TEAMS[r[3]][lang]:(nm(r[3])||'—');
+        var NT={ELI:'إقصاء|ELI','ELI 2':'إقصاء – المرحلة 2|ELI 2',RET:'انسحاب|RET'};return '<tr'+(ri>=6&&!resAll?' hidden':'')+'><td'+(r[0]==='HC'?' class="rst"':'')+'>'+esc(r[0]==='HC'?nm('خارج المنافسة|HC'):r[0])+'</td><td>'+esc(nm(r[1])||'—')+'</td><td>'+esc(r[2]||'—')+'</td><td>'+esc(team)+'</td><td>'+esc(r[4]===''?'—':r[4])+(r[6]?' <span class="rnt">'+esc(nm(NT[r[6]]||r[6]))+'</span>':'')+'</td><td>'+esc(r[5]||'—')+'</td></tr>';
       }).join('')+'</tbody></table>';
+    if(c.rows.length>6){var mb=document.createElement('button');mb.type='button';mb.className='rmore';mb.textContent=resAll?L.less:L.more;mb.onclick=function(){resAll=!resAll;renderResults();if(!resAll)document.getElementById('results').scrollIntoView({block:'start'});};body.appendChild(mb);}
     note.textContent=st==='live'?L.liveN:L.doneN;
   }
-  document.getElementById('champ').addEventListener('change',function(e){champ=e.target.value;cls=0;renderResults();});
+  document.getElementById('champ').addEventListener('change',function(e){champ=e.target.value;cls=0;resAll=false;renderResults();});
 
   function setLang(l){
     lang=l;
@@ -565,6 +925,7 @@ var RESULTS={
   document.querySelectorAll('#nf button').forEach(function(b){b.addEventListener('click',function(){
     document.querySelectorAll('#nf button').forEach(function(x){x.classList.toggle('on',x===b);});
     document.querySelectorAll('#nlist .nc').forEach(function(c){c.hidden=!(b.dataset.f==='all'||c.dataset.type===b.dataset.f);});
+    var f=b.dataset.f;document.getElementById('reels-wrap').hidden=!(f==='all'||f==='interview');document.getElementById('nlist').hidden=(f==='interview');
   });});
   document.getElementById('gmore').addEventListener('click',function(){document.querySelectorAll('.gi[data-more]').forEach(function(g){g.hidden=false;});this.parentNode.hidden=true;});
   var lb=document.getElementById('lb'),lbi=document.getElementById('lb-img');
@@ -605,5 +966,212 @@ var RESULTS={
   links.forEach(function(a){var t=document.getElementById(a.dataset.tab);if(t)io.observe(t);});
 })();
 </script>
-</body>
+<script>
+(function(){
+  var lang=function(){return document.documentElement.lang==='en'?'en':'ar';};
+  var gf=document.getElementById('gf'),tiles=[].slice.call(document.querySelectorAll('.gi')),more=document.getElementById('gmore'),cur='all',expanded=false;
+  var evs=[].slice.call(document.querySelectorAll('.ev'));
+  function evName(k){if(k==='archive')return lang()==='ar'?'أرشيف الصور':'Archive';if(k==='all')return lang()==='ar'?'كل الصور':'All photos';
+    var ev=evs.filter(function(e){return e.dataset.end===k;})[0];if(!ev)return k;var sp=ev.querySelectorAll('[data-en]');return sp[0].textContent.split(' · ')[0]+' — '+sp[1].textContent;}
+  function keys(){var k=[];tiles.forEach(function(t){if(k.indexOf(t.dataset.ev)<0)k.push(t.dataset.ev);});
+    k.sort(function(a,b){if(a==='archive')return 1;if(b==='archive')return -1;return a<b?1:-1;});return k;}
+  function apply(){
+    tiles.forEach(function(t,i){var ok=cur==='all'||t.dataset.ev===cur;t.hidden=!ok||(cur==='all'&&!expanded&&i>=8);});
+    if(more)more.parentNode.hidden=(cur!=='all'||expanded||tiles.length<=8);
+  }
+  function render(){
+    var ks=keys();gf.hidden=ks.length<2;
+    gf.innerHTML=['all'].concat(ks).map(function(k){return '<button type="button" class="ctab'+(k===cur?' on':'')+'" data-k="'+k+'">'+evName(k)+'</button>';}).join('');
+    gf.querySelectorAll('button').forEach(function(b){b.onclick=function(){cur=b.dataset.k;render();};});
+    evs.forEach(function(ev){var b=ev.querySelector('.ev-ph');var has=tiles.some(function(t){return t.dataset.ev===ev.dataset.end;});
+      b.hidden=!has;b.textContent=lang()==='ar'?'الصور ←':'Photos →';b.onclick=function(){cur=ev.dataset.end;render();document.getElementById('gallery').scrollIntoView();};});
+    apply();
+  }
+  if(more){var p=more.cloneNode(true);more.parentNode.replaceChild(p,more);more=p;more.addEventListener('click',function(){expanded=true;apply();});}
+  document.getElementById('lang').addEventListener('click',function(){setTimeout(render,0);});
+  render();
+})();
+</script>
+<script>
+var RIDERS_DATA={"teams": {"Hope Stables": {"ar": "إسطبلات هوب", "en": "Hope Stables", "n": 12}, "MK Stables / AJ Team": {"ar": "إسطبلات MK / فريق AJ", "en": "MK Stables / AJ Team", "n": 7}, "Al Jazeera Stables": {"ar": "إسطبلات الجزيرة", "en": "Al Jazeera Stables", "n": 5}, "ASF Stables": {"ar": "إسطبلات ASF", "en": "ASF Stables", "n": 5}, "Ministry of Interior": {"ar": "فريق وزارة الداخلية", "en": "Ministry of Interior", "n": 5}, "Muharraq Equestrian Academy": {"ar": "أكاديمية المحرق للفروسية", "en": "Muharraq Equestrian Academy", "n": 3}, "B.D.F. Stables": {"ar": "إسطبلات قوة دفاع البحرين", "en": "B.D.F. Stables", "n": 3}, "Al Aali Equestrian Club": {"ar": "نادي العالي للفروسية", "en": "Al Aali Equestrian Club", "n": 2}, "Awali Riding Club": {"ar": "نادي عوالي للفروسية", "en": "Awali Riding Club", "n": 2}, "Sandabad Stable": {"ar": "إسطبل سندباد", "en": "Sandabad Stable", "n": 2}, "Private Stables": {"ar": "إسطبلات خاصة", "en": "Private Stables", "n": 1}, "Olymp Equestrian Club": {"ar": "نادي أولمب للفروسية", "en": "Olymp Equestrian Club", "n": 1}, "Elite Team": {"ar": "فريق إيليت", "en": "Elite Team", "n": 1}, "Al Ustath Stables": {"ar": "إسطبلات الأستاذ", "en": "Al Ustath Stables", "n": 1}, "Al Maha Stud": {"ar": "مربط المها", "en": "Al Maha Stud", "n": 1}, "Prime Stud": {"ar": "مربط برايم", "en": "Prime Stud", "n": 1}, "Al Ferdous Stables": {"ar": "إسطبلات الفردوس", "en": "Al Ferdous Stables", "n": 1}}, "riders": [{"en": "Sadiq Abbas Nesaif", "ar": "صادق عباس نصيف", "teams": ["Al Jazeera Stables"], "horses": ["Botin Al Jazeera Equipark Clinic", "Blue Diamond Equipark Clinic"]}, {"en": "Ahmed Abdul Rahim Al Gaoud", "ar": "أحمد عبدالرحيم القعود", "teams": ["ASF Stables"], "horses": ["Shujaa"]}, {"en": "Bana Abdul Aziz Ali", "ar": "بنّة عبدالعزيز علي", "teams": ["Hope Stables"], "horses": ["Woodpecker Postbacans"]}, {"en": "Hawwa Hussan Banks", "ar": "حواء حسن بانكس", "teams": ["Al Aali Equestrian Club"], "horses": ["Astara"]}, {"en": "Reema Al Jahromi", "ar": "ريما الجهرمي", "teams": ["MK Stables / AJ Team"], "horses": ["Maverick"]}, {"en": "Mohammed Sami Al Asfoor", "ar": "محمد سامي العصفور", "teams": ["ASF Stables"], "horses": ["Tobaz", "Imtiaz", "Shujaa", "Raya"]}, {"en": "Mansoor Ateya Mohammed", "ar": "منصور عطية محمد", "teams": ["Al Jazeera Stables"], "horses": ["Twice As Nice Equipark Clinic"]}, {"en": "Dr. Eyad Fareed Ahmed", "ar": "د. إياد فريد أحمد", "teams": ["Private Stables"], "horses": ["Diana De Brekka"]}, {"en": "Nayef Nabeel Al Shaik", "ar": "نايف نبيل الشيخ", "teams": ["Muharraq Equestrian Academy"], "horses": ["As D'or Del Sol"]}, {"en": "Salman Bader Al Zayani", "ar": "سلمان بدر الزياني", "teams": ["Al Aali Equestrian Club"], "horses": ["Seniora"]}, {"en": "Abdul Mohsen Mohammed Al Kooheji", "ar": "عبدالمحسن محمد الكوهجي", "teams": ["MK Stables / AJ Team"], "horses": ["Mars"]}, {"en": "Isa Rashed Al Junaid", "ar": "عيسى راشد الجنيد", "teams": ["ASF Stables"], "horses": ["Gold Cost"]}, {"en": "Noora Abdul Rahim Al Kooheji", "ar": "نورة عبدالرحيم الكوهجي", "teams": ["Hope Stables"], "horses": ["Sasha DHH"]}, {"en": "Dr. Ghada Ahmed", "ar": "د. غادة أحمد", "teams": ["Olymp Equestrian Club"], "horses": ["Erobase Du Homeur"]}, {"en": "Dr. Ahmed Naga", "ar": "د. أحمد ناجا", "teams": ["Al Jazeera Stables"], "horses": ["Golden Girl"]}, {"en": "Sienna Crucilla", "ar": "سيينا كروسيلا", "teams": ["Al Jazeera Stables"], "horses": ["Beautiful Breeze (Lexus) Equipark Clinic"]}, {"en": "Ahmed Hassan Jaffar", "ar": "أحمد حسن جعفر", "teams": ["Awali Riding Club"], "horses": ["Stella Bella", "Haryken (Brans Combe) (Jackson)", "Haryken (Brans Combe)"]}, {"en": "Hanan Basel Al Mahmeed", "ar": "حنان باسل المحميد", "teams": ["Elite Team", "Hope Stables"], "horses": ["Karain Nite (Lulu)", "Quinten NS"]}, {"en": "Sayed Mohammed Al Weadaei", "ar": "سيد محمد الوداعي", "teams": ["Hope Stables"], "horses": ["Breeza", "Heros"]}, {"en": "Ali Hussain Ali Radhi", "ar": "علي حسين علي راضي", "teams": ["Al Jazeera Stables"], "horses": ["Gesina SR Equipark Clinic", "Luna PKX Equipark Clinic", "Adhar De Preuilly Equipark Clinic"]}, {"en": "Adam Bin Jamal", "ar": "آدم بن جمال", "teams": ["Hope Stables"], "horses": ["A Love Romance Z"]}, {"en": "Seeman Ebrahim Al Jahromi", "ar": "سيمان إبراهيم الجهرمي", "teams": ["MK Stables / AJ Team"], "horses": ["Helvetia De Ponthual"]}, {"en": "Sayed Hashim Alaa Al Wadei", "ar": "سيد هاشم علاء الوداعي", "teams": ["Sandabad Stable"], "horses": ["Brazos"]}, {"en": "Noora Abdul Raim Al Gaoud", "ar": "نورة عبدالرحيم القعود", "teams": ["ASF Stables"], "horses": ["Raya"]}, {"en": "Mohammed Ali Al Mula", "ar": "محمد علي الملا", "teams": ["Hope Stables"], "horses": ["Nahema MS"]}, {"en": "Mohammed Ahmed Abdul Razaq", "ar": "محمد أحمد عبدالرزاق", "teams": ["Muharraq Equestrian Academy"], "horses": ["Kristal Dell'aurea Dragonda"]}, {"en": "Ali Mohammed Janahi", "ar": "علي محمد جناحي", "teams": ["MK Stables / AJ Team"], "horses": ["Indiana"]}, {"en": "Nada Yaqoob Yousif", "ar": "ندى يعقوب يوسف", "teams": ["Hope Stables"], "horses": ["Ascouna De Muze Z"]}, {"en": "Hussain Sami Al Asfoor", "ar": "حسين سامي العصفور", "teams": ["ASF Stables", "Al Ustath Stables"], "horses": ["Gold Cost", "Jalina"]}, {"en": "Ali Essa Ali Jawad", "ar": "علي عيسى علي جواد", "teams": ["Hope Stables"], "horses": ["August", "Just Special A", "Ticenta"]}, {"en": "Bader Mohammed Janahi", "ar": "بدر محمد جناحي", "teams": ["MK Stables / AJ Team"], "horses": ["Bori", "Max", "Belair"]}, {"en": "Maria Mohammed Askar Qaed", "ar": "ماريا محمد عسكر قائد", "teams": ["Hope Stables"], "horses": ["Ariana NQ"]}, {"en": "Hussain Mohammed Dadalla", "ar": "حسين محمد دادالله", "teams": ["Ministry of Interior"], "horses": ["Aw Sir Milton", "Golden Eyes Du Bavrou", "Adonis St Lois", "Buenos Aires", "Samara", "Condor Du Tyl", "HBR Zorro D'ACS", "Cash Des Aubiers", "Elite", "Jacadilou Gp Du Bis Madome"]}, {"en": "Sultan Abdul Aziz Al Romaihi", "ar": "سلطان عبدالعزيز الرميحي", "teams": ["Ministry of Interior"], "horses": ["Olissimo Van T Merelsent", "Mythaq", "Awali", "Estoril Un Prince", "Mansoor", "Maqdam"]}, {"en": "Basel Mohamed Al Dosari", "ar": "باسل محمد الدوسري", "teams": ["Ministry of Interior"], "horses": ["Cruiff", "Vienna", "Dilmun", "Quick Step", "Electra B", "Al Zubarah"]}, {"en": "Ahmed Mohammed Al Hashili", "ar": "أحمد محمد الهاشلي", "teams": ["Ministry of Interior"], "horses": ["Noraline V", "Eclipse Action"]}, {"en": "Ali Abdul Rasool Ashoor", "ar": "علي عبدالرسول عاشور", "teams": ["Al Maha Stud"], "horses": ["Invictus DXB", "Calydor", "Tamerlane"]}, {"en": "Mayoof Abdul Aziz Al Romaihi", "ar": "معيوف عبدالعزيز الرميحي", "teams": ["Ministry of Interior"], "horses": ["Crescendo De Paroti", "Aqqab", "Irish De Walput", "Lamtra", "Athkaralla", "Qayath", "Calvados Des Vergers Z"]}, {"en": "Yousif Ahmed Abdul Razaq", "ar": "يوسف أحمد عبدالرزاق", "teams": ["Muharraq Equestrian Academy"], "horses": ["Night Fire", "Diamond Z"]}, {"en": "Abbas Yousif Gholoom", "ar": "عباس يوسف غلوم", "teams": ["Prime Stud"], "horses": ["Jaloubet Des Peupliers"]}, {"en": "Mohammed Saif", "ar": "محمد سيف", "teams": ["B.D.F. Stables"], "horses": ["Al Kasser", "Consuela Van Verst"]}, {"en": "Hussain Mahdi Mohamed Ferdousi", "ar": "حسين مهدي محمد فردوسي", "teams": ["Al Ferdous Stables"], "horses": ["Volt"]}, {"en": "Ahmed Mansoor Al Shaway", "ar": "أحمد منصور الشاوي", "teams": ["Sandabad Stable"], "horses": ["Roxzoff"]}, {"en": "Abdulla Al Awadhi", "ar": "عبدالله العوضي", "teams": ["MK Stables / AJ Team"], "horses": ["Cataleya"]}, {"en": "Nasser Mohammed Yousif", "ar": "ناصر محمد يوسف", "teams": ["B.D.F. Stables"], "horses": ["Heavenly Star"]}, {"en": "Masooma Fadhel Yahya", "ar": "معصومة فاضل يحيى", "teams": ["Hope Stables"], "horses": ["Helmie (Hope)"]}, {"en": "Pearl Carter", "ar": "بيرل كارتر", "teams": ["Awali Riding Club"], "horses": ["RA'AD"]}, {"en": "Anmar Ali Mansoor", "ar": "أنمار علي منصور", "teams": ["Hope Stables"], "horses": ["Jade De La Salm"]}, {"en": "Nasser Abdul Rahim Al Kooheji", "ar": "ناصر عبدالرحيم الكوهجي", "teams": ["MK Stables / AJ Team"], "horses": ["HBR Yala"]}, {"en": "Sayed Mohammed Khalaf", "ar": "سيد محمد خلف", "teams": ["Hope Stables"], "horses": ["Can't Buy Me Love (Candy)"]}, {"en": "Saber Salman Faraj", "ar": "صابر سلمان فرج", "teams": ["B.D.F. Stables"], "horses": ["Burkan", "Audace BDF"]}, {"ar": "سامي غزوان", "en": "Sami Ghazwan", "teams": [], "horses": []}]};
+(function(){
+  var D=RIDERS_DATA,team='all',q='',all=false,N=8;
+  D.riders.sort(function(x,y){var a=x.teams.indexOf('Ministry of Interior')>=0?0:1,b=y.teams.indexOf('Ministry of Interior')>=0?0:1;return a-b;});
+  var L=function(){return document.documentElement.lang==='en'?'en':'ar';};
+  var esc=function(x){return String(x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});};
+  /* صور الفرسان: الاسم الإنجليزي كما في القائمة ← الصورة */
+  var RIDER_PHOTOS={'Hussain Mohammed Dadalla':'images/r-hussain-dadalla.jpg'};
+  var inp=document.getElementById('rd-q');
+  function render(){
+    var l=L();
+    var qq=q.trim().toLowerCase();
+    var list=D.riders.filter(function(r){
+      if(team!=='all'&&r.teams.indexOf(team)<0)return false;
+      if(!qq)return true;
+      return (r.ar+' '+r.en+' '+r.horses.join(' ')).toLowerCase().indexOf(qq)>=0;
+    });
+    var total=list.length,cut=!all&&!qq&&total>N;
+    if(cut)list=list.slice(0,N);
+    var mb=document.getElementById('rd-more');document.getElementById('rd-more-wrap').hidden=!cut;
+    mb.textContent=l==='ar'?('عرض كل الفرسان ('+total+')'):('View all riders ('+total+')');
+    document.getElementById('rd-grid').innerHTML=list.length?list.map(function(r){
+      var ini=r[l].replace(/^(د\.|Dr\.)\s*/,'').trim().charAt(0);
+      var ph=RIDER_PHOTOS[r.en];
+      return '<article class="rc" tabindex="0" role="link" data-i="'+D.riders.indexOf(r)+'">'+(ph?'<img class="ri" src="'+ph+'" alt="" style="object-fit:cover;border:2px solid var(--accent)">':'<div class="ri" aria-hidden="true">'+esc(ini)+'</div>')+'<div style="display:flex;flex-direction:column;gap:6px;min-width:0">'+
+        '<span style="font-family:Alexandria,sans-serif;font-weight:600;font-size:17px">'+esc(r[l])+'</span>'+
+        '<span style="color:var(--accent);font-size:13px;font-weight:600">'+r.teams.map(function(t){return esc(D.teams[t][l]);}).join(' · ')+'</span>'+
+        '<span style="color:#6B5E55;font-size:13px;line-height:1.6" dir="ltr">'+r.horses.map(esc).join(' · ')+'</span></div></article>';
+    }).join(''):'<p style="color:#6B5E55">'+(l==='ar'?'لا توجد نتائج.':'No matches.')+'</p>';
+    document.getElementById('rd-count').textContent=l==='ar'?(D.riders.length+' فارساً وفارسة'):(D.riders.length+' riders');
+    inp.placeholder=l==='ar'?'ابحث عن فارس أو جواد':'Search riders or horses';
+  }
+  inp.addEventListener('input',function(){q=inp.value;render();});
+  document.getElementById('rd-more').addEventListener('click',function(){all=true;render();});
+  /* ===== صفحة الفارس ===== */
+  /* الإنجازات والمشاركات الدولية: الاسم الإنجليزي ← [{ar,en,year,res_ar,res_en}] — تُعبّأ بعد التأكد */
+  var RIDER_INTL={'Sami Ghazwan':[{ar:'بطولة الصحارى الدولية لقفز الحواجز CSI2* – الكويت',en:'Sahara International Show Jumping Championship CSI2* – Kuwait',res_ar:'المركز الأول – مسابقة 120 سم',res_en:'1st place – 120cm class',year:'ديسمبر 2026'}]};
+  var rp=document.getElementById('rp'),rpb=document.getElementById('rp-body'),cur=-1,pushed=false;
+  function norm(x){return String(x||'').split('|')[0].replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/عبد\s+ال/g,'عبدال').trim().split(/\s+/);}
+  function same(a,b){var x=norm(a),y=norm(b);return x.length&&y.length&&x[0]===y[0]&&x[x.length-1]===y[y.length-1];}
+  function nmx(x,l){x=String(x||'');var p=x.split('|');return p.length>1?(l==='ar'?p[0]:p[1]):x;}
+  function results(r,l){var out=[];
+    Object.keys(typeof RESULTS!=='undefined'?RESULTS:{}).sort().forEach(function(k){
+      var ev=document.querySelector('.ev[data-end="'+k+'"] span'),cn=ev?ev.textContent:k;
+      var cs=RESULTS[k].classes;cs.forEach(function(c,ci){c.rows.forEach(function(row){
+        if(same(row[1],r.ar))out.push({champ:cn,date:k,cls:c[l],pos:row[0],horse:nmx(row[2],l),gp:ci===cs.length-1});});});});
+    return out;}
+  function fmtDate(k,l){var d=new Date(k+'T12:00:00');return d.toLocaleDateString(l==='ar'?'ar-BH-u-nu-latn':'en-GB',{day:'numeric',month:'long',year:'numeric'});}
+  function fill(i){var r=D.riders[i],l=L(),ph=RIDER_PHOTOS[r.en],ini=r[l].replace(/^(د\.|Dr\.)\s*/,'').trim().charAt(0);
+    var T=l==='ar'?{gp:'بطل المسابقة الكبرى',titles:'الألقاب',ach:'الإنجازات والمشاركات الدولية',h:'الخيول',res:'النتائج في بطولات الموسم',intl:'المشاركات الدولية',ch:'البطولة',cl:'المسابقة',p:'المركز',hr:'الجواد',none:'لا توجد نتائج مسجلة ضمن المراكز الستة الأولى حتى الآن.'}:{gp:'Grand Prix winner',titles:'Titles',ach:'Achievements & international',h:'Horses',res:'Results this season',intl:'International participation',ch:'Championship',cl:'Class',p:'Place',hr:'Horse',none:'No top-six results recorded yet.'};
+    var res=results(r,l),intl=RIDER_INTL[r.en]||[];
+    var h='<div class="rp-head">'+(ph?'<img class="rp-av" src="'+ph+'" alt="">':'<div class="rp-av" aria-hidden="true">'+esc(ini)+'</div>')+
+      '<div style="position:relative;min-width:0"><h1 class="rp-name" id="rp-name">'+esc(r[l])+'</h1><div class="rp-team">'+r.teams.map(function(t){return esc(D.teams[t][l]);}).join(' · ')+'</div></div></div>';
+    if(r.horses.length)h+='<div class="rp-sec"><h2>'+T.h+' <small>('+r.horses.length+')</small></h2><div class="rp-chips">'+r.horses.map(function(x){return '<span class="rp-chip">'+esc(x)+'</span>';}).join('')+'</div></div>';
+    var wins=res.filter(function(x){return x.pos===1&&x.gp;});
+    if(wins.length)h+='<div class="rp-sec"><h2>'+T.titles+' <small>('+wins.length+')</small></h2><div class="rp-wins">'+wins.map(function(x){return '<div class="rp-win"><span class="rp-cup" aria-hidden="true">🏆</span><div style="min-width:0"><b>'+esc(x.champ)+'</b><div class="rp-sub">'+T.gp+' · '+fmtDate(x.date,l)+'</div><div class="rp-sub" dir="auto">'+T.hr+': '+esc(x.horse)+'</div></div></div>';}).join('')+'</div></div>';
+    if(intl.length)h+='<div class="rp-sec"><h2>'+T.ach+'</h2><div class="rp-wins">'+intl.map(function(x){return '<div class="rp-win"><span class="rp-cup" aria-hidden="true">🌍</span><div style="min-width:0"><b>'+esc(x[l]||'')+'</b>'+(x['res_'+l]?'<div class="rp-sub">'+esc(x['res_'+l])+'</div>':'')+(x.year?'<div class="rp-sub">'+esc(x.year)+'</div>':'')+'</div></div>';}).join('')+'</div></div>';
+    rpb.innerHTML=h;document.title=r[l]+' | Jump Bahrain';}
+  function open(i){cur=i;fill(i);rp.hidden=false;document.documentElement.classList.add('art-open');rp.scrollTop=0;rp.querySelector('[data-rback]').focus({preventScroll:true});}
+  function close(){if(cur<0)return;var i=cur;cur=-1;rp.hidden=true;document.documentElement.classList.remove('art-open');document.title=window.__jbTitle||document.title;
+    var c=document.querySelector('#rd-grid .rc[data-i="'+i+'"]');if(c){c.scrollIntoView({block:'center'});c.focus({preventScroll:true});}}
+  function route(){var m=location.hash.match(/^#rider-(\d+)$/);if(m&&D.riders[+m[1]]){if(!document.querySelector('#rd-grid .rc[data-i="'+m[1]+'"]')){all=true;render();}open(+m[1]);}else close();}
+  var grid=document.getElementById('rd-grid');
+  grid.addEventListener('click',function(e){var c=e.target.closest('.rc');if(!c)return;pushed=true;location.hash='rider-'+c.dataset.i;});
+  grid.addEventListener('keydown',function(e){var c=e.target.closest('.rc');if(c&&(e.key==='Enter'||e.key===' ')){e.preventDefault();c.click();}});
+  rp.querySelector('[data-rback]').addEventListener('click',function(){if(pushed){pushed=false;history.back();}else{history.replaceState(null,'','#riders');close();}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&cur>=0)rp.querySelector('[data-rback]').click();});
+  window.addEventListener('hashchange',route);
+  document.getElementById('lang').addEventListener('click',function(){setTimeout(function(){if(cur>=0)fill(cur);},0);});
+  setTimeout(route,0);
+
+  document.getElementById('lang').addEventListener('click',function(){setTimeout(render,0);});
+  render();
+})();
+</script>
+<script>
+/* ============ تهاني وآراء — الإعدادات ============
+   عبّها بعد ما تسوي نموذج Google (الشرح في README):
+   FORM_ACTION: رابط النموذج وآخره formResponse
+   ENTRY: أرقام الحقول entry.xxxxx
+   SHEET_CSV: رابط ورقة الردود المنشورة بصيغة CSV
+   الرسالة تنزل في الموقع فقط إذا كتبت "نعم" في عمود الموافقة */
+var WISH_CFG={
+  FORM_ACTION:'',
+  ENTRY:{name:'',type:'',rider:'',msg:''},
+  SHEET_CSV:'',
+  APPROVE_COL:'موافقة'
+};
+(function(){
+  var f=document.getElementById('wf'),out=document.getElementById('wf-msg'),list=document.getElementById('wl-list');
+  if(!WISH_CFG.FORM_ACTION){var ww=document.querySelector('#wishes .wish-wrap'),lk=document.createElement('div');lk.className='lk';ww.parentNode.insertBefore(lk,ww);var bd=document.createElement('div');bd.className='lk-body';bd.setAttribute('aria-hidden','true');bd.inert=true;bd.appendChild(ww);lk.appendChild(bd);lk.insertAdjacentHTML('beforeend','<div class="lk-ov"><span class="lk-pill"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-en="Coming soon">قريباً</span></span></div>');}
+  var L=function(){return document.documentElement.lang==='en'?'en':'ar';};
+  var T={ar:{ok:'شكراً لك! وصلت رسالتك.',req:'اكتب اسمك ورسالتك.',soon:'استقبال الرسائل سيبدأ قريباً.',empty:'لا توجد رسائل منشورة بعد. كن أول من يرسل تهنئة!',to:'إلى'},
+           en:{ok:'Thank you! Your message was received.',req:'Please enter your name and message.',soon:'Messages will open soon.',empty:'No published messages yet. Be the first to send one!',to:'to'}};
+  var esc=function(x){return String(x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});};
+  try{document.getElementById('wf-riders').innerHTML=RIDERS_DATA.riders.map(function(r){return '<option value="'+esc(r.ar)+'">';}).join('');}catch(e){}
+  f.msg.addEventListener('input',function(){document.getElementById('wf-count').textContent=f.msg.value.length+' / 300';});
+  f.addEventListener('submit',function(e){
+    e.preventDefault(); var l=L();
+    if(f.website.value)return;
+    if(!f.name.value.trim()||!f.msg.value.trim()){out.style.color='#B5101F';out.textContent=T[l].req;return;}
+    if(!WISH_CFG.FORM_ACTION){out.style.color='#6B5E55';out.textContent=T[l].soon;return;}
+    var d=new FormData();['name','type','rider','msg'].forEach(function(k){if(WISH_CFG.ENTRY[k])d.append(WISH_CFG.ENTRY[k],f[k].value.trim());});
+    fetch(WISH_CFG.FORM_ACTION,{method:'POST',mode:'no-cors',body:d}).then(function(){out.style.color='#1E7A3C';out.textContent=T[l].ok;f.reset();document.getElementById('wf-count').textContent='0 / 300';})
+      .catch(function(){out.style.color='#B5101F';out.textContent=l==='ar'?'تعذّر الإرسال، حاول مرة ثانية.':'Could not send, please try again.';});
+  });
+  function parseCSV(t){var r=[],row=[],c='',q=false;for(var i=0;i<t.length;i++){var ch=t[i];if(q){if(ch=='"'){if(t[i+1]=='"'){c+='"';i++;}else q=false;}else c+=ch;}else if(ch=='"')q=true;else if(ch==','){row.push(c);c='';}else if(ch=='\n'){row.push(c);r.push(row);row=[];c='';}else if(ch!='\r')c+=ch;}if(c||row.length){row.push(c);r.push(row);}return r;}
+  var items=[];
+  function render(){var l=L();
+    list.innerHTML=items.length?items.map(function(w){return '<div class="wish"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><b>'+esc(w.name)+'</b><span class="tag">'+esc(w.type)+'</span></div>'+(w.rider?'<div style="color:var(--accent);font-size:13px;font-weight:600;margin-top:4px">'+T[l].to+' '+esc(w.rider)+'</div>':'')+'<p style="margin:8px 0 0;line-height:1.8;color:#3D3330">'+esc(w.msg)+'</p></div>';}).join(''):'<p class="wish" style="margin:0;color:#6B5E55">'+T[l].empty+'</p>';}
+  if(WISH_CFG.SHEET_CSV){fetch(WISH_CFG.SHEET_CSV).then(function(r){return r.text();}).then(function(t){
+    var rows=parseCSV(t),h=rows.shift()||[],ix=function(n){return h.findIndex(function(x){return x.trim().indexOf(n)===0;});};
+    var a=ix(WISH_CFG.APPROVE_COL),n=ix('الاسم'),ty=ix('نوع'),ri=ix('الفارس'),m=ix('رسالت');
+    items=rows.filter(function(r){return a>=0&&(r[a]||'').trim()==='نعم';}).reverse().slice(0,20).map(function(r){return {name:r[n]||'',type:r[ty]||'',rider:r[ri]||'',msg:r[m]||''};});
+    render();}).catch(render);}
+  document.getElementById('lang').addEventListener('click',function(){setTimeout(render,0);});
+  render();
+})();
+</script>
+
+<div id="art" hidden role="dialog" aria-modal="true" aria-labelledby="art-t">
+<div class="art-bar"><button type="button" class="art-back" data-back><span aria-hidden="true">→</span><span data-en="Back to news">العودة إلى الأخبار</span></button><span style="font-family:Alexandria,sans-serif;font-weight:800;letter-spacing:.04em">JUMP <span style="color:var(--accent)">BAHRAIN</span></span></div>
+<article class="art-in"><div class="nmedia art-frame" id="art-frame"><div class="nf-in"><img id="art-img" alt=""></div><div class="nf-ph" id="art-ph" aria-hidden="true" hidden><span>JUMP<br><b>BAHRAIN</b></span></div><span class="nf-mark" aria-hidden="true">JUMP <b>BAHRAIN</b></span></div><div class="art-meta"><span class="ntag" id="art-tag"></span><span id="art-date"></span></div><h1 id="art-t"></h1><div class="art-body" id="art-body"></div><div class="art-src" id="art-src"></div>
+<div class="art-foot"><button type="button" class="art-back" data-back><span aria-hidden="true">→</span><span data-en="Back to news">العودة إلى الأخبار</span></button></div></article>
+</div>
+<script>
+(function(){
+  var art=document.getElementById('art'),cards=[].slice.call(document.querySelectorAll('#nlist .nc')),cur=-1,pushed=false;
+  function q(c,s){return c.querySelector(s);}
+  function fill(i){var c=cards[i];
+    var im=q(c,'.nmedia img'),ai=document.getElementById('art-img');ai.parentNode.hidden=!im;document.getElementById('art-ph').hidden=!!im;document.getElementById('art-frame').classList.toggle('noimg',!im);if(im)ai.src=im.src;
+    document.getElementById('art-tag').textContent=q(c,'.ntag').textContent;var ts=getComputedStyle(q(c,'.ntag'));document.getElementById('art-tag').style.background=ts.backgroundColor==='rgb(255, 255, 255)'?'#1A1414':ts.backgroundColor;document.getElementById('art-tag').style.color='#fff';
+    document.getElementById('art-date').textContent=q(c,'.ndate').textContent;
+    document.getElementById('art-t').innerHTML=q(c,'.nt').innerHTML;
+    document.getElementById('art-body').innerHTML=q(c,'.ntext').innerHTML;
+    document.getElementById('art-src').innerHTML=q(c,'.nsrc').innerHTML.replace('</span>',':</span> ');
+    document.title=q(c,'.nt').textContent+' | Jump Bahrain';}
+  function open(i){cur=i;fill(i);art.hidden=false;document.documentElement.classList.add('art-open');art.scrollTop=0;art.querySelector('[data-back]').focus({preventScroll:true});}
+  function close(){if(cur<0)return;var c=cards[cur];cur=-1;art.hidden=true;document.documentElement.classList.remove('art-open');document.title=window.__jbTitle;c.scrollIntoView({block:'center'});c.focus({preventScroll:true});}
+  window.__jbTitle=document.title;
+  function route(){var m=location.hash.match(/^#news-(\d+)$/);if(m&&cards[+m[1]-1])open(+m[1]-1);else close();}
+  cards.forEach(function(c,i){c.tabIndex=0;c.setAttribute('role','link');
+    c.addEventListener('click',function(){pushed=true;location.hash='news-'+(i+1);});
+    c.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();c.click();}});});
+  art.querySelectorAll('[data-back]').forEach(function(b){b.addEventListener('click',function(){if(pushed){pushed=false;history.back();}else{history.replaceState(null,'','#news');close();}});});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&cur>=0)art.querySelector('[data-back]').click();});
+  window.addEventListener('hashchange',route);
+  document.getElementById('lang').addEventListener('click',function(){setTimeout(function(){if(cur>=0)fill(cur);},0);});
+  route();
+})();
+</script>
+<script>
+(function(){
+  var box=document.getElementById('cd'),live=document.getElementById('cd-live');
+  function p(n){return (n<10?'0':'')+n;}
+  function tick(){
+    var ev=document.querySelector('.ev.next');
+    if(!ev){box.hidden=true;live.hidden=true;return;}
+    var start=new Date((ev.dataset.start||ev.dataset.end)+'T07:40:00+03:00'),ms=start-new Date();
+    if(ms<=0){box.hidden=true;live.hidden=false;return;}
+    live.hidden=true;box.hidden=false;
+    var s=Math.floor(ms/1000);
+    document.getElementById('cd-d').textContent=Math.floor(s/86400);
+    document.getElementById('cd-h').textContent=p(Math.floor(s%86400/3600));
+    document.getElementById('cd-m').textContent=p(Math.floor(s%3600/60));
+    document.getElementById('cd-s').textContent=p(s%60);
+  }
+  tick();setInterval(tick,1000);
+})();
+</script>
+<script>
+(function(){var sp=document.getElementById('sp'),pushed=false;
+function open(){sp.hidden=false;document.documentElement.classList.add('art-open');sp.scrollTop=0;sp.querySelector('[data-spback]').focus({preventScroll:true});}
+function close(){if(sp.hidden)return;sp.hidden=true;document.documentElement.classList.remove('art-open');var a=document.querySelector('.sp-open');if(a)a.focus({preventScroll:true});}
+function route(){if(location.hash==='#sponsor-packages')open();else close();}
+document.querySelector('.sp-open').addEventListener('click',function(e){e.preventDefault();pushed=true;location.hash='sponsor-packages';});
+sp.querySelector('[data-spback]').addEventListener('click',function(){if(pushed){pushed=false;history.back();}else{history.replaceState(null,'','#sponsors');close();}});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!sp.hidden)sp.querySelector('[data-spback]').click();});
+window.addEventListener('hashchange',route);route();})();
+</script>
+<script>/* الأقسام المفتوحة: اكتب id القسم هنا عشان يطلع بدون "قريباً" */var OPEN_SECTIONS=["program","news"];OPEN_SECTIONS.forEach(function(id){var sec=document.getElementById(id);if(!sec)return;sec.querySelectorAll(".lk").forEach(function(l){l.classList.add("open");var b=l.querySelector(".lk-body");if(b){b.removeAttribute("inert");b.removeAttribute("aria-hidden")}})});</script></body>
 </html>
