@@ -91,7 +91,7 @@ header.top{position:sticky;top:0;z-index:40}
 .navlinks>a{display:none!important}
 header.top nav{flex-wrap:nowrap!important;padding-top:calc(10px + env(safe-area-inset-top))!important;padding-bottom:10px!important}
 .tabbar{display:flex;position:fixed;bottom:0;inset-inline:0;z-index:45;background:rgba(26,20,20,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid #2E2525;padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
-.tabbar a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;color:#A89B8B;font-size:11px;font-weight:600;padding:6px 0;min-height:44px}
+.tabbar{overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}.tabbar::-webkit-scrollbar{display:none}.tabbar a{flex:0 0 19%;scroll-snap-align:start;white-space:nowrap;display:flex;flex-direction:column;align-items:center;gap:3px;color:#A89B8B;font-size:11px;font-weight:600;padding:6px 0;min-height:44px}
 .tabbar a.on{color:#fff}.tabbar a.on svg{color:var(--accent)}
 body{padding-bottom:calc(70px + env(safe-area-inset-bottom))}
 .inst{bottom:calc(80px + env(safe-area-inset-bottom))}
@@ -806,8 +806,14 @@ JUMP <span style="color: var(--accent)">BAHRAIN</span></a>
 <a href="#events" data-tab="events"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg><span data-en="Calendar">البطولات</span></a>
 <a href="#results" data-tab="results"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"></path><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"></path></svg><span data-en="Results">النتائج</span></a>
 <a href="#program" data-tab="program"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg><span data-en="Schedule">البرنامج</span></a>
+<a href="#officials" data-tab="officials"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 4V3h6v1"/><path d="M9 12l2 2 4-4"/></svg><span data-en="Officials">اللجنة</span></a>
+<a href="#riders" data-tab="riders"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg><span data-en="Riders">الفرسان</span></a>
 <a href="#news" data-tab="news"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M7 8h10M7 12h10M7 16h6"></path></svg><span data-en="News">الأخبار</span></a>
 <a href="#gallery" data-tab="gallery"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"></rect><circle cx="9" cy="10" r="2"></circle><path d="M21 16l-5-5-9 9"></path></svg><span data-en="Gallery">الصور</span></a>
+<a href="#horses" data-tab="horses"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4v7a6 6 0 0 0 12 0V4"/><path d="M6 4h3M15 4h3"/><circle cx="7.5" cy="8" r=".6"/><circle cx="16.5" cy="8" r=".6"/></svg><span data-en="Horses">عالم الخيل</span></a>
+<a href="#sponsors" data-tab="sponsors"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></svg><span data-en="Sponsors">الرعاة</span></a>
+<a href="#wishes" data-tab="wishes"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.6A8 8 0 1 1 21 12z"/></svg><span data-en="Opinions">آراء</span></a>
+<a href="#visit" data-tab="visit"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-7.8-7-12a7 7 0 0 1 14 0c0 4.2-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span data-en="Venue">الموقع</span></a>
 </nav>
 <div id="inst" class="inst" hidden role="region" aria-label="تثبيت التطبيق">
 <img src="icons/icon-192.png" alt="">
@@ -953,7 +959,7 @@ var RESULTS={"2026-11-06":{"classes":[{"ar":"المسابقة الأولى – �
 (function(){
   var links=[].slice.call(document.querySelectorAll('.tabbar a'));
   if(!('IntersectionObserver' in window))return;
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.dataset.tab===e.target.id);});}});},{rootMargin:'-45% 0px -50% 0px'});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){var on=a.dataset.tab===e.target.id;a.classList.toggle('on',on);if(on){var bar=a.parentNode,l=a.offsetLeft-(bar.clientWidth-a.offsetWidth)/2;try{bar.scrollTo({left:l,behavior:'smooth'})}catch(_){bar.scrollLeft=l}}});}});},{rootMargin:'-45% 0px -50% 0px'});
   links.forEach(function(a){var t=document.getElementById(a.dataset.tab);if(t)io.observe(t);});
 })();
 </script>
