@@ -662,9 +662,9 @@ JUMP <span style="color: var(--accent)">BAHRAIN</span></a>
 <button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-62.jpg" alt="" width="1000" height="642" loading="lazy"></button>
 <button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-63.jpg" alt="" width="1000" height="650" loading="lazy"></button>
 <button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-64.jpg" alt="" width="1000" height="658" loading="lazy"></button>
-<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-65.jpg" alt="" width="1000" height="654" loading="lazy"></button>
-<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-66.jpg" alt="" width="1000" height="653" loading="lazy"></button>
-<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-67.jpg" alt="" width="1000" height="609" loading="lazy"></button>
+<button type="button" class="gi" data-ev="podium" aria-label="تكبير الصورة"><img src="images/b0412-65.jpg" alt="" width="1000" height="654" loading="lazy"></button>
+<button type="button" class="gi" data-ev="podium" aria-label="تكبير الصورة"><img src="images/b0412-66.jpg" alt="" width="1000" height="653" loading="lazy"></button>
+<button type="button" class="gi" data-ev="podium" aria-label="تكبير الصورة"><img src="images/b0412-67.jpg" alt="" width="1000" height="609" loading="lazy"></button>
 <button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-68.jpg" alt="" width="1000" height="608" loading="lazy"></button>
 <button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-69.jpg" alt="" width="1000" height="623" loading="lazy"></button>
 <button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-70.jpg" alt="" width="1000" height="656" loading="lazy"></button>
@@ -682,10 +682,10 @@ JUMP <span style="color: var(--accent)">BAHRAIN</span></a>
 <button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-82.jpg" alt="" width="1000" height="630" loading="lazy"></button>
 <button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-83.jpg" alt="" width="1000" height="677" loading="lazy"></button>
 <button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-84.jpg" alt="" width="1000" height="646" loading="lazy"></button>
-<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-85.jpg" alt="" width="1000" height="626" loading="lazy"></button>
-<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-86.jpg" alt="" width="1000" height="651" loading="lazy"></button>
-<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-87.jpg" alt="" width="1000" height="635" loading="lazy"></button>
-<button type="button" class="gi" data-ev="2026-12-04" aria-label="تكبير الصورة"><img src="images/b0412-88.jpg" alt="" width="1000" height="646" loading="lazy"></button>
+<button type="button" class="gi" data-ev="podium" aria-label="تكبير الصورة"><img src="images/b0412-85.jpg" alt="" width="1000" height="626" loading="lazy"></button>
+<button type="button" class="gi" data-ev="podium" aria-label="تكبير الصورة"><img src="images/b0412-86.jpg" alt="" width="1000" height="651" loading="lazy"></button>
+<button type="button" class="gi" data-ev="podium" aria-label="تكبير الصورة"><img src="images/b0412-87.jpg" alt="" width="1000" height="635" loading="lazy"></button>
+<button type="button" class="gi" data-ev="podium" aria-label="تكبير الصورة"><img src="images/b0412-88.jpg" alt="" width="1000" height="646" loading="lazy"></button>
 <button type="button" class="gi" data-ev="archive" aria-label="تكبير الصورة 1"><img src="images/g01.jpg" alt="" width="820" height="544" loading="lazy"></button>
 <button type="button" class="gi" data-ev="archive" aria-label="تكبير الصورة 2"><img src="images/g02.jpg" alt="" width="544" height="820" loading="lazy"></button>
 <button type="button" class="gi" data-ev="archive" aria-label="تكبير الصورة 3"><img src="images/g03.jpg" alt="" width="820" height="543" loading="lazy"></button>
@@ -1003,10 +1003,10 @@ var RESULTS={"2026-11-06":{"classes":[{"ar":"المسابقة الأولى – �
   var lang=function(){return document.documentElement.lang==='en'?'en':'ar';};
   var gf=document.getElementById('gf'),tiles=[].slice.call(document.querySelectorAll('.gi')),more=document.getElementById('gmore'),cur='all',expanded=false;
   var evs=[].slice.call(document.querySelectorAll('.ev'));
-  function evName(k){if(k==='archive')return lang()==='ar'?'أرشيف الصور':'Archive';if(k==='all')return lang()==='ar'?'كل الصور':'All photos';
+  function evName(k){if(k==='archive')return lang()==='ar'?'أرشيف الصور':'Archive';if(k==='podium')return lang()==='ar'?'صور التتويج':'Podium';if(k==='all')return lang()==='ar'?'كل الصور':'All photos';
     var ev=evs.filter(function(e){return e.dataset.end===k;})[0];if(!ev)return k;var sp=ev.querySelectorAll('[data-en]');return sp[0].textContent.split(' · ')[0]+' — '+sp[1].textContent;}
   function keys(){var k=[];tiles.forEach(function(t){if(k.indexOf(t.dataset.ev)<0)k.push(t.dataset.ev);});
-    k.sort(function(a,b){if(a==='archive')return 1;if(b==='archive')return -1;return a<b?1:-1;});return k;}
+    var rk=function(x){return x==='archive'?2:(x==='podium'?1:0);};k.sort(function(a,b){if(rk(a)!==rk(b))return rk(a)-rk(b);return a<b?1:-1;});return k;}
   function apply(){
     tiles.forEach(function(t,i){var ok=cur==='all'||t.dataset.ev===cur;t.hidden=!ok||(cur==='all'&&!expanded&&i>=8);});
     if(more)more.parentNode.hidden=(cur!=='all'||expanded||tiles.length<=8);
