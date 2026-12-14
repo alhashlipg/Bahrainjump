@@ -323,6 +323,26 @@ JUMP <span style="color: var(--accent)">BAHRAIN</span></a>
 <div class="cd-u"><b id="cd-s">00</b><span data-en="Seconds">ثانية</span></div>
 </div>
 <p id="cd-live" class="cd-live" hidden><span class="cd-dot"></span><span data-en="The championship is under way now">البطولة جارية الآن</span></p>
+<div id="rem" hidden style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:4px">
+<span style="font-size:14px;color:#CFC6B8;display:inline-flex;align-items:center;gap:6px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg><span data-en="Remind me:">ذكّرني:</span></span>
+<button type="button" id="rem-ics" class="rem-b"><span data-en="iPhone calendar">تقويم الآيفون</span></button>
+<a id="rem-g" class="rem-b" target="_blank" rel="noopener"><span data-en="Google Calendar">تقويم Google</span></a>
+</div>
+<style>.rem-b{font:inherit;font-size:14px;font-weight:600;color:#fff;background:rgba(255,255,255,.08);border:1.5px solid #5A4B4B;border-radius:999px;padding:9px 16px;min-height:42px;display:inline-flex;align-items:center;cursor:pointer;text-decoration:none}.rem-b:hover{border-color:var(--accent);color:#fff}</style>
+<script>(function(){
+var box=document.getElementById('rem'),ev=document.querySelector('.ev.next');
+function go(){ev=document.querySelector('.ev.next');if(!ev){box.hidden=true;return;}
+var s=(ev.dataset.start||ev.dataset.end).replace(/-/g,''),e=ev.dataset.end.replace(/-/g,'');
+var start=new Date((ev.dataset.start||ev.dataset.end)+'T07:40:00+03:00');if(start<new Date()){box.hidden=true;return;}
+var name=ev.querySelector('span').textContent.trim(),loc='اتحاد الرياضي العسكري (الرفة)، البحرين',url='https://www.jumpbahrain.com';
+var ds=s+'T044000Z',de=e+'T140000Z';
+document.getElementById('rem-g').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(name)+'&dates='+ds+'/'+de+'&location='+encodeURIComponent(loc)+'&details='+encodeURIComponent('Jump Bahrain\n'+url)+'&ctz=Asia/Bahrain';
+document.getElementById('rem-ics').onclick=function(){
+var ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Jump Bahrain//AR','CALSCALE:GREGORIAN','METHOD:PUBLISH','BEGIN:VEVENT','UID:'+s+'@jumpbahrain.com','DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').split('.')[0]+'Z','DTSTART:'+ds,'DTEND:'+de,'SUMMARY:'+name,'LOCATION:'+loc,'DESCRIPTION:Jump Bahrain '+url,'URL:'+url,'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+name,'TRIGGER:-P1D','END:VALARM','BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+name,'TRIGGER:-PT2H','END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n');
+var b=new Blob([ics],{type:'text/calendar;charset=utf-8'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='jump-bahrain.ics';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},1500);};
+box.hidden=false;}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(go,50);});else setTimeout(go,50);
+})();</script>
 </div>
 </div>
 <svg viewBox="0 0 1440 40" preserveAspectRatio="none" style="position: relative; z-index: 2; display: block; width: 100%; height: 40px; margin-top: -40px" aria-hidden="true"><path d="M0 40 L60 0 L120 40 L180 0 L240 40 L300 0 L360 40 L420 0 L480 40 L540 0 L600 40 L660 0 L720 40 L780 0 L840 40 L900 0 L960 40 L1020 0 L1080 40 L1140 0 L1200 40 L1260 0 L1320 40 L1380 0 L1440 40 Z" fill="#F2EBDD"></path></svg>
