@@ -874,7 +874,36 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <a href="#sponsors" data-tab="sponsors"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></svg><span data-en="Sponsors">الرعاة</span></a>
 <a href="#wishes" data-tab="wishes"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.6A8 8 0 1 1 21 12z"/></svg><span data-en="Opinions">آراء</span></a>
 <a href="#visit" data-tab="visit"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-7.8-7-12a7 7 0 0 1 14 0c0 4.2-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span data-en="Venue">الموقع</span></a>
+<button type="button" id="tb-more" class="tb-more" aria-expanded="false" aria-controls="tb-sheet"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg><span data-en="More">المزيد</span></button>
 </nav>
+<div id="tb-sheet" class="tb-sheet" hidden><div class="tb-sh-in"><div class="tb-grab"></div><div id="tb-grid" class="tb-grid"></div></div></div>
+<style>
+@media (max-width:900px){
+.tabbar{overflow:visible!important}
+.tabbar a,.tabbar .tb-more{flex:1 1 0!important;min-width:0}
+.tb-more{font:inherit;background:none;border:0;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:3px;color:#A89B8B;font-size:11px;font-weight:600;padding:6px 0;min-height:44px}
+.tb-more.on{color:#fff}.tb-more.on svg{color:var(--accent)}
+.tb-sheet{position:fixed;inset:0;z-index:44;background:rgba(0,0,0,.45)}
+.tb-sh-in{position:absolute;left:0;right:0;bottom:0;background:#1A1414;border-radius:22px 22px 0 0;padding:10px 14px calc(84px + env(safe-area-inset-bottom));animation:tbup .22s ease-out}
+@keyframes tbup{from{transform:translateY(100%)}to{transform:none}}
+.tb-grab{width:40px;height:4px;border-radius:2px;background:#4A3E3E;margin:0 auto 14px}
+.tb-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.tb-grid a{display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 4px;border-radius:14px;background:#251D1D;color:#E9E2D6;font-size:13px;font-weight:600;text-decoration:none}
+.tb-grid a.on{color:#fff;outline:1.5px solid var(--accent)}
+.tb-grid a.on svg{color:var(--accent)}
+}
+</style>
+<script>(function(){
+var bar=document.querySelector('.tabbar'),more=document.getElementById('tb-more'),sh=document.getElementById('tb-sheet'),grid=document.getElementById('tb-grid');
+var links=[].slice.call(bar.querySelectorAll('a'));
+links.slice(4).forEach(function(a){grid.appendChild(a);});
+function open(){sh.hidden=false;more.setAttribute('aria-expanded','true');}
+function close(){sh.hidden=true;more.setAttribute('aria-expanded','false');}
+more.addEventListener('click',function(){sh.hidden?open():close();});
+sh.addEventListener('click',function(e){if(e.target===sh)close();});
+grid.addEventListener('click',function(e){if(e.target.closest('a'))close();});
+new MutationObserver(function(){more.classList.toggle('on',!!grid.querySelector('a.on'));}).observe(grid,{subtree:true,attributes:true,attributeFilter:['class']});
+})();</script>
 <div id="inst" class="inst" hidden role="region" aria-label="تثبيت التطبيق">
 <img src="icons/icon-192.png" alt="">
 <p id="inst-txt"></p>
@@ -1017,9 +1046,9 @@ var RESULTS={"2026-11-06":{"classes":[{"ar":"المسابقة الأولى – �
 </script>
 <script>
 (function(){
-  var links=[].slice.call(document.querySelectorAll('.tabbar a'));
+  var links=[].slice.call(document.querySelectorAll('.tabbar a, #tb-grid a'));
   if(!('IntersectionObserver' in window))return;
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){var on=a.dataset.tab===e.target.id;a.classList.toggle('on',on);if(on){var bar=a.parentNode,l=a.offsetLeft-(bar.clientWidth-a.offsetWidth)/2;try{bar.scrollTo({left:l,behavior:'smooth'})}catch(_){bar.scrollLeft=l}}});}});},{rootMargin:'-45% 0px -50% 0px'});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){var on=a.dataset.tab===e.target.id;a.classList.toggle('on',on);if(on&&a.parentNode.classList.contains('tabbar')){var bar=a.parentNode,l=a.offsetLeft-(bar.clientWidth-a.offsetWidth)/2;try{bar.scrollTo({left:l,behavior:'smooth'})}catch(_){bar.scrollLeft=l}}});}});},{rootMargin:'-45% 0px -50% 0px'});
   links.forEach(function(a){var t=document.getElementById(a.dataset.tab);if(t)io.observe(t);});
 })();
 </script>
