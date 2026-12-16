@@ -273,6 +273,7 @@ html[dir=rtl] .hz-stat b{text-align:right}
 @media (max-width:640px){.h2{font-size:32px}.wrap{padding-left:20px;padding-right:20px}}
 </style>
 <style id="lock-switch">.lk.open .lk-body{filter:none!important;opacity:1!important;pointer-events:auto!important;user-select:auto!important;-webkit-user-select:auto!important}.lk.open .lk-ov{display:none!important}</style><script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script><script defer src="/_vercel/insights/script.js"></script><style id="hide-sponsors">#sponsors,#sp,a[href="#sponsors"],a[href="#sponsor-packages"]{display:none!important}</style>
+<style>@media (max-width:640px){.pt6 td:nth-child(6){grid-column:2/-1!important;grid-row:auto!important;background:none!important;text-align:start!important;padding:0!important;margin-top:2px!important;font-size:14px;color:#4A3F3A}.pt6 td:nth-child(6)::before{content:attr(data-l) ": "!important;display:inline!important;font-size:14px!important;margin:0!important}.pt6 td:nth-child(6) br{display:none}.pt6 td:nth-child(6) .art{margin-inline-start:6px}.pt6 td.n{grid-row:1/7}}</style>
 </head>
 <body>
 
@@ -334,9 +335,9 @@ JUMP <span style="color: var(--accent)">BAHRAIN</span></a>
 var box=document.getElementById('rem'),ev=document.querySelector('.ev.next');
 function go(){ev=document.querySelector('.ev.next');if(!ev){box.hidden=true;return;}
 var s=(ev.dataset.start||ev.dataset.end).replace(/-/g,''),e=ev.dataset.end.replace(/-/g,'');
-var start=new Date((ev.dataset.start||ev.dataset.end)+'T07:40:00+03:00');if(start<new Date()){box.hidden=true;return;}
+var start=new Date((ev.dataset.start||ev.dataset.end)+'T13:00:00+03:00');if(start<new Date()){box.hidden=true;return;}
 var name=ev.querySelector('span').textContent.trim(),loc='اتحاد الرياضي العسكري (الرفة)، البحرين',url='https://www.jumpbahrain.com';
-var ds=s+'T044000Z',de=e+'T140000Z';
+var ds=s+'T100000Z',de=e+'T150000Z';
 document.getElementById('rem-g').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(name)+'&dates='+ds+'/'+de+'&location='+encodeURIComponent(loc)+'&details='+encodeURIComponent('Jump Bahrain\n'+url)+'&ctz=Asia/Bahrain';
 document.getElementById('rem-ics').onclick=function(){
 var ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Jump Bahrain//AR','CALSCALE:GREGORIAN','METHOD:PUBLISH','BEGIN:VEVENT','UID:'+s+'@jumpbahrain.com','DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').split('.')[0]+'Z','DTSTART:'+ds,'DTEND:'+de,'SUMMARY:'+name,'LOCATION:'+loc,'DESCRIPTION:Jump Bahrain '+url,'URL:'+url,'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+name,'TRIGGER:-P1D','END:VALARM','BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+name,'TRIGGER:-PT2H','END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n');
@@ -370,18 +371,16 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <span style="font-family: Alexandria, sans-serif; font-weight: 800; font-size: 22px" data-en="National Day Show Jumping Championship CSI1*">بطولة العيد الوطني لقفز الحواجز <span dir="ltr">CSI1*</span></span>
 <span style="display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; color: #6B5E55"><span style="display: inline-flex; align-items: center; gap: 8px"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg><span data-en="18–19 Dec 2026"><span dir="ltr">18–19</span> ديسمبر 2026</span></span><span style="display: inline-flex; align-items: center; gap: 8px"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg><span data-en="Military Sports Union (Riffa)">اتحاد الرياضي العسكري (الرفة)</span></span></span>
 </div>
-<div class="lk" style="border-radius:0"><div class="lk-body" aria-hidden="true" inert><table class="pt">
-<thead><tr><th data-en="Class">المسابقة</th><th data-en="Category">الفئة</th><th data-en="Height">الارتفاع</th><th data-en="Format">نوع المسابقة</th><th data-en="Riders">عدد الفرسان</th><th data-en="Course walk">تفقد المسلك</th><th data-en="Course closed">إغلاق المسلك</th><th data-en="Start">البداية</th><th data-en="Finish">النهاية</th></tr></thead>
+<div class="lk" style="border-radius:0"><div class="lk-body" aria-hidden="true" inert><table class="pt pt6">
+<thead><tr><th data-en="Competition">المسابقة</th><th data-en="Day">اليوم</th><th data-en="Time">الوقت</th><th data-en="Category">الفئة</th><th data-en="Height">الارتفاع</th><th data-en="Format">نوع المسابقة</th></tr></thead>
 <tbody>
-<tr><td class="n">1</td><td><span style="font-weight:600" data-en="Green">المبتدئين</span></td><td><span data-en="70/80 cm">70/80 سم</span></td><td><span data-en="Clear Round">جولة بدون أخطاء</span><br><span class="art">FEI 220.1.1.1</span></td><td><span data-en="15">15</span></td><td>7:20</td><td>7:35</td><td class="st">7:45</td><td>8:20</td></tr>
-<tr><td class="n">2</td><td><span style="font-weight:600" data-en="Junior 1">الناشئين – المستوى الأول</span></td><td><span data-en="95/105 cm">95/105 سم</span></td><td><span data-en="Special Two Phase">مرحلتين خاصة</span><br><span class="art">FEI 222.2.3</span></td><td><span data-en="26">26</span></td><td>8:30</td><td>8:45</td><td class="st">8:55</td><td>9:50</td></tr>
-<tr><td class="n">3 + 4</td><td><span style="font-weight:600" data-en="Junior 2 + Open 1">الناشئين – المستوى الثاني + المتقدمين – المستوى الأول</span></td><td><span data-en="105/115 cm">105/115 سم</span></td><td><span data-en="Two Phase">على مرحلتين</span><br><span class="art">FEI 222.1.4.3</span></td><td><span data-en="15 J + 37 Open 1">15 ناشئين + 37 متقدمين</span></td><td>10:00</td><td>10:20</td><td class="st">10:30</td><td>12:15</td></tr>
-<tr class="brk"><td colspan="5"><span data-en="Prize giving for Juniors and Open 1, break">توزيع جوائز الناشئين والمتقدمين – المستوى الأول، واستراحة</span></td><td colspan="4" style="text-align:center"><span dir="ltr" style="unicode-bidi:isolate">12:15 – 13:10</span></td></tr>
-<tr><td class="n">5</td><td><span style="font-weight:600" data-en="Open 2">المتقدمين – المستوى الثاني</span></td><td><span data-en="120/125 cm">120/125 سم</span></td><td><span data-en="Speed">ضد الزمن</span><br><span class="art">FEI 220.2.1.1</span></td><td><span data-en="22">22</span></td><td>12:45</td><td>13:15</td><td class="st">13:30</td><td>14:15</td></tr>
-<tr><td class="n">6</td><td><span style="font-weight:600" data-en="Open 3">المتقدمين – المستوى الثالث</span></td><td><span data-en="130/135 cm">130/135 سم</span></td><td><span data-en="Accumulator (Joker)">جمع النقاط مع حاجز الجوكر</span><br><span class="art">FEI 229</span></td><td><span data-en="11">11</span></td><td>14:25</td><td>14:40</td><td class="st">14:50</td><td>15:15</td></tr>
-<tr class="gp"><td class="n">7</td><td><span style="font-weight:600" data-en="Open 4 (Grand Prix)">المتقدمين – المستوى الرابع (المسابقة الكبرى)</span></td><td><span data-en="140 cm">140 سم</span></td><td><span data-en="Over two rounds – Round 1">جولتان – الجولة الأولى</span><br><span class="art">FEI 221.3.3.1</span></td><td><span data-en="7">7</span></td><td>15:25</td><td>15:40</td><td class="st">15:50</td><td>16:10</td></tr>
-<tr class="gp"><td class="n">7</td><td><span style="font-weight:600" data-en="Open 4 (Grand Prix)">المتقدمين – المستوى الرابع (المسابقة الكبرى)</span></td><td><span data-en="145 cm">145 سم</span></td><td><span data-en="Over two rounds – Round 2">جولتان – الجولة الثانية</span><br><span class="art">FEI 221.3.3.1</span></td><td><span data-en="7">7</span></td><td>16:20</td><td>16:35</td><td class="st">16:45</td><td>17:00</td></tr>
-<tr class="brk"><td colspan="5"><span data-en="Prize giving for Open 2, 3 and 4">توزيع جوائز المتقدمين – المستويات الثاني والثالث والرابع</span></td><td colspan="4" style="text-align:center"><span dir="ltr" style="unicode-bidi:isolate">17:05 – 17:30</span></td></tr>
+<tr><td class="n">1</td><td><span data-en="Fri 18 Dec">الجمعة 18 ديسمبر</span></td><td class="st"><span dir="ltr" style="unicode-bidi:isolate">13:00</span></td><td><span style="font-weight:600" data-en="Small">صغيرة</span></td><td><span data-en="110 cm">110 سم</span></td><td><span data-en="Special Two Phase">مرحلتين خاصة</span><br><span class="art">FEI 222.2.3</span></td></tr>
+<tr><td class="n">2</td><td><span data-en="Fri 18 Dec">الجمعة 18 ديسمبر</span></td><td class="st"><span data-en="Follows">بعد السابقة</span></td><td><span style="font-weight:600" data-en="Medium">متوسطة</span></td><td><span data-en="120 cm">120 سم</span></td><td><span data-en="Speed">ضد الزمن</span><br><span class="art">FEI 220.2.1.1</span></td></tr>
+<tr><td class="n">3</td><td><span data-en="Fri 18 Dec">الجمعة 18 ديسمبر</span></td><td class="st"><span data-en="Follows">بعد السابقة</span></td><td><span style="font-weight:600" data-en="Big">كبيرة</span></td><td><span data-en="130 cm">130 سم</span></td><td><span data-en="Special Two Phase">مرحلتين خاصة</span><br><span class="art">FEI 222.2.3</span></td></tr>
+<tr class="brk"><td colspan="6"><span data-en="Saturday 19 December">السبت 19 ديسمبر</span></td></tr>
+<tr><td class="n">4</td><td><span data-en="Sat 19 Dec">السبت 19 ديسمبر</span></td><td class="st"><span dir="ltr" style="unicode-bidi:isolate">13:00</span></td><td><span style="font-weight:600" data-en="Small">صغيرة</span></td><td><span data-en="115 cm">115 سم</span></td><td><span data-en="Jump Off">بجولة فاصلة</span><br><span class="art">FEI 220.2.1.2</span></td></tr>
+<tr><td class="n">5</td><td><span data-en="Sat 19 Dec">السبت 19 ديسمبر</span></td><td class="st"><span data-en="Follows">بعد السابقة</span></td><td><span style="font-weight:600" data-en="Medium">متوسطة</span></td><td><span data-en="130 cm">130 سم</span></td><td><span data-en="Accumulator">جمع النقاط</span><br><span class="art">FEI 229</span></td></tr>
+<tr class="gp"><td class="n">6</td><td><span data-en="Sat 19 Dec">السبت 19 ديسمبر</span></td><td class="st"><span data-en="Follows">بعد السابقة</span></td><td><span style="font-weight:600" data-en="Big">كبيرة</span></td><td><span data-en="140 cm">140 سم</span></td><td><span data-en="Over Two Rounds">جولتان</span><br><span class="art">FEI 221.4.3(I)</span></td></tr>
 </tbody>
 </table></div><div class="lk-ov"><span class="lk-pill"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-en="Schedule coming soon">الأوقات قريباً</span></span></div></div>
 </div>
@@ -1257,7 +1256,7 @@ var WISH_CFG={
   function tick(){
     var ev=document.querySelector('.ev.next');
     if(!ev){box.hidden=true;live.hidden=true;return;}
-    var start=new Date((ev.dataset.start||ev.dataset.end)+'T07:40:00+03:00'),ms=start-new Date();
+    var start=new Date((ev.dataset.start||ev.dataset.end)+'T13:00:00+03:00'),ms=start-new Date();
     if(ms<=0){box.hidden=true;live.hidden=false;return;}
     live.hidden=true;box.hidden=false;
     var s=Math.floor(ms/1000);
