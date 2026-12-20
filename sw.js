@@ -2,7 +2,7 @@
    - الصفحة: من الشبكة أولاً (عشان النتائج والتحديثات تطلع على طول)، ولو ما في إنترنت تفتح آخر نسخة محفوظة.
    - الأيقونات والملفات الثابتة: من الذاكرة أولاً.
    عند أي تغيير كبير غيّر رقم VERSION. */
-var VERSION = 'jb-v3';
+var VERSION = 'jb-v4';
 var SHELL = ['./', './index.html', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 
@@ -21,11 +21,13 @@ self.addEventListener('activate', function (e) {
 
 self.addEventListener('fetch', function (e) {
   var req = e.request;
-  if (req.method !== 'GET' || new URL(req.url).origin !== self.location.origin) return;
+  var u = new URL(req.url);
+  if (req.method !== 'GET' || u.origin !== self.location.origin) return;
+  if (u.pathname.indexOf('/api/') === 0 || u.pathname.indexOf('/admin') === 0) return; // البيانات الحية وصفحة الإدارة: من الشبكة دائمًا
   if (req.mode === 'navigate') {
     e.respondWith(fetch(req).then(function (res) {
       var copy = res.clone();
-      caches.open(VERSION).then(function (c) { c.put('./index.html', copy); });
+      if (u.pathname === '/' || u.pathname === '/index.html') caches.open(VERSION).then(function (c) { c.put('./index.html', copy); });
       return res;
     }).catch(function () { return caches.match('./index.html'); }));
     return;

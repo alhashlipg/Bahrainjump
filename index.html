@@ -1188,45 +1188,36 @@ var RIDERS_DATA={"teams": {"Hope Stables": {"ar": "إسطبلات هوب", "en":
 })();
 </script>
 <script>
-/* ============ تهاني وآراء — الإعدادات ============
-   عبّها بعد ما تسوي نموذج Google (الشرح في README):
-   FORM_ACTION: رابط النموذج وآخره formResponse
-   ENTRY: أرقام الحقول entry.xxxxx
-   SHEET_CSV: رابط ورقة الردود المنشورة بصيغة CSV
-   الرسالة تنزل في الموقع فقط إذا كتبت "نعم" في عمود الموافقة */
-var WISH_CFG={
-  FORM_ACTION:'',
-  ENTRY:{name:'',type:'',rider:'',msg:''},
-  SHEET_CSV:'',
-  APPROVE_COL:'موافقة'
-};
+/* ============ تهاني وآراء ============
+   الرسائل تنحفظ في قاعدة بيانات الموقع (/api/wishes)
+   وتنشر بعد الموافقة عليها من صفحة الإدارة /admin */
 (function(){
   var f=document.getElementById('wf'),out=document.getElementById('wf-msg'),list=document.getElementById('wl-list');
-  if(!WISH_CFG.FORM_ACTION){var ww=document.querySelector('#wishes .wish-wrap'),lk=document.createElement('div');lk.className='lk';ww.parentNode.insertBefore(lk,ww);var bd=document.createElement('div');bd.className='lk-body';bd.setAttribute('aria-hidden','true');bd.inert=true;bd.appendChild(ww);lk.appendChild(bd);lk.insertAdjacentHTML('beforeend','<div class="lk-ov"><span class="lk-pill"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-en="Coming soon">قريباً</span></span></div>');}
   var L=function(){return document.documentElement.lang==='en'?'en':'ar';};
-  var T={ar:{ok:'شكراً لك! وصلت رسالتك.',req:'اكتب اسمك ورسالتك.',soon:'استقبال الرسائل سيبدأ قريباً.',empty:'لا توجد رسائل منشورة بعد. كن أول من يرسل تهنئة!',to:'إلى'},
-           en:{ok:'Thank you! Your message was received.',req:'Please enter your name and message.',soon:'Messages will open soon.',empty:'No published messages yet. Be the first to send one!',to:'to'}};
-  var esc=function(x){return String(x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});};
+  var T={ar:{ok:'شكرًا لك! وصلت رسالتك، وستظهر هنا بعد مراجعتها.',req:'اكتب اسمك ورسالتك.',wait:'أرسلت رسالة قبل قليل، حاول بعد دقيقة.',limit:'وصلت للحد اليومي للرسائل، شكرًا لك.',err:'تعذّر الإرسال، حاول مرة ثانية.',empty:'لا توجد رسائل منشورة بعد. كن أول من يرسل تهنئة!',to:'إلى',ty:{'تهنئة':'تهنئة','رأي':'رأي'}},
+           en:{ok:'Thank you! Your message was received and will appear after review.',req:'Please enter your name and message.',wait:'You just sent a message, please try again in a minute.',limit:'You have reached the daily limit, thank you.',err:'Could not send, please try again.',empty:'No published messages yet. Be the first to send one!',to:'to',ty:{'تهنئة':'Congratulation','رأي':'Opinion'}}};
+  var esc=function(x){return String(x==null?'':x).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});};
   try{document.getElementById('wf-riders').innerHTML=RIDERS_DATA.riders.map(function(r){return '<option value="'+esc(r.ar)+'">';}).join('');}catch(e){}
   f.msg.addEventListener('input',function(){document.getElementById('wf-count').textContent=f.msg.value.length+' / 300';});
+  var busy=false;
   f.addEventListener('submit',function(e){
     e.preventDefault(); var l=L();
-    if(f.website.value)return;
+    if(f.website.value||busy)return;
     if(!f.name.value.trim()||!f.msg.value.trim()){out.style.color='#B5101F';out.textContent=T[l].req;return;}
-    if(!WISH_CFG.FORM_ACTION){out.style.color='#6B5E55';out.textContent=T[l].soon;return;}
-    var d=new FormData();['name','type','rider','msg'].forEach(function(k){if(WISH_CFG.ENTRY[k])d.append(WISH_CFG.ENTRY[k],f[k].value.trim());});
-    fetch(WISH_CFG.FORM_ACTION,{method:'POST',mode:'no-cors',body:d}).then(function(){out.style.color='#1E7A3C';out.textContent=T[l].ok;f.reset();document.getElementById('wf-count').textContent='0 / 300';})
-      .catch(function(){out.style.color='#B5101F';out.textContent=l==='ar'?'تعذّر الإرسال، حاول مرة ثانية.':'Could not send, please try again.';});
+    busy=true;var btn=f.querySelector('button[type=submit]');btn.disabled=true;
+    fetch('/api/wishes',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:f.name.value,type:f.type.value,rider:f.rider.value,msg:f.msg.value,website:f.website.value})})
+      .then(function(r){return r.json().catch(function(){return {};}).then(function(j){return {s:r.status,j:j};});})
+      .then(function(x){
+        if(x.s===200){out.style.color='#1E7A3C';out.textContent=T[l].ok;f.reset();document.getElementById('wf-count').textContent='0 / 300';}
+        else{out.style.color='#B5101F';out.textContent=x.j.error==='wait'?T[l].wait:x.j.error==='limit'?T[l].limit:T[l].err;}
+      })
+      .catch(function(){out.style.color='#B5101F';out.textContent=T[l].err;})
+      .then(function(){busy=false;btn.disabled=false;});
   });
-  function parseCSV(t){var r=[],row=[],c='',q=false;for(var i=0;i<t.length;i++){var ch=t[i];if(q){if(ch=='"'){if(t[i+1]=='"'){c+='"';i++;}else q=false;}else c+=ch;}else if(ch=='"')q=true;else if(ch==','){row.push(c);c='';}else if(ch=='\n'){row.push(c);r.push(row);row=[];c='';}else if(ch!='\r')c+=ch;}if(c||row.length){row.push(c);r.push(row);}return r;}
   var items=[];
   function render(){var l=L();
-    list.innerHTML=items.length?items.map(function(w){return '<div class="wish"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><b>'+esc(w.name)+'</b><span class="tag">'+esc(w.type)+'</span></div>'+(w.rider?'<div style="color:var(--accent);font-size:13px;font-weight:600;margin-top:4px">'+T[l].to+' '+esc(w.rider)+'</div>':'')+'<p style="margin:8px 0 0;line-height:1.8;color:#3D3330">'+esc(w.msg)+'</p></div>';}).join(''):'<p class="wish" style="margin:0;color:#6B5E55">'+T[l].empty+'</p>';}
-  if(WISH_CFG.SHEET_CSV){fetch(WISH_CFG.SHEET_CSV).then(function(r){return r.text();}).then(function(t){
-    var rows=parseCSV(t),h=rows.shift()||[],ix=function(n){return h.findIndex(function(x){return x.trim().indexOf(n)===0;});};
-    var a=ix(WISH_CFG.APPROVE_COL),n=ix('الاسم'),ty=ix('نوع'),ri=ix('الفارس'),m=ix('رسالت');
-    items=rows.filter(function(r){return a>=0&&(r[a]||'').trim()==='نعم';}).reverse().slice(0,20).map(function(r){return {name:r[n]||'',type:r[ty]||'',rider:r[ri]||'',msg:r[m]||''};});
-    render();}).catch(render);}
+    list.innerHTML=items.length?items.map(function(w){return '<div class="wish"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><b>'+esc(w.name)+'</b><span class="tag">'+esc(T[l].ty[w.type]||w.type)+'</span></div>'+(w.rider?'<div style="color:var(--accent);font-size:13px;font-weight:600;margin-top:4px">'+T[l].to+' '+esc(w.rider)+'</div>':'')+'<p style="margin:8px 0 0;line-height:1.8;color:#3D3330;white-space:pre-line">'+esc(w.msg)+'</p></div>';}).join(''):'<p class="wish" style="margin:0;color:#6B5E55">'+T[l].empty+'</p>';}
+  if(location.protocol.indexOf('http')===0){fetch('/api/wishes').then(function(r){return r.json();}).then(function(j){items=j.items||[];render();}).catch(render);}
   document.getElementById('lang').addEventListener('click',function(){setTimeout(render,0);});
   render();
 })();
