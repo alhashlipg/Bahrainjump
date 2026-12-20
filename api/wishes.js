@@ -1,6 +1,22 @@
 // قسم الآراء: GET يرجع الرسائل المنشورة، POST يستقبل رسالة جديدة (تنتظر الموافقة)
 const { redis, ipOf, readAll, KEY } = require('./_redis');
 const TYPES = ['تهنئة', 'رأي'];
+// تنبيه على التلفون عن طريق تطبيق ntfy (اسم القناة في متغير NTFY_TOPIC في Vercel)
+async function notify(w) {
+  const topic = process.env.NTFY_TOPIC;
+  if (!topic) return;
+  try {
+    await fetch('https://ntfy.sh/', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        topic, title: (w.type === 'رأي' ? 'رأي جديد' : 'تهنئة جديدة') + ' من ' + w.name,
+        message: (w.rider ? 'إلى ' + w.rider + ': ' : '') + w.msg,
+        click: 'https://www.jumpbahrain.com/admin', tags: ['speech_balloon']
+      })
+    });
+  } catch (e) {}
+}
 const clean = (v, n) => String(v || '').replace(/[\u0000-\u001f\u007f]/g, ' ').trim().slice(0, n);
 
 module.exports = async (req, res) => {
@@ -32,6 +48,7 @@ module.exports = async (req, res) => {
       w.id = Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
       w.ts = Date.now(); w.ok = false;
       await redis(['HSET', KEY, w.id, JSON.stringify(w)]);
+      await notify(w);
       return res.status(200).json({ ok: true });
     }
     res.setHeader('Allow', 'GET, POST');
