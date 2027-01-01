@@ -1284,7 +1284,7 @@ sp.querySelector('[data-spback]').addEventListener('click',function(){if(pushed)
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!sp.hidden)sp.querySelector('[data-spback]').click();});
 window.addEventListener('hashchange',route);route();})();
 </script>
-<script>/* الأقسام المفتوحة: اكتب id القسم هنا عشان يطلع بدون "قريباً" */var OPEN_SECTIONS=["officials","program"];OPEN_SECTIONS.forEach(function(id){var sec=document.getElementById(id);if(!sec)return;sec.querySelectorAll(".lk").forEach(function(l){l.classList.add("open");var b=l.querySelector(".lk-body");if(b){b.removeAttribute("inert");b.removeAttribute("aria-hidden")}})});</script><style id="mobile-tables">
+<script>/* الأقسام المفتوحة: اكتب id القسم هنا عشان يطلع بدون "قريباً" */var OPEN_SECTIONS=["officials"];OPEN_SECTIONS.forEach(function(id){var sec=document.getElementById(id);if(!sec)return;sec.querySelectorAll(".lk").forEach(function(l){l.classList.add("open");var b=l.querySelector(".lk-body");if(b){b.removeAttribute("inert");b.removeAttribute("aria-hidden")}})});</script><style id="mobile-tables">
 @media (max-width:640px){
 .rt,.pt{min-width:0!important;font-size:15px}
 .rt thead,.pt thead{display:none}
